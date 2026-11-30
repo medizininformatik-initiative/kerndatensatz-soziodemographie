@@ -15,7 +15,7 @@ Certain person-related information is extended within the scope of the Person mo
 * Postal code;
 * First language;
 * Country of birth;
-* Nationality.
+* Citizenship.
 
 #### Relationship to the Intensive Care Module
 

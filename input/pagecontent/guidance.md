@@ -46,38 +46,38 @@ The module includes information from the following areas:
    - current postal code of residence;
    - first language;
    - country of birth;
-   - nationality.
+   - citizenship.
 
 2. Socioeconomic Factors
-   - educational attainment;
-   - vocational training;
+   - education;
+   - vocational qualification;
    - employment status;
    - occupational position;
    - average monthly net household income.
 
-3. Extended Origin
-   - country of birth of the mother;
-   - country of birth of the father.
+3. Family Origins
+   - mother's country of birth;
+   - father's country of birth.
 
-4. Life Situation
+4. Living Situation
    -  partnership;
-   -  trusted contact person;
+   -  trusted person;
    -  household size;
    -  care/support situation.
 
-5. Severe Disability Certificate (Schwerbehindertenausweis)[^sba]
-   - presence of a severe disability certificate;
+5. Severe Disability Pass (Schwerbehindertenausweis)[^sba]
+   - presence of a severe disability pass;
    - degree of disability (Grad der Behinderung, GdB);
-   - markers (Merkzeichen);
+   - codes (Merkzeichen);
    - period of validity.
 
 The central entity of the module is the Sociodemography data collection. It describes the context of a specific data collection event and bundles the information documented at that point in time.
 
 Multiple sociodemographic data collections may exist for a person at different points in time, for example in the case of repeated inpatient stays. However, each individual data collection is assigned to exactly one person.
 
-Not all sub-areas need to be present at every collection point. The specialized data areas can each optionally be linked to a data collection. This allows incomplete collections to be represented interoperably as well — for example, when only socioeconomic factors were collected, but not information on origin or life situation.
+Not all sub-areas need to be present at every collection point. The specialized data areas can each optionally be linked to a data collection. This allows incomplete collections to be represented interoperably as well — for example, when only socioeconomic factors were collected, but not information on origin or living situation.
 
-For selected characteristics, in particular education, vocational training, employment status, and occupational position, a more detailed long version and a simplified minimal version are available. This allows the depth of data to be adapted to the respective care context, the time available, and the specific documentation purpose.
+For selected characteristics, in particular education, vocational qualification, employment status, and occupational position, a more detailed long version and a simplified minimal version are available. This allows the depth of data to be adapted to the respective care context, the time available, and the specific documentation purpose.
 
 #### Mapping of the Logical Model to the Profiles
 
@@ -85,27 +85,27 @@ The [Data Collection](StructureDefinition-mii-pr-sdd-datenerhebung.html) groups 
 
 | Section | Logical model element | Characteristic | Profile | `hasMember` slice |
 |---|---|---|---|---|
-| Extended Origin | `erweiterteHerkunft.geburtslandMutter` | Country of birth of the mother | [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.html) | `geburtslandMutter` |
-| Extended Origin | `erweiterteHerkunft.geburtslandVater` | Country of birth of the father | [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.html) | `geburtslandVater` |
-| Life Situation | `lebenssituation.partnerschaft` | Partnership | [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.html) | `partnerschaft` |
-| Life Situation | `lebenssituation.vertrauensperson` | Trusted contact person | [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.html) | `vertrauensperson` |
-| Life Situation | `lebenssituation.haushaltsgroesse` | Household size | [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.html) | `haushaltsgroesse` |
-| Life Situation | `lebenssituation.betreuungssituation` | Care/support situation | [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.html) | `betreuungssituation` |
-| Life Situation | `lebenssituation.schwerbehindertenausweis` | Severe disability certificate | [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html) | `schwerbehindertenausweis` |
-| Socioeconomic Factors | `soziooekonomischeFaktoren.schulbildung` | Educational attainment (long version) | [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.html) | `schulabschluss` |
-| Socioeconomic Factors | `soziooekonomischeFaktoren.schulbildung` | Educational attainment (minimal version) | [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.html) | `schuljahre` |
-| Socioeconomic Factors | `soziooekonomischeFaktoren.ausbildung` | Vocational training | [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.html) | `ausbildung` |
+| Family Origins | `erweiterteHerkunft.geburtslandMutter` | Mother's country of birth | [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.html) | `geburtslandMutter` |
+| Family Origins | `erweiterteHerkunft.geburtslandVater` | Father's country of birth | [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.html) | `geburtslandVater` |
+| Living Situation | `lebenssituation.partnerschaft` | Partnership | [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.html) | `partnerschaft` |
+| Living Situation | `lebenssituation.vertrauensperson` | Trusted person | [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.html) | `vertrauensperson` |
+| Living Situation | `lebenssituation.haushaltsgroesse` | Household size | [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.html) | `haushaltsgroesse` |
+| Living Situation | `lebenssituation.betreuungssituation` | Care/support situation | [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.html) | `betreuungssituation` |
+| Living Situation | `lebenssituation.schwerbehindertenausweis` | Severe disability pass | [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html) | `schwerbehindertenausweis` |
+| Socioeconomic Factors | `soziooekonomischeFaktoren.schulbildung` | Education (long version) | [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.html) | `schulabschluss` |
+| Socioeconomic Factors | `soziooekonomischeFaktoren.schulbildung` | Education (minimal version) | [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.html) | `schuljahre` |
+| Socioeconomic Factors | `soziooekonomischeFaktoren.ausbildung` | Vocational qualification | [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.html) | `ausbildung` |
 | Socioeconomic Factors | `soziooekonomischeFaktoren.beschaeftigungsstatus` | Employment status | [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html) | `beschaeftigungsstatus` |
 | Socioeconomic Factors | `soziooekonomischeFaktoren.beruflicheStellung` | Occupational position | [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.html) | `beruflichestellung` |
 | Socioeconomic Factors | `soziooekonomischeFaktoren.einkommen` | Average monthly net household income | [MII PR SDD Monatliches Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.html) | `einkommen` |
 
-The logical model elements `gueltigkeitszeitraumVon` and `gueltigkeitszeitraumBis` (period of validity of the severe disability certificate) are mapped together onto one component with `valuePeriod.start` and `valuePeriod.end`. A certificate with unlimited validity has a `start` but no `end`; following the FHIR definition of Period, a missing `end` means that the period is ongoing. If the end date exists but is not known, `end` carries the `data-absent-reason` extension with the code `unknown`, so that it is not read as unlimited.
+The logical model elements `gueltigkeitszeitraumVon` and `gueltigkeitszeitraumBis` (period of validity of the severe disability pass) are mapped together onto one component with `valuePeriod.start` and `valuePeriod.end`. A pass with unlimited validity has a `start` but no `end`; following the FHIR definition of Period, a missing `end` means that the period is ongoing. If the end date exists but is not known, `end` carries the `data-absent-reason` extension with the code `unknown`, so that it is not read as unlimited.
 
-The sections *Person* (postal code, first language, country of birth, nationality) and *Intensivmedizin* (height, weight) of the logical model are not represented by profiles of this module and are therefore not referenced via `hasMember`. They are covered by the KDS Person module and the KDS Intensive Care module (see [Guidance for Implementers](implementer-guidance.html)).
+The sections *Person* (postal code, first language, country of birth, citizenship) and *Intensivmedizin* (height, weight) of the logical model are not represented by profiles of this module and are therefore not referenced via `hasMember`. They are covered by the KDS Person module and the KDS Intensive Care module (see [Guidance for Implementers](implementer-guidance.html)).
 
 ---
 For the KDS-wide conformance requirements see the
 [Conformance rules of the Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance);
 for the technical artifacts see [Profiles](profiles.html).
 
-[^sba]: The severe disability certificate is a German national concept: an official ID document issued under the German Social Code Book IX (SGB IX) to persons with a degree of disability of at least 50. The degree-of-disability scale and the markers are defined by German law (Schwerbehindertenausweisverordnung) and have no direct international equivalent.
+[^sba]: The severe disability pass is a German national concept: an official ID document issued under the German Social Code Book IX (SGB IX) to persons with a degree of disability of at least 50. The degree-of-disability scale and the codes (Merkzeichen) are defined by German law (Schwerbehindertenausweisverordnung) and have no direct international equivalent.

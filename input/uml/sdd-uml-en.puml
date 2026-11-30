@@ -26,7 +26,7 @@ class "Person" as Person #header:D5E8D4;line:82B366 {
   + Postal code
   + First language
   + Country of birth
-  + Nationality
+  + Citizenship
 }
 class "Intensive Care Medicine" as Intensiv #header:D5E8D4;line:82B366 {
   + Height
@@ -38,26 +38,26 @@ class "Sociodemographic Data Collection" as Erhebung {
   + Collection method
 }
 class "Socioeconomic Factors" as Sozio {
-  + Educational attainment
-  + Vocational training
+  + Education
+  + Vocational qualification
   + Employment status
   + Occupational position
   + Income
 }
-class "Extended Origin" as Herkunft {
-  + Country of birth of the mother
-  + Country of birth of the father
+class "Family Origins" as Herkunft {
+  + Mother's country of birth
+  + Father's country of birth
 }
-class "Life Situation" as Leben {
+class "Living Situation" as Leben {
   + Partnership
-  + Trusted contact person
+  + Trusted person
   + Household size
   + Care/support situation
 }
-class "Severe Disability Certificate" as SBA {
-  + Severe disability certificate present
+class "Severe Disability Pass" as SBA {
+  + Severe disability pass present
   + Degree of disability
-  + {field} Markers (Merkzeichen)
+  + {field} Codes (Merkzeichen)
   + Valid from
   + Valid until
 }

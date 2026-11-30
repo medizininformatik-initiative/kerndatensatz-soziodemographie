@@ -8,20 +8,20 @@ This Implementation Guide includes example instances for all profiles. The examp
 
 * [MII EXA SDD Datenerhebung](Observation-mii-exa-sdd-datenerhebung.html) - Grouping observation that references all individual sociodemographic observations of a patient
 
-**Extended Origin**
+**Family Origins**
 
 * [MII EXA SDD Geburtsland Mutter](Observation-mii-exa-sdd-geburtsland-mutter.html) - Country of birth of the patient's mother
 * [MII EXA SDD Geburtsland Vater](Observation-mii-exa-sdd-geburtsland-vater.html) - Country of birth of the patient's father
 
-**Life Situation**
+**Living Situation**
 
 * [MII EXA SDD Betreuungssituation](Observation-mii-exa-sdd-betreuungssituation.html) - Current care/support situation
 * [MII EXA SDD Haushaltsgroesse](Observation-mii-exa-sdd-haushaltsgroesse.html) - Number of persons permanently living in the person's household
 * [MII EXA SDD Partnerschaft](Observation-mii-exa-sdd-partnerschaft.html) - Current partnership of the person
 * [MII EXA SDD Partnerschaft (keine Angabe)](Observation-mii-exa-sdd-partnerschaft-keine-angabe.html) - Partnership not stated: the respondent declined to answer (dataAbsentReason instead of a value)
-* [MII EXA SDD Schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.html) - Presence of a time-limited severe disability certificate (Schwerbehindertenausweis) with degree of disability, markers (Merkzeichen) and period of validity
-* [MII EXA SDD Schwerbehindertenausweis (unbefristet)](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html) - Presence of a severe disability certificate with unlimited validity: the period of validity has a start but no end
-* [MII EXA SDD Vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.html) - Existence of at least one trusted contact person
+* [MII EXA SDD Schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.html) - Presence of a time-limited severe disability pass (Schwerbehindertenausweis) with degree of disability, codes (Merkzeichen) and period of validity
+* [MII EXA SDD Schwerbehindertenausweis (unbefristet)](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html) - Presence of a severe disability pass with unlimited validity: the period of validity has a start but no end
+* [MII EXA SDD Vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.html) - Existence of at least one trusted person
 
 **Socioeconomic Factors**
 

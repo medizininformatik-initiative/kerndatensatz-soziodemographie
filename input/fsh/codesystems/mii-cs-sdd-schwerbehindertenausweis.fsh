@@ -15,7 +15,7 @@ Description: "Code System für Schwerbehindertenausweis"
 * #gdb ^designation[=].value = "Degree of disability"
 * #merkzeichen "Merkzeichen"
 * #merkzeichen ^designation[+].language = #en
-* #merkzeichen ^designation[=].value = "Markers (Merkzeichen)"
+* #merkzeichen ^designation[=].value = "Codes (Merkzeichen)"
 * #gueltigkeitszeitraum "Gültigkeitszeitraum"
 * #gueltigkeitszeitraum ^designation[+].language = #en
 * #gueltigkeitszeitraum ^designation[=].value = "Period of validity"
