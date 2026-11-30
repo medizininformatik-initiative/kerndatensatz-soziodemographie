@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="mii-cs-sdd-beschaeftigungsstatus-lang"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/StructureDefinition/shareablecodesystem"/>
+  </meta>
+  <language value="de"/>
+  <text>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem mii-cs-sdd-beschaeftigungsstatus-lang</b></p><a name="de-mii-cs-sdd-beschaeftigungsstatus-lang"> </a><a name="de-hcmii-cs-sdd-beschaeftigungsstatus-lang"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: de</p><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html">Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>English (English, en)</b></td></tr><tr><td style="white-space:nowrap">A<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-A"> </a></td><td>Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung</td><td>attending a general education school, studying, vocational training, or retraining</td></tr><tr><td style="white-space:nowrap">B<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-B"> </a></td><td>freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr</td><td>in voluntary military service, in the Federal Volunteer Service (also social, ecological or cultural year)</td></tr><tr><td style="white-space:nowrap">C<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-C"> </a></td><td>Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit</td><td>fully released from work due to caregiving, maternity leave, or parental leave without part-time work</td></tr><tr><td style="white-space:nowrap">D<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-D"> </a></td><td>vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln</td><td>full-time employment</td></tr><tr><td style="white-space:nowrap">E<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-E"> </a></td><td>teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob</td><td>part-time employment, including midi-jobs, but not mini-jobs</td></tr><tr><td style="white-space:nowrap">F<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-F"> </a></td><td>in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)</td><td>in marginal, occasional, short-term, or irregular employment (e.g., €538 job, mini-job, one-euro job, seasonal work)</td></tr><tr><td style="white-space:nowrap">G<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-G"> </a></td><td>Rentner:in, Pensionär:in</td><td>retired</td></tr><tr><td style="white-space:nowrap">H<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-H"> </a></td><td>arbeitslos</td><td>unemployed</td></tr><tr><td style="white-space:nowrap">I<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-I"> </a></td><td>dauerhaft erwerbsunfähig</td><td>permanently unfit to work</td></tr><tr><td style="white-space:nowrap">J<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-J"> </a></td><td>langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)</td><td>illness, accident</td></tr><tr><td style="white-space:nowrap">K<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-K"> </a></td><td>Hausfrau/Hausmann</td><td>housewife/househusband</td></tr><tr><td style="white-space:nowrap">L<a name="de-mii-cs-sdd-beschaeftigungsstatus-lang-L"> </a></td><td>sonstiges, und zwar</td><td>other, namely</td></tr></table></div>
+  </text>
+  <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang"/>
+  <version value="2027.0.0-ballot"/>
+  <name value="MII_CS_SDD_Beschaeftigungsstatus_Lang"/>
+  <title value="MII CS SDD Beschaeftigungsstatus (Langversion)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-11-30T22:53:58+00:00"/>
+  <publisher value="NUM-DIZ"/>
+  <contact>
+    <name value="NUM-DIZ"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.netzwerk-universitaetsmedizin.de"/>
+    </telecom>
+  </contact>
+  <description value="Code System für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="12"/>
+  <concept>
+    <code value="A"/>
+    <display value="Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung"/>
+    <designation>
+      <language value="en"/>
+      <value value="attending a general education school, studying, vocational training, or retraining"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="B"/>
+    <display value="freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr"/>
+    <designation>
+      <language value="en"/>
+      <value value="in voluntary military service, in the Federal Volunteer Service (also social, ecological or cultural year)"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="C"/>
+    <display value="Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit"/>
+    <designation>
+      <language value="en"/>
+      <value value="fully released from work due to caregiving, maternity leave, or parental leave without part-time work"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="D"/>
+    <display value="vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln"/>
+    <designation>
+      <language value="en"/>
+      <value value="full-time employment"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="E"/>
+    <display value="teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob"/>
+    <designation>
+      <language value="en"/>
+      <value value="part-time employment, including midi-jobs, but not mini-jobs"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="F"/>
+    <display value="in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)"/>
+    <designation>
+      <language value="en"/>
+      <value value="in marginal, occasional, short-term, or irregular employment (e.g., €538 job, mini-job, one-euro job, seasonal work)"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="G"/>
+    <display value="Rentner:in, Pensionär:in"/>
+    <designation>
+      <language value="en"/>
+      <value value="retired"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="H"/>
+    <display value="arbeitslos"/>
+    <designation>
+      <language value="en"/>
+      <value value="unemployed"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="I"/>
+    <display value="dauerhaft erwerbsunfähig"/>
+    <designation>
+      <language value="en"/>
+      <value value="permanently unfit to work"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="J"/>
+    <display value="langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)"/>
+    <designation>
+      <language value="en"/>
+      <value value="illness, accident"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="K"/>
+    <display value="Hausfrau/Hausmann"/>
+    <designation>
+      <language value="en"/>
+      <value value="housewife/househusband"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="L"/>
+    <display value="sonstiges, und zwar"/>
+    <designation>
+      <language value="en"/>
+      <value value="other, namely"/>
+    </designation>
+  </concept>
+</CodeSystem>

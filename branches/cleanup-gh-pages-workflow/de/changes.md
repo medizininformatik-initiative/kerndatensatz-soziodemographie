@@ -1,0 +1,104 @@
+# Änderungshistorie - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+
+* [**Inhaltsverzeichnis**](toc.md)
+* **Änderungshistorie**
+
+## Änderungshistorie
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
+Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des Moduls Soziodemographische Daten fest, die neueste Version zuerst. Sie folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/) und dem KDS-CalVer-Schema, das die Seite [Versionierung](version-history.md) beschreibt.
+
+-------
+
+#### Unveröffentlicht
+
+Änderungen aufgrund der Ballot-Kommentare zur Version 2027.0.0-ballot. Die Struktur des Informationsmodells (logisches Modell) ist unverändert.
+
+##### Geändert
+
+* **Nicht abwärtskompatibel:** Die Codes der CodeSystems Ausbildung, Berufliche Stellung (Lang- und Minimalversion), Beschäftigungsstatus (Lang- und Minimalversion), Betreuungssituation und Schulabschluss sind jetzt Buchstaben (A, B, C …) statt Ziffern; die Antwortkategorien selbst sind unverändert. Die Invarianten, die sich auf diese Codes beziehen, wurden angepasst.
+* **Nicht abwärtskompatibel:** MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).
+* **Nicht abwärtskompatibel:** MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente `gueltigkeitszeitraum` mit `valuePeriod` statt zwei dateTime-Komponenten; die Codes `gueltig-von` und `gueltig-bis` wurden durch `gueltigkeitszeitraum` ersetzt. Fehlt `end`, ist der Ausweis unbefristet.
+* **Nicht abwärtskompatibel:** `Observation.code` wurde in folgenden Profilen geändert: 
+*  
+
+| | |
+| :--- | :--- |
+| Schulabschluss: SNOMED CT 276031006 → 105421008 | Educational achievement |
+
+ 
+*  
+
+| | | |
+| :--- | :--- | :--- |
+| Berufliche Stellung: LOINC 67875-5 → 85104-8 | Compensation and sector employment type | , damit es nicht mehr denselben Code wie Beschäftigungsstatus hat |
+
+ 
+*  
+
+| | |
+| :--- | :--- |
+| Partnerschaft: SNOMED CT 224083004 → 408821002 | Lives with partner |
+
+ 
+*  
+
+| | |
+| :--- | :--- |
+| Betreuungssituation: SNOMED CT 305060004 → 224475003 | Detail of care and support circumstances and networks |
+
+ 
+*  
+
+| | |
+| :--- | :--- |
+| Vertrauensperson: SNOMED CT 445091000124106 → 405076007 | Social support status |
+
+ 
+ 
+* `value[x]` ist in allen Profilen der Lebenssituation und der Sozioökonomischen Faktoren jetzt 0..1 und auf jeweils einen Datentyp eingeschränkt; statt eines Werts kann `dataAbsentReason` angegeben werden (Invariante dar-1), passend zu obs-6.
+* MII PR SDD Soziooekonomische Faktoren ist jetzt wie MII PR SDD Lebenssituation ein abstraktes Basisprofil; beide Beschreibungen erklären ihren Zweck.
+*  
+
+| | | |
+| :--- | :--- | :--- |
+| MII PR SDD Haushaltsgroesse: zusätzliche SNOMED-CT-Kodierung 224525003 | Number in household | ;`valueQuantity`hat den festen UCUM-Code`1`. |
+
+ 
+* Beschreibungen geschärft: Schuljahre zählt nur noch Jahre an einer allgemeinbildenden Schule; Partnerschaft bezieht sich auf eine Person aus dem eigenen Haushalt; Vertrauensperson fragt nach dem Vorhandensein einer Vertrauensperson; Beschäftigungsstatus und Berufliche Stellung sind klar voneinander abgegrenzt; Berufliche Stellung und Beschäftigungsstatus erklären Lang- und Minimalversion und deren Quellen.
+* Alle CodeSystems des Moduls sind als deutschsprachig ausgewiesen (`language = de`) und haben für jeden Code eine englische Designation.
+* Titel des logischen Modells: MII LM Soziodemographische Daten.
+
+##### Hinzugefügt
+
+* Beispiele MII EXA SDD Partnerschaft (keine Angabe) mit `dataAbsentReason` und MII EXA SDD Schwerbehindertenausweis (unbefristet).
+* Seiten CodeSystems und ValueSets im Menü Artefakte.
+* Englisches UML-Diagramm; die UML-Diagramme werden jetzt als PlantUML-Quellen gepflegt.
+* Referenzen auf der Seite Datensätze und Beschreibungen; Abschnitt zu Rückmeldungen auf der Seite Hinweise zur Übersetzung.
+* Beschreibung am Ja/Nein-Binding (v2-0136 enthält die Codes des CodeSystems v2-0532) in Schwerbehindertenausweis, Partnerschaft und Vertrauensperson.
+* Kommentar in Geburtsland Mutter/Vater, dass die LOINC-Antwortlisten nicht verwendet werden.
+* Kurzbeschreibungen für alle `hasMember`-Slices in MII PR SDD Datenerhebung.
+
+##### Entfernt
+
+* Beispiel zum jetzt abstrakten Profil MII PR SDD Soziooekonomische Faktoren.
+
+##### Korrigiert
+
+* Datentypen auf der Seite Datensätze und Beschreibungen (unsignedInt/positiveInt statt Integer) und weitere Tabelleneinträge.
+* Tippfehler, Übersetzungen und Seitentitel in beiden Sprachversionen.
+* Einheit im Beispiel Schuljahre (`a`).
+
+#### Version 2027.0.0-ballot
+
+**Datum:** 14.09.2026
+
+#### Version 2027.0.0-ballot.rc1
+
+**Datum:** 31.08.2026
+
+##### Hinzugefügt
+
+* Erstveröffentlichung des Moduls Soziodemographische Daten.
+

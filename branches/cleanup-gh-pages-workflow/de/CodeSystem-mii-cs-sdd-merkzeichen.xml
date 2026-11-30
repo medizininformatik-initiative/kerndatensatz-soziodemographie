@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="mii-cs-sdd-merkzeichen"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/StructureDefinition/shareablecodesystem"/>
+  </meta>
+  <language value="de"/>
+  <text>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem mii-cs-sdd-merkzeichen</b></p><a name="de-mii-cs-sdd-merkzeichen"> </a><a name="de-hcmii-cs-sdd-merkzeichen"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: de</p><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html">Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>English (English, en)</b></td></tr><tr><td style="white-space:nowrap">G<a name="de-mii-cs-sdd-merkzeichen-G"> </a></td><td>G – erhebliche Gehbehinderung</td><td>G – significant impairment of mobility in road traffic</td></tr><tr><td style="white-space:nowrap">aG<a name="de-mii-cs-sdd-merkzeichen-aG"> </a></td><td>aG – außergewöhnliche Gehbehinderung</td><td>aG – exceptional walking difficulty</td></tr><tr><td style="white-space:nowrap">H<a name="de-mii-cs-sdd-merkzeichen-H"> </a></td><td>H – Hilflosigkeit</td><td>H – “helplessness” (as defined in German income tax legislation)</td></tr><tr><td style="white-space:nowrap">B<a name="de-mii-cs-sdd-merkzeichen-B"> </a></td><td>B – Begleitperson</td><td>B – authorization to bring an accompanying person</td></tr><tr><td style="white-space:nowrap">Bl<a name="de-mii-cs-sdd-merkzeichen-Bl"> </a></td><td>Bl – Blindheit</td><td>Bl – blindness</td></tr><tr><td style="white-space:nowrap">Gl<a name="de-mii-cs-sdd-merkzeichen-Gl"> </a></td><td>Gl – Gehörlosigkeit</td><td>Gl – deafness</td></tr><tr><td style="white-space:nowrap">TBl<a name="de-mii-cs-sdd-merkzeichen-TBl"> </a></td><td>TBl – Taubblindheit</td><td>TBl – deaf-blind</td></tr><tr><td style="white-space:nowrap">RF<a name="de-mii-cs-sdd-merkzeichen-RF"> </a></td><td>RF – Rundfunkbeitragsermäßigung</td><td>RF – broadcasting fee reduction</td></tr><tr><td style="white-space:nowrap">1Kl<a name="de-mii-cs-sdd-merkzeichen-1Kl"> </a></td><td>1. Kl. – 1. Klasse (Bahn)</td><td>1. Kl. – first class (rail)</td></tr></table></div>
+  </text>
+  <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"/>
+  <version value="2027.0.0-ballot"/>
+  <name value="MII_CS_Merkzeichen"/>
+  <title value="MII CS SDD Merkzeichen (SGB IX / SchwbAwV)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-11-30T22:53:58+00:00"/>
+  <publisher value="NUM-DIZ"/>
+  <contact>
+    <name value="NUM-DIZ"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.netzwerk-universitaetsmedizin.de"/>
+    </telecom>
+  </contact>
+  <description value="Code System für Merkzeichen (SGB IX / SchwbAwV)"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="9"/>
+  <concept>
+    <code value="G"/>
+    <display value="G – erhebliche Gehbehinderung"/>
+    <designation>
+      <language value="en"/>
+      <value value="G – significant impairment of mobility in road traffic"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="aG"/>
+    <display value="aG – außergewöhnliche Gehbehinderung"/>
+    <designation>
+      <language value="en"/>
+      <value value="aG – exceptional walking difficulty"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="H"/>
+    <display value="H – Hilflosigkeit"/>
+    <designation>
+      <language value="en"/>
+      <value value="H – “helplessness” (as defined in German income tax legislation)"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="B"/>
+    <display value="B – Begleitperson"/>
+    <designation>
+      <language value="en"/>
+      <value value="B – authorization to bring an accompanying person"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="Bl"/>
+    <display value="Bl – Blindheit"/>
+    <designation>
+      <language value="en"/>
+      <value value="Bl – blindness"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="Gl"/>
+    <display value="Gl – Gehörlosigkeit"/>
+    <designation>
+      <language value="en"/>
+      <value value="Gl – deafness"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="TBl"/>
+    <display value="TBl – Taubblindheit"/>
+    <designation>
+      <language value="en"/>
+      <value value="TBl – deaf-blind"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="RF"/>
+    <display value="RF – Rundfunkbeitragsermäßigung"/>
+    <designation>
+      <language value="en"/>
+      <value value="RF – broadcasting fee reduction"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="1Kl"/>
+    <display value="1. Kl. – 1. Klasse (Bahn)"/>
+    <designation>
+      <language value="en"/>
+      <value value="1. Kl. – first class (rail)"/>
+    </designation>
+  </concept>
+</CodeSystem>
