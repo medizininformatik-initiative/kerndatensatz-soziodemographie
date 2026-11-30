@@ -9,13 +9,15 @@ Description: "Aktuelle Betreuungssituation"
 
 * code 1..1 MS
 * code.coding 1..* MS
-* code.coding = $SCT#305060004 // Patient care statuses (finding)
+* code.coding = $SCT#224475003 // Detail of care and support circumstances and networks (observable entity)
 
-* valueCodeableConcept 1..1 MS
+* value[x] only CodeableConcept
+* valueCodeableConcept 0..1 MS
+* obeys dar-1
 * valueCodeableConcept from mii-vs-sdd-betreuungssituation (required)
 
 * valueCodeableConcept.text MS
-* valueCodeableConcept.text ^short = "Freitext bei Code 5 (Anmerkung)"
+* valueCodeableConcept.text ^short = "Freitext bei Code E (Anmerkung)"
 
 * obeys bts-1
 

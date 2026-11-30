@@ -14,7 +14,7 @@ Diese Spezifikation definiert FHIR-Profile zur Erfassung soziodemographischer Me
 <div class="ig-highlight ig-highlight-blue">
 <h5>Implementierende</h5>
 <p>Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.<br/>
-→ siehe <a href="profiles.html">Profile</a> und <a href="logical-models.html">Logische Modelle</a>.</p>
+→ siehe <a href="profiles.html">Profile</a> und <a href="logical-models.html">Logisches Modell</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
@@ -58,18 +58,18 @@ der Fachausschüsse von HL7 Deutschland.
 ### Kontaktinformationen
 * Margaux Gatrio , Berlin Institute of Health at Charité (BIH)
 * Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e.V.
-* Jochen Schmitt, UKDD
-* Daniela Piontek, UKDD
+* Jochen Schmitt, Universitätsklinikum Carl Gustav Carus Dresden
+* Daniela Piontek, Universitätsklinikum Carl Gustav Carus Dresden
 * Rebecca Mukowski-Kickhöfel, Charité - Universitätsmedizin Berlin
 
 Fragen zu dieser Veröffentlichung können auf [chat.fhir.org](https://chat.fhir.org/#narrow/stream/179307-german.2Fmi-initiative) im Stream 'german/mi-initiative' oder auf [mii.zulipchat.com](https://mii.zulipchat.com/#narrow/channel/430086-MII-Kerndatensatz) gestellt werden.
 
 #### Autorinnen und Autoren (alphabetisch)
-* Daniela Piontek, UKDD
-* Jochen Schmitt, UKDD
+* Daniela Piontek, Universitätsklinikum Carl Gustav Carus Dresden
+* Jochen Schmitt, Universitätsklinikum Carl Gustav Carus Dresden
 * Margaux Gatrio , Berlin Institute of Health at Charité (BIH)
-* Matthias Rose, Charité - Universitätsmedizin Berlin
-* Rebecca Mukowski-Kickhöfel, Charité - Universitätsmedizin Berlin
+* Matthias Rose, Charité – Universitätsmedizin Berlin
+* Rebecca Mukowski-Kickhöfel, Charité – Universitätsmedizin Berlin
 * Richard Karsch, Zentralinstitut für Seelische Gesundheit
 * Wolfgang Hoffmann, Universitätsmedizin Greifswald
 

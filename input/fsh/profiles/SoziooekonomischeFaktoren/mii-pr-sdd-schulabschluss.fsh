@@ -9,10 +9,12 @@ Description: "Höchster erreichter allgemeinbildender Schulabschluss"
 
 * code 1..1 MS
 * code.coding 1..* MS
-* code.coding = $SCT#276031006 // Details of education (observable entity)
+* code.coding = $SCT#105421008 // Educational achievement (observable entity)
 
 * value[x] only CodeableConcept
+* valueCodeableConcept 0..1 MS
+* obeys dar-1
 * valueCodeableConcept from mii-vs-sdd-schulabschluss  (required)
 
 * valueCodeableConcept.text MS
-* valueCodeableConcept.text ^short = "Freitext bei Code 9 (anderer Schulabschluss)"
+* valueCodeableConcept.text ^short = "Freitext bei Code I (anderer Schulabschluss)"

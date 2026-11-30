@@ -35,4 +35,5 @@ Description: "Geburtsland der Mutter"
 
 * value[x] only CodeableConcept
 * valueCodeableConcept from mii-vs-sdd-laendercodes  (extensible)
+* valueCodeableConcept ^comment = "Das Geburtsland wird mit ISO 3166-1 alpha-2 (zzgl. Sonderkonzepten für staatenlos und ungeklärt) kodiert. Die am LOINC-Code hinterlegte Antwortliste (LL1067-9, normativ) wird nicht verwendet."
 

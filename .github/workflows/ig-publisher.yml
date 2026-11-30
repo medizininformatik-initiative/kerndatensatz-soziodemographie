@@ -23,6 +23,13 @@ concurrency:
   group: ${{ github.event_name == 'push' && 'gh-pages-writes' || format('ig-readonly-{0}', github.run_id) }}
   queue: max
 
+env:
+  # Pinned toolchain, same versions as the Studie module (mii-kds-module-template).
+  PUBLISHER_VERSION: "2.3.2"
+  PUBLISHER_SHA256: "07c576024df917cc1f879b6b5a64147cd0222d5b4129688e8f0ad9ccce58b1d5"
+  SUSHI_VERSION: "3.20.1"
+  JEKYLL_VERSION: "4.4.1"
+
 jobs:
 
   build:
@@ -32,93 +39,105 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
+      - name: Set up Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "22"
+
+      - name: Set up Java (for the IG Publisher)
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5.7.0
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      # The IG Publisher shells out to `jekyll` to render the HTML pages; it is
+      # not pre-installed on the runner.
+      - name: Set up Ruby (for Jekyll)
+        uses: ruby/setup-ruby@95ef2b042f9d7a56d8268cba8559e2842e2ad01b # v1.321.0
+        with:
+          ruby-version: "3.3"
+
+      - name: Install Jekyll
+        run: gem install jekyll -v "${JEKYLL_VERSION}"
+
       - name: Install Graphviz
         run: |
           sudo apt-get update
           sudo apt-get install -y graphviz
 
-      - name: Create NGINX config and certificates
+      # Run SUSHI (FSH -> FHIR conversion)
+      - name: Run SUSHI
+        run: |
+          set -euo pipefail
+          npm install --global "fsh-sushi@${SUSHI_VERSION}"
+          sushi .
+          test -d fsh-generated/resources
+
+      # Prefer the MII terminology server through the client-certificate NGINX
+      # proxy; without the certificate (e.g. PRs from forks) fall back to the
+      # public HL7 server instead of failing the build.
+      - name: Select terminology server
+        id: tx
         shell: bash
         env:
           CDS_DEV_CLIENT_CERT: ${{ secrets.CDS_DEV_CLIENT_CERT }}
           CDS_DEV_CLIENT_KEY: ${{ secrets.CDS_DEV_CLIENT_KEY }}
           CDS_DEV_CLIENT_CERT_PASSWORD: ${{ secrets.CDS_DEV_CLIENT_CERT_PASSWORD }}
         run: |
-          mkdir -p nginx/certs
-
-          # Download the NGINX config
-          curl -sSL -o nginx/nginx.conf https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatz-meta/refs/heads/master/.github/workflows/nginx.conf
-
-          # Decode and save the client certificate and key
-          echo "$CDS_DEV_CLIENT_CERT" | base64 -d > nginx/certs/client-cert.pem
-          echo "$CDS_DEV_CLIENT_KEY" | base64 -d > nginx/certs/client-key-encrypted.key
-
-          # Decrypt the private key using OpenSSL
-          openssl rsa -in nginx/certs/client-key-encrypted.key -out nginx/certs/client-key.key -passin env:CDS_DEV_CLIENT_CERT_PASSWORD
-
-      - name: Start NGINX Proxy
-        run: |
-          docker run -d --name nginx-proxy \
-            -v $PWD/nginx/nginx.conf:/etc/nginx/nginx.conf:ro \
-            -v $PWD/nginx/certs:/etc/nginx/certs:ro \
-            -p 8090:80 \
-            nginx:alpine
-
-          sleep 5
-
-          for i in {1..10}; do
-            if curl --head --silent --fail http://localhost:8090; then
-              echo "NGINX is responding."
-              break
-            else
-              echo "NGINX not responding. Attempt $i"
+          set -euo pipefail
+          if [[ -n "${CDS_DEV_CLIENT_CERT}" ]] && [[ -n "${CDS_DEV_CLIENT_KEY}" ]] && [[ -n "${CDS_DEV_CLIENT_CERT_PASSWORD}" ]]; then
+            nginx_dir="${RUNNER_TEMP}/nginx"
+            mkdir -p "${nginx_dir}/certs"
+            curl --fail --location --silent --show-error \
+              "https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatz-meta/1db2e534704d92e5ee0cde663ce3e7ccd8825fa7/.github/workflows/nginx.conf" \
+              --output "${nginx_dir}/nginx.conf"
+            printf '%s' "${CDS_DEV_CLIENT_CERT}" | base64 --decode > "${nginx_dir}/certs/client-cert.pem"
+            printf '%s' "${CDS_DEV_CLIENT_KEY}" | base64 --decode > "${nginx_dir}/certs/client-key-encrypted.key"
+            openssl rsa \
+              -in "${nginx_dir}/certs/client-key-encrypted.key" \
+              -out "${nginx_dir}/certs/client-key.key" \
+              -passin env:CDS_DEV_CLIENT_CERT_PASSWORD
+            chmod 600 "${nginx_dir}/certs/"*
+            docker run --detach --name nginx-proxy \
+              --volume "${nginx_dir}/nginx.conf:/etc/nginx/nginx.conf:ro" \
+              --volume "${nginx_dir}/certs:/etc/nginx/certs:ro" \
+              --publish 8090:80 \
+              nginx:1.30.4-alpine@sha256:97d490c12ba55b4946b01546d1c3ed324e8d41ab1c9fcb2a616aa470620e5b46
+            ready=false
+            for _ in {1..15}; do
+              if curl --head --silent --fail http://127.0.0.1:8090 >/dev/null; then ready=true; break; fi
               sleep 2
-              if [ $i -eq 10 ]; then
-                echo "NGINX is still not responding after $i attempts."
-                docker logs nginx-proxy
-                exit 1
-              fi
-            fi
-          done
+            done
+            if [[ "${ready}" != "true" ]]; then docker logs nginx-proxy; exit 1; fi
+            echo "tx=http://127.0.0.1:8090/fhir" >> "${GITHUB_OUTPUT}"
+            echo "Terminology: MII terminology server via client-certificate proxy" >> "${GITHUB_STEP_SUMMARY}"
+          else
+            echo "tx=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
+            echo "::notice::No client certificate configured, falling back to the public HL7 terminology server https://tx.fhir.org. Some MII-specific value sets may not fully expand."
+            echo "Terminology: public HL7 fallback (https://tx.fhir.org)" >> "${GITHUB_STEP_SUMMARY}"
+          fi
 
-      # Run SUSHI (FSH -> FHIR conversion)
-      - name: Run SUSHI
-        run: docker run --rm --network host -v $PWD:/workspace -v /usr/bin/dot:/usr/local/bin/dot:ro -v /usr/lib/x86_64-linux-gnu:/usr/host/lib:ro -e LD_LIBRARY_PATH=/usr/host/lib -w /workspace ghcr.io/gefyra/ig-publisher-with-snapshot-support:latest sushi .
-      
-      # Recent IG Publisher builds enforce SSRF protection by default, which refuses
-      # non-https and non-public (loopback) terminology server URLs. Our tx server is the
-      # local NGINX mTLS proxy at http://127.0.0.1:8090, so it must be explicitly allowlisted.
-      - name: Allow local terminology proxy for SSRF protection
-        run: |
-          cat > "$PWD/fhir-settings.json" <<'EOF'
-          {
-            "servers": [
-              {
-                "url": "http://127.0.0.1:8090/fhir",
-                "allowHttp": true,
-                "allowPrivateNetwork": true
-              }
-            ]
-          }
-          EOF
-
-      # Run the HL7 FHIR IG Publisher
+      # Run the HL7 FHIR IG Publisher (SUSHI already ran). Recent IG Publisher
+      # builds enforce SSRF protection, which refuses the local plain-HTTP NGINX
+      # proxy; .github/fhir-settings.json allowlists it.
       - name: Build IG
+        shell: bash
+        env:
+          TX_URL: ${{ steps.tx.outputs.tx }}
         run: |
           set -euo pipefail
-          docker run --rm --network host -v $PWD:/workspace -v /usr/bin/dot:/usr/local/bin/dot:ro -v /usr/lib/x86_64-linux-gnu:/usr/host/lib:ro -v "$PWD/fhir-settings.json:/root/.fhir/fhir-settings.json:ro" -e LD_LIBRARY_PATH=/usr/host/lib -w /workspace ghcr.io/gefyra/ig-publisher-with-snapshot-support:latest sh -c "igpublisher -ig ig.ini -tx http://127.0.0.1:8090/fhir"
+          publisher_url="https://github.com/HL7/fhir-ig-publisher/releases/download/${PUBLISHER_VERSION}/publisher.jar"
+          curl --fail --location --silent --show-error "${publisher_url}" --output "${RUNNER_TEMP}/publisher.jar"
+          echo "${PUBLISHER_SHA256}  ${RUNNER_TEMP}/publisher.jar" | sha256sum --check
+          java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" -ig ig.ini -tx "${TX_URL}" \
+            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json"
           test -s output/index.html
           test -s output/qa.json
           jq empty output/qa.json
-      
-      - name: Cleanup NGINX
-        if: always()
-        run: |
-          docker stop nginx-proxy || true
-          docker rm nginx-proxy || true
 
-      - name: Fix output directory permissions
-        run: sudo chown -R $USER:$USER output
+      - name: Stop terminology proxy
+        if: always()
+        run: docker rm --force nginx-proxy >/dev/null 2>&1 || true
 
       - name: Restore localized table backgrounds
         shell: bash

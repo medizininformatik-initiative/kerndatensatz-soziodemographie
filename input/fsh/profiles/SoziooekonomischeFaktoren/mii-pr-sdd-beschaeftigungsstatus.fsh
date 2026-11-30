@@ -2,7 +2,7 @@ Profile: MII_PR_SDD_Beschaeftigungsstatus
 Parent: MII_PR_SDD_SoziooekonomischeFaktoren 
 Id: mii-pr-sdd-beschaeftigungsstatus
 Title: "MII PR SDD Beschäftigungsstatus"
-Description: "Aktuell hauptsächlich ausgeübte Tätigkeit"
+Description: "Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024, angepasst) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben."
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^status = #draft
@@ -12,7 +12,8 @@ Description: "Aktuell hauptsächlich ausgeübte Tätigkeit"
 * code.coding = $LNC#67875-5 // Employment status - current
 
 * value[x] only CodeableConcept
-* valueCodeableConcept 1..1 MS
+* valueCodeableConcept 0..1 MS
+* obeys dar-1
 * valueCodeableConcept.coding 1..1 MS
 * valueCodeableConcept.coding ^slicing.discriminator.type = #pattern
 * valueCodeableConcept.coding ^slicing.discriminator.path = "$this"
@@ -20,6 +21,8 @@ Description: "Aktuell hauptsächlich ausgeübte Tätigkeit"
 * valueCodeableConcept.coding contains
     lang 0..1 MS and
     minimal 0..1 MS
+* valueCodeableConcept.coding[lang] ^short = "Langversion (Demographische Standards 2024, angepasst)"
+* valueCodeableConcept.coding[minimal] ^short = "Minimalversion (AG KDS-Modul Soziodemographische Daten)"
 
 * valueCodeableConcept.coding[lang].system 1.. MS
 * valueCodeableConcept.coding[lang].system = $mii-cs-sdd-beschaeftigungsstatus-lang
@@ -30,6 +33,6 @@ Description: "Aktuell hauptsächlich ausgeübte Tätigkeit"
 * valueCodeableConcept.coding[minimal] from mii-vs-sdd-beschaeftigungsstatus-minimal (required)
 
 * valueCodeableConcept.text MS
-* valueCodeableConcept.text ^short = "Freitext bei Code 12 der Langversion (sonstiges)"
+* valueCodeableConcept.text ^short = "Freitext bei Code L der Langversion (sonstiges)"
 
 * obeys bs-1

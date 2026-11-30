@@ -1,5 +1,3 @@
-#### Terminologie
-
 Die Kodierungen des Moduls basieren überwiegend auf den Demographischen Standards 2024 von GESIS. Einzelne Kodierungen wurden für die Anwendung im klinischen Alltag vereinfacht; weitere Kodierungen wurden durch die Arbeitsgruppe für das Modul Soziodemographische Daten entwickelt.
 
 Die Länderangaben zu Geburtsland und Staatsangehörigkeit sollen mit ISO 3166-1 Alpha-2 abgebildet werden. Die Erstsprache soll mit ISO 639 kodiert werden.
@@ -23,7 +21,7 @@ Die Kodierung der Merkzeichen des Schwerbehindertenausweises orientiert sich an 
 | Berufliche Stellung Minimalversion | AG-eigene vereinfachte Kodierung |
 | Einkommen | Demographische Standards 2024, zusammengefasste Kategorien |
 | Erhebungsmethode | AG KDS-Modul Soziodemographische Daten |
-| Partnerschaft | AG KDS-Modul Soziodemographische Daten |
+| Partnerschaft | Demographische Standards 2024 |
 | Vertrauensperson | AG KDS-Modul Soziodemographische Daten |
 | Betreuungssituation | AG KDS-Modul Soziodemographische Daten |
 | Vorliegen Schwerbehindertenausweis | AG KDS-Modul Soziodemographische Daten |

@@ -1,10 +1,8 @@
-### Logical Model
-
-Logical models provide a conceptual view of the data structures defined in this implementation guide. They represent the data elements and their relationships independent of the FHIR resource structure.
+The logical model provides a conceptual view of the data structures defined in this implementation guide. It represents the data elements and their relationships independent of the FHIR resource structure.
 
 
-* [Soziodemographie Logical Model](StructureDefinition-mii-lm-sdd.html) - Conceptual model for patient demographics, vital status, and identifying information
+* [Sociodemographic Data Logical Model](StructureDefinition-mii-lm-sdd.html) - Conceptual model of a sociodemographic data collection, covering personal information, socioeconomic factors, family origins and living situation
 
 ---
 
-For the corresponding FHIR resource profiles that implement these logical models, see [Profiles](profiles.html).
+For the corresponding FHIR resource profiles that implement this logical model, see [Profiles](profiles.html).
