@@ -2,7 +2,7 @@ The codings of the module are predominantly based on the GESIS Demographic Stand
 
 Country information for country of birth and citizenship is to be represented using ISO 3166-1 Alpha-2. First language is to be coded using ISO 639.
 
-The coding of the codes (Merkzeichen) on the severe disability pass (Schwerbehindertenausweis) is based on the relevant provisions of the Severe Disability Certificate Ordinance (Schwerbehindertenausweisverordnung).
+The coding of the code (Merkzeichen) on the severe disability pass (Schwerbehindertenausweis) is based on the relevant provisions of the Severe Disability Certificate Ordinance (Schwerbehindertenausweisverordnung).
 
 | Merkmal | Vorgesehene Terminologie bzw. Kodierung |
 | --- | --- |

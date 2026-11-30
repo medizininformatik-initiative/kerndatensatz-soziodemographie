@@ -12,26 +12,26 @@ Description: "Code System für Berufliche Stellung (Langversion). Antwortkategor
 * insert PR_CS_VS_Version
 * #A "Selbstständige:r Landwirt:in oder Genossenschaftsbauer"
 * #A ^designation[+].language = #en
-* #A ^designation[=].value = "self-employed farmer or member of an agricultural cooperative"
+* #A ^designation[=].value = "self-employed farmer or cooperative farmer"
 * #B "Akademiker:in in freiem Beruf (Arzt/Ärztin, Rechtsanwalt/Rechtsanwältin, Steuerberater:in o. ä.)"
 * #B ^designation[+].language = #en
-* #B ^designation[=].value = "academic in a liberal profession (physician, lawyer, tax consultant or similar)"
+* #B ^designation[=].value = "academic in a freelance profession (doctor, lawyer, tax advisor, etc.)"
 * #C "Selbstständig im Handel, im Gastgewerbe, im Handwerk, in der Industrie, in der Dienstleistung, auch Ich-AG oder Mitglied einer Produktionsgenossenschaft des Handwerks (PGH) in der DDR"
 * #C ^designation[+].language = #en
-* #C ^designation[=].value = "self-employed in trade, hospitality, crafts, industry or services, including one-person business (Ich-AG) or member of a crafts production cooperative (PGH) in the GDR"
+* #C ^designation[=].value = "self-employed in retail, hospitality, skilled trades, industry, or services, also self-employed in a one-person company"
 * #D "Beamter/Beamtin, Richter:in, Berufssoldat:in"
 * #D ^designation[+].language = #en
-* #D ^designation[=].value = "civil servant, judge, career soldier"
+* #D ^designation[=].value = "public official (not including candidates), judge"
 * #E "Angestellte:r (Angestellte sind Beschäftigte mit überwiegend geistiger Arbeit/Bürotätigkeiten)"
 * #E ^designation[+].language = #en
-* #E ^designation[=].value = "salaried employee (employees performing predominantly intellectual work/office work)"
+* #E ^designation[=].value = "salary earner (employees who predominantly perform intellectual/office work)"
 * #F "Arbeiter:in (Arbeiter verrichten mehrheitlich körperliche Arbeit)"
 * #F ^designation[+].language = #en
-* #F ^designation[=].value = "worker (workers performing predominantly manual work)"
+* #F ^designation[=].value = "wage earner (workers who primarily perform physical work)"
 * #G "in einer beruflichen Ausbildung/Lehre"
 * #G ^designation[+].language = #en
 * #G ^designation[=].value = "in vocational training/apprenticeship"
 * #H "mithelfende:r Familienangehörige:r"
 * #H ^designation[+].language = #en
-* #H ^designation[=].value = "contributing family member"
+* #H ^designation[=].value = "unpaid family worker in a family business"
 

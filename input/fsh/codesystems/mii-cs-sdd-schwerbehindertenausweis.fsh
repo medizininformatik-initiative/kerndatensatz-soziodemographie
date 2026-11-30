@@ -12,10 +12,10 @@ Description: "Code System für Schwerbehindertenausweis"
 * insert PR_CS_VS_Version
 * #gdb "Grad der Behinderung"
 * #gdb ^designation[+].language = #en
-* #gdb ^designation[=].value = "Degree of disability"
+* #gdb ^designation[=].value = "degree of disability"
 * #merkzeichen "Merkzeichen"
 * #merkzeichen ^designation[+].language = #en
-* #merkzeichen ^designation[=].value = "Codes (Merkzeichen)"
+* #merkzeichen ^designation[=].value = "code (Merkzeichen)"
 * #gueltigkeitszeitraum "Gültigkeitszeitraum"
 * #gueltigkeitszeitraum ^designation[+].language = #en
 * #gueltigkeitszeitraum ^designation[=].value = "Period of validity"

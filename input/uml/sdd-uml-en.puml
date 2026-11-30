@@ -57,7 +57,7 @@ class "Living Situation" as Leben {
 class "Severe Disability Pass" as SBA {
   + Severe disability pass present
   + Degree of disability
-  + {field} Codes (Merkzeichen)
+  + {field} Code (Merkzeichen)
   + Valid from
   + Valid until
 }

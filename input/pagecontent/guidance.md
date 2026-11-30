@@ -68,7 +68,7 @@ The module includes information from the following areas:
 5. Severe Disability Pass (Schwerbehindertenausweis)[^sba]
    - presence of a severe disability pass;
    - degree of disability (Grad der Behinderung, GdB);
-   - codes (Merkzeichen);
+   - code (Merkzeichen);
    - period of validity.
 
 The central entity of the module is the Sociodemography data collection. It describes the context of a specific data collection event and bundles the information documented at that point in time.
@@ -108,4 +108,4 @@ For the KDS-wide conformance requirements see the
 [Conformance rules of the Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance);
 for the technical artifacts see [Profiles](profiles.html).
 
-[^sba]: The severe disability pass is a German national concept: an official ID document issued under the German Social Code Book IX (SGB IX) to persons with a degree of disability of at least 50. The degree-of-disability scale and the codes (Merkzeichen) are defined by German law (Schwerbehindertenausweisverordnung) and have no direct international equivalent.
+[^sba]: The severe disability pass is a German national concept: an official ID document issued under the German Social Code Book IX (SGB IX) to persons with a degree of disability of at least 50. The degree-of-disability scale and the code (Merkzeichen) are defined by German law (Schwerbehindertenausweisverordnung) and have no direct international equivalent.

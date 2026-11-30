@@ -12,15 +12,15 @@ Description: "Code System für Berufliche Stellung (Minimalversion). Vereinfacht
 * insert PR_CS_VS_Version
 * #A "Arbeiter"
 * #A ^designation[+].language = #en
-* #A ^designation[=].value = "Workers"
+* #A ^designation[=].value = "wage earner"
 * #B "Selbständige einschließlich mithelfender Familienangehöriger"
 * #B ^designation[+].language = #en
-* #B ^designation[=].value = "Self-employed, including contributing family members"
+* #B ^designation[=].value = "self-employed, including unpaid family worker"
 * #C "Angestellte"
 * #C ^designation[+].language = #en
-* #C ^designation[=].value = "Salaried employees"
+* #C ^designation[=].value = "salary earner"
 * #D "Beamte"
 * #D ^designation[+].language = #en
-* #D ^designation[=].value = "Civil servants"
+* #D ^designation[=].value = "public official"
 
 

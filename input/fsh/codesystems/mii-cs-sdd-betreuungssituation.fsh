@@ -12,7 +12,7 @@ Description: "Code System für Betreuungssituation"
 * insert PR_CS_VS_Version
 * #A "Keine Betreuung"
 * #A ^designation[+].language = #en
-* #A ^designation[=].value = "No care"
+* #A ^designation[=].value = "no care"
 * #B "Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)"
 * #B ^designation[+].language = #en
 * #B ^designation[=].value = "Care on request (e.g. assisted living, home emergency call system)"

@@ -12,28 +12,28 @@ Description: "Code System für Schulabschluss"
 * insert PR_CS_VS_Version
 * #A "noch Schüler:in an einer allgemeinbildenden Schule"
 * #A ^designation[+].language = #en
-* #A ^designation[=].value = "still a pupil at a general education school"
+* #A ^designation[=].value = "still a student at a general education school"
 * #B "von der Schule abgegangen ohne Schulabschluss"
 * #B ^designation[+].language = #en
-* #B ^designation[=].value = "left school without a school-leaving qualification"
+* #B ^designation[=].value = "left school without a school leaving certificate"
 * #C "Hauptschulabschluss, Volksschulabschluss oder vergleichbarer Abschluss"
 * #C ^designation[+].language = #en
-* #C ^designation[=].value = "lower secondary school leaving certificate (Hauptschulabschluss, Volksschulabschluss) or equivalent"
+* #C ^designation[=].value = "secondary general school certificate"
 * #D "Polytechnische Oberschule der DDR mit Abschluss der 8. oder 9. Klasse"
 * #D ^designation[+].language = #en
-* #D ^designation[=].value = "polytechnic secondary school of the GDR, completed 8th or 9th grade"
+* #D ^designation[=].value = "school certificate of general education in the GDR obtained after grade 8 or 9"
 * #E "Realschulabschluss, Mittlere Reife oder vergleichbarer Abschluss"
 * #E ^designation[+].language = #en
-* #E ^designation[=].value = "intermediate school leaving certificate (Realschulabschluss, Mittlere Reife) or equivalent"
+* #E ^designation[=].value = "intermediate school certificate, intermediate school-leaving certificate or equivalent"
 * #F "Polytechnische Oberschule der DDR mit Abschluss der 10. Klasse"
 * #F ^designation[+].language = #en
-* #F ^designation[=].value = "polytechnic secondary school of the GDR, completed 10th grade"
+* #F ^designation[=].value = "school certificate of general education in the GDR obtained after grade 10"
 * #G "Fachhochschulreife"
 * #G ^designation[+].language = #en
-* #G ^designation[=].value = "entrance qualification for universities of applied sciences (Fachhochschulreife)"
+* #G ^designation[=].value = "entrance qualification for universities of applied sciences"
 * #H "Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre"
 * #H ^designation[+].language = #en
-* #H ^designation[=].value = "general or subject-specific higher education entrance qualification (Abitur), Gymnasium or extended secondary school of the GDR (EOS), including EOS with vocational training"
+* #H ^designation[=].value = "higher education entrance qualification (general or subject-restricted)"
 * #I "anderer Schulabschluss, und zwar"
 * #I ^designation[+].language = #en
-* #I ^designation[=].value = "other school-leaving qualification, namely"
+* #I ^designation[=].value = "another school leaving certificate (e.g., from another country), namely"
