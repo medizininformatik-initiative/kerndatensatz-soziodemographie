@@ -15,5 +15,6 @@ Description: "Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt. 
 * valueCodeableConcept 0..1 MS
 * obeys dar-1
 * valueCodeableConcept from $V2_YesNo_VS (required)
+* valueCodeableConcept ^binding.description = "Ja/Nein. Das ValueSet v2-0136 enthält trotz seines Namens die Codes Y und N aus dem CodeSystem http://terminology.hl7.org/CodeSystem/v2-0532; Codings müssen daher dieses System verwenden."
 * valueCodeableConcept ^short = "Lebt zurzeit mit einer Person aus dem eigenen Haushalt in einer Partnerschaft (ja/nein)"
 * component 0..0
