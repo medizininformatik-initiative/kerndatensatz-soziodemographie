@@ -14,7 +14,7 @@ Für diesen Implementierungsleitfaden wurden die folgenden Profile definiert.
 * [MII PR SDD Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.html) - Abstraktes Basisprofil: legt die Vorgaben, die für alle folgenden Profile der Lebenssituation gelten (Kategorien, Patientenbezug, Erhebungszeitpunkt, dataAbsentReason), einmal zentral fest. Es wird nicht direkt instanziiert; Instanzen entsprechen immer einem der abgeleiteten Profile.
 * [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.html) - Aktuelle Betreuungssituation
 * [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.html) - Anzahl der Personen, die ständig im Haushalt der Person leben
-* [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.html) - Aktuelle Partnerschaft der Person
+* [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.html) - Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt
 * [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html) - Vorliegen eines Schwerbehindertenausweises des Patienten
 * [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.html) - Existenz mind. einer Person, der die Person uneingeschränkt vertrauen und mit der die Person persönliche Dinge besprechen kann
 

@@ -20,7 +20,7 @@ The coding of the code (Merkzeichen) on the severe disability pass (Schwerbehind
 | Berufliche Stellung Minimalversion | AG-eigene vereinfachte Kodierung |
 | Einkommen | Demographische Standards 2024, zusammengefasste Kategorien |
 | Erhebungsmethode | AG KDS-Modul Soziodemographische Daten |
-| Partnerschaft | AG KDS-Modul Soziodemographische Daten |
+| Partnerschaft | Demographische Standards 2024 |
 | Vertrauensperson | AG KDS-Modul Soziodemographische Daten |
 | Betreuungssituation | AG KDS-Modul Soziodemographische Daten |
 | Vorliegen Schwerbehindertenausweis | AG KDS-Modul Soziodemographische Daten |
