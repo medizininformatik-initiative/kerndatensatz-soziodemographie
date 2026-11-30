@@ -4,7 +4,7 @@
   "name": "MII_VS_SDD_Beschaeftigungsstatus_Minimal",
   "id": "mii-vs-sdd-beschaeftigungsstatus-minimal",
   "title": "MII VS SDD Beschaeftigungsstatus (Minimalversion)",
-  "description": "Value Set für Beschäftigungsstatus (Minimalversion)",
+  "description": "Value Set für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-beschaeftigungsstatus-minimal",
   "meta": {
     "profile": [

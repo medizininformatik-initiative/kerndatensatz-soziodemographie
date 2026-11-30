@@ -9,24 +9,54 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation",
   "concept": [
     {
-      "code": "1",
-      "display": "Keine Betreuung"
+      "code": "A",
+      "display": "Keine Betreuung",
+      "designation": [
+        {
+          "language": "en",
+          "value": "no care"
+        }
+      ]
     },
     {
-      "code": "2",
-      "display": "Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf) "
+      "code": "B",
+      "display": "Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Care on request (e.g. assisted living, home emergency call system)"
+        }
+      ]
     },
     {
-      "code": "3",
-      "display": "Zeitweise Betreuung (z. B. ambulante Pflege)"
+      "code": "C",
+      "display": "Zeitweise Betreuung (z. B. ambulante Pflege)",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Temporary care (e.g. outpatient nursing care)"
+        }
+      ]
     },
     {
-      "code": "4",
-      "display": "Dauerhafte Betreuung (z. B. Pflegeheim)"
+      "code": "D",
+      "display": "Dauerhafte Betreuung (z. B. Pflegeheim)",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Permanent care (e.g. nursing home)"
+        }
+      ]
     },
     {
-      "code": "5",
-      "display": "Anmerkung"
+      "code": "E",
+      "display": "Anmerkung",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Comment"
+        }
+      ]
     }
   ],
   "meta": {
@@ -36,6 +66,7 @@
   },
   "experimental": false,
   "caseSensitive": true,
+  "language": "de",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {

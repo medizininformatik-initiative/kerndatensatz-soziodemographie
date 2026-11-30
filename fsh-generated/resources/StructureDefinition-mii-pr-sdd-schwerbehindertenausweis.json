@@ -31,9 +31,16 @@
         "path": "Observation",
         "constraint": [
           {
+            "key": "dar-1",
+            "severity": "error",
+            "human": "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+            "expression": "value.exists() xor dataAbsentReason.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis"
+          },
+          {
             "key": "sba-1",
             "severity": "error",
-            "human": "Details (GdB, Merkzeichen, Gültigkeitszeitraum) nur zulässig, wenn ein Schwerbehindertenausweis vorliegt (valueCodeableConcept = ja/Code 1).",
+            "human": "Details (GdB, Merkzeichen, Gültigkeitszeitraum) nur zulässig, wenn ein Schwerbehindertenausweis vorliegt (valueCodeableConcept = ja/Code Y).",
             "expression": "component.exists() implies value.ofType(CodeableConcept).coding.where(system = 'http://terminology.hl7.org/CodeSystem/v2-0532' and code = 'Y').exists()",
             "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis"
           }
@@ -57,32 +64,17 @@
       {
         "id": "Observation.value[x]",
         "path": "Observation.value[x]",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "type",
-              "path": "$this"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        }
-      },
-      {
-        "id": "Observation.value[x]:valueCodeableConcept",
-        "path": "Observation.value[x]",
-        "sliceName": "valueCodeableConcept",
         "short": "Vorliegen eines Schwerbehindertenausweises",
-        "min": 0,
-        "max": "1",
         "type": [
           {
             "code": "CodeableConcept"
           }
         ],
+        "mustSupport": true,
         "binding": {
           "strength": "required",
-          "valueSet": "http://terminology.hl7.org/ValueSet/v2-0136"
+          "valueSet": "http://terminology.hl7.org/ValueSet/v2-0136",
+          "description": "Ja/Nein. Das ValueSet v2-0136 enthält trotz seines Namens die Codes Y und N aus dem CodeSystem http://terminology.hl7.org/CodeSystem/v2-0532; Codings müssen daher dieses System verwenden."
         }
       },
       {
@@ -113,8 +105,7 @@
           "coding": [
             {
               "code": "gdb",
-              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-              "display": "Grad der Behinderung"
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis"
             }
           ]
         }
@@ -156,8 +147,7 @@
           "coding": [
             {
               "code": "merkzeichen",
-              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-              "display": "Merkzeichen"
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis"
             }
           ]
         }
@@ -176,64 +166,49 @@
         }
       },
       {
-        "id": "Observation.component:gueltigVon",
+        "id": "Observation.component:gueltigkeitszeitraum",
         "path": "Observation.component",
-        "sliceName": "gueltigVon",
+        "sliceName": "gueltigkeitszeitraum",
         "min": 0,
         "max": "1",
         "mustSupport": true
       },
       {
-        "id": "Observation.component:gueltigVon.code",
+        "id": "Observation.component:gueltigkeitszeitraum.code",
         "path": "Observation.component.code",
         "patternCodeableConcept": {
           "coding": [
             {
-              "code": "gueltig-von",
-              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-              "display": "Gültigkeitszeitraum von"
+              "code": "gueltigkeitszeitraum",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis"
             }
           ]
         }
       },
       {
-        "id": "Observation.component:gueltigVon.value[x]",
+        "id": "Observation.component:gueltigkeitszeitraum.value[x]",
         "path": "Observation.component.value[x]",
+        "short": "Gültigkeitszeitraum laut Schwerbehindertenausweis",
+        "min": 1,
         "type": [
           {
-            "code": "dateTime"
+            "code": "Period"
           }
-        ]
-      },
-      {
-        "id": "Observation.component:gueltigBis",
-        "path": "Observation.component",
-        "sliceName": "gueltigBis",
-        "min": 0,
-        "max": "1",
+        ],
         "mustSupport": true
       },
       {
-        "id": "Observation.component:gueltigBis.code",
-        "path": "Observation.component.code",
-        "patternCodeableConcept": {
-          "coding": [
-            {
-              "code": "gueltig-bis",
-              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-              "display": "Gültigkeitszeitraum bis"
-            }
-          ]
-        }
+        "id": "Observation.component:gueltigkeitszeitraum.value[x].start",
+        "path": "Observation.component.value[x].start",
+        "short": "Beginn der Gültigkeit",
+        "mustSupport": true
       },
       {
-        "id": "Observation.component:gueltigBis.value[x]",
-        "path": "Observation.component.value[x]",
-        "type": [
-          {
-            "code": "dateTime"
-          }
-        ]
+        "id": "Observation.component:gueltigkeitszeitraum.value[x].end",
+        "path": "Observation.component.value[x].end",
+        "short": "Ende der Gültigkeit; fehlt bei unbefristetem Ausweis",
+        "comment": "Fehlt end, ist der Ausweis unbefristet (laut FHIR dauert der Zeitraum dann an). Ist das Ende nicht bekannt, end mit der Extension data-absent-reason (Code unknown) angeben, damit es nicht als unbefristet gelesen wird.",
+        "mustSupport": true
       }
     ]
   }

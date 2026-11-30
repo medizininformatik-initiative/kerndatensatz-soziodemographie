@@ -33,6 +33,7 @@
     ],
     "text": "Höchster beruflicher Ausbildungsabschluss"
   },
+  "language": "de",
   "status": "final",
   "subject": {
     "reference": "Patient/mii-exa-sdd-patient"
@@ -41,7 +42,7 @@
   "valueCodeableConcept": {
     "coding": [
       {
-        "code": "6",
+        "code": "F",
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung",
         "display": "Bachelor, Diplom (FH)"
       }

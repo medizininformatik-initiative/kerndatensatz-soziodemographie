@@ -10,39 +10,93 @@
   "concept": [
     {
       "code": "G",
-      "display": "G – erhebliche Gehbehinderung"
+      "display": "G – erhebliche Gehbehinderung",
+      "designation": [
+        {
+          "language": "en",
+          "value": "G – significant impairment of mobility in road traffic"
+        }
+      ]
     },
     {
       "code": "aG",
-      "display": "aG – außergewöhnliche Gehbehinderung"
+      "display": "aG – außergewöhnliche Gehbehinderung",
+      "designation": [
+        {
+          "language": "en",
+          "value": "aG – exceptional walking difficulty"
+        }
+      ]
     },
     {
       "code": "H",
-      "display": "H – Hilflosigkeit"
+      "display": "H – Hilflosigkeit",
+      "designation": [
+        {
+          "language": "en",
+          "value": "H – “helplessness” (as defined in German income tax legislation)"
+        }
+      ]
     },
     {
       "code": "B",
-      "display": "B – Begleitperson"
+      "display": "B – Begleitperson",
+      "designation": [
+        {
+          "language": "en",
+          "value": "B – authorization to bring an accompanying person"
+        }
+      ]
     },
     {
       "code": "Bl",
-      "display": "Bl – Blindheit"
+      "display": "Bl – Blindheit",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Bl – blindness"
+        }
+      ]
     },
     {
       "code": "Gl",
-      "display": "Gl – Gehörlosigkeit"
+      "display": "Gl – Gehörlosigkeit",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Gl – deafness"
+        }
+      ]
     },
     {
       "code": "TBl",
-      "display": "TBl – Taubblindheit"
+      "display": "TBl – Taubblindheit",
+      "designation": [
+        {
+          "language": "en",
+          "value": "TBl – deaf-blind"
+        }
+      ]
     },
     {
       "code": "RF",
-      "display": "RF – Rundfunkbeitragsermäßigung"
+      "display": "RF – Rundfunkbeitragsermäßigung",
+      "designation": [
+        {
+          "language": "en",
+          "value": "RF – broadcasting fee reduction"
+        }
+      ]
     },
     {
       "code": "1Kl",
-      "display": "1. Kl. – 1. Klasse (Bahn)"
+      "display": "1. Kl. – 1. Klasse (Bahn)",
+      "designation": [
+        {
+          "language": "en",
+          "value": "1. Kl. – first class (rail)"
+        }
+      ]
     }
   ],
   "meta": {
@@ -52,6 +106,7 @@
   },
   "experimental": false,
   "caseSensitive": true,
+  "language": "de",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {

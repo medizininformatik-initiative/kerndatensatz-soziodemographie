@@ -27,6 +27,19 @@
   "differential": {
     "element": [
       {
+        "id": "Observation",
+        "path": "Observation",
+        "constraint": [
+          {
+            "key": "dar-1",
+            "severity": "error",
+            "human": "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+            "expression": "value.exists() xor dataAbsentReason.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung"
+          }
+        ]
+      },
+      {
         "id": "Observation.code",
         "path": "Observation.code",
         "mustSupport": true
@@ -49,6 +62,7 @@
             "code": "CodeableConcept"
           }
         ],
+        "mustSupport": true,
         "binding": {
           "strength": "required",
           "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-ausbildung"
@@ -57,7 +71,7 @@
       {
         "id": "Observation.value[x].text",
         "path": "Observation.value[x].text",
-        "short": "Freitext bei Code 8 (anderer beruflicher Abschluss)",
+        "short": "Freitext bei Code H (anderer beruflicher Abschluss)",
         "mustSupport": true
       }
     ]

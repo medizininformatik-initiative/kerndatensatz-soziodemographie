@@ -17,7 +17,7 @@
       ]
     }
   ],
-  "description": "Aktuelle Partnerschaft der Person",
+  "description": "Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt. Erhebungsfrage gemäß den Demographischen Standards 2024: \"Leben Sie zurzeit mit einer Person aus Ihrem Haushalt in einer Partnerschaft?\" (ja/nein)",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -26,6 +26,19 @@
   "derivation": "constraint",
   "differential": {
     "element": [
+      {
+        "id": "Observation",
+        "path": "Observation",
+        "constraint": [
+          {
+            "key": "dar-1",
+            "severity": "error",
+            "human": "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+            "expression": "value.exists() xor dataAbsentReason.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft"
+          }
+        ]
+      },
       {
         "id": "Observation.code",
         "path": "Observation.code",
@@ -36,7 +49,7 @@
         "path": "Observation.code.coding",
         "min": 1,
         "patternCoding": {
-          "code": "224083004",
+          "code": "408821002",
           "system": "http://snomed.info/sct"
         },
         "mustSupport": true
@@ -44,24 +57,7 @@
       {
         "id": "Observation.value[x]",
         "path": "Observation.value[x]",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "type",
-              "path": "$this"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        },
-        "min": 1
-      },
-      {
-        "id": "Observation.value[x]:valueCodeableConcept",
-        "path": "Observation.value[x]",
-        "sliceName": "valueCodeableConcept",
-        "min": 1,
-        "max": "1",
+        "short": "Lebt zurzeit mit einer Person aus dem eigenen Haushalt in einer Partnerschaft (ja/nein)",
         "type": [
           {
             "code": "CodeableConcept"
@@ -70,7 +66,8 @@
         "mustSupport": true,
         "binding": {
           "strength": "required",
-          "valueSet": "http://terminology.hl7.org/ValueSet/v2-0136"
+          "valueSet": "http://terminology.hl7.org/ValueSet/v2-0136",
+          "description": "Ja/Nein. Das ValueSet v2-0136 enthält trotz seines Namens die Codes Y und N aus dem CodeSystem http://terminology.hl7.org/CodeSystem/v2-0532; Codings müssen daher dieses System verwenden."
         }
       },
       {

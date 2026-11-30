@@ -71,7 +71,7 @@
       "reference": "Observation/mii-exa-sdd-beschaeftigungsstatus"
     },
     {
-      "reference": "Observation/mii-exa-sdd-einkommen"
+      "reference": "Observation/mii-exa-sdd-monatliches-einkommen"
     },
     {
       "reference": "Observation/mii-exa-sdd-berufliche-stellung"
@@ -83,6 +83,7 @@
       "reference": "Observation/mii-exa-sdd-schuljahre"
     }
   ],
+  "language": "de",
   "status": "final",
   "subject": {
     "reference": "Patient/mii-exa-sdd-patient"

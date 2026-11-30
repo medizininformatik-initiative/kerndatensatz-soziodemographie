@@ -10,11 +10,23 @@
   "concept": [
     {
       "code": "ZZ",
-      "display": "Staatenlos"
+      "display": "Staatenlos",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Stateless"
+        }
+      ]
     },
     {
       "code": "QU",
-      "display": "Ungeklärte Staatsangehörigkeit"
+      "display": "Ungeklärte Staatsangehörigkeit",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Undetermined nationality"
+        }
+      ]
     }
   ],
   "meta": {
@@ -24,6 +36,7 @@
   },
   "experimental": false,
   "caseSensitive": true,
+  "language": "de",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {

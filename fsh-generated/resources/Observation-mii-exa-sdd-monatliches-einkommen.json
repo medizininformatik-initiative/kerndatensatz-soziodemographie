@@ -1,9 +1,9 @@
 {
   "resourceType": "Observation",
-  "id": "mii-exa-sdd-einkommen",
+  "id": "mii-exa-sdd-monatliches-einkommen",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-einkommen"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen"
     ]
   },
   "category": [
@@ -33,6 +33,7 @@
     ],
     "text": "Monatliches Nettoeinkommen des Haushalts"
   },
+  "language": "de",
   "status": "final",
   "subject": {
     "reference": "Patient/mii-exa-sdd-patient"
@@ -42,7 +43,7 @@
     "coding": [
       {
         "code": "1500-2000",
-        "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-einkommen",
+        "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen",
         "display": "1.500 € - unter 2.000 €"
       }
     ]

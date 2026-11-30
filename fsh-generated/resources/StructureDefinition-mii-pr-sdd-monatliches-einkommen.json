@@ -1,10 +1,10 @@
 {
   "resourceType": "StructureDefinition",
-  "id": "mii-pr-sdd-einkommen",
-  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-einkommen",
+  "id": "mii-pr-sdd-monatliches-einkommen",
+  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen",
   "version": "2027.0.0-ballot",
-  "name": "MII_PR_SDD_Einkommen",
-  "title": "MII PR SDD Einkommen",
+  "name": "MII_PR_SDD_Monatliches_Einkommen",
+  "title": "MII PR SDD Monatliches Einkommen",
   "status": "draft",
   "publisher": "Medizininformatik Initiative",
   "contact": [
@@ -26,6 +26,19 @@
   "derivation": "constraint",
   "differential": {
     "element": [
+      {
+        "id": "Observation",
+        "path": "Observation",
+        "constraint": [
+          {
+            "key": "dar-1",
+            "severity": "error",
+            "human": "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+            "expression": "value.exists() xor dataAbsentReason.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen"
+          }
+        ]
+      },
       {
         "id": "Observation.code",
         "path": "Observation.code",
@@ -49,9 +62,10 @@
             "code": "CodeableConcept"
           }
         ],
+        "mustSupport": true,
         "binding": {
           "strength": "required",
-          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-einkommen"
+          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-monatliches-einkommen"
         }
       }
     ]

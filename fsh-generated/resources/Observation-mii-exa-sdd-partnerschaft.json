@@ -27,11 +27,11 @@
   "code": {
     "coding": [
       {
-        "code": "224083004",
+        "code": "408821002",
         "system": "http://snomed.info/sct"
       }
     ],
-    "text": "Aktuelle Partnerschaft"
+    "text": "Partnerschaft mit einer Person aus dem eigenen Haushalt"
   },
   "status": "final",
   "subject": {

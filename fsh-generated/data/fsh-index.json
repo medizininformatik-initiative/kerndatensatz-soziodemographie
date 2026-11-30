@@ -5,7 +5,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-ausbildung.fsh",
     "startLine": 1,
-    "endLine": 19
+    "endLine": 36
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-berufliche-stellung-lang.json",
@@ -13,7 +13,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-berufliche-stellung-lang.fsh",
     "startLine": 1,
-    "endLine": 19
+    "endLine": 36
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.json",
@@ -21,7 +21,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-berufliche-stellung-minimal.fsh",
     "startLine": 1,
-    "endLine": 15
+    "endLine": 24
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.json",
@@ -29,7 +29,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-beschaeftigungsstatus-lang.fsh",
     "startLine": 1,
-    "endLine": 23
+    "endLine": 48
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.json",
@@ -37,7 +37,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-beschaeftigungsstatus-minimal.fsh",
     "startLine": 1,
-    "endLine": 18
+    "endLine": 33
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-betreuungssituation.json",
@@ -45,15 +45,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-betreuungssituation.fsh",
     "startLine": 1,
-    "endLine": 16
-  },
-  {
-    "outputFile": "CodeSystem-mii-cs-sdd-einkommen.json",
-    "fshName": "MII_CS_SDD_Einkommen",
-    "fshType": "CodeSystem",
-    "fshFile": "codesystems/mii-cs-sdd-einkommen.fsh",
-    "startLine": 1,
-    "endLine": 19
+    "endLine": 27
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-erhebungsmethode.json",
@@ -61,7 +53,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-erhebungsmethode.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 21
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-laendercodes-sonder.json",
@@ -69,7 +61,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-laendercodes-sonder.fsh",
     "startLine": 1,
-    "endLine": 13
+    "endLine": 18
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-merkzeichen.json",
@@ -77,7 +69,15 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-merkzeichen.fsh",
     "startLine": 1,
-    "endLine": 20
+    "endLine": 39
+  },
+  {
+    "outputFile": "CodeSystem-mii-cs-sdd-monatliches-einkommen.json",
+    "fshName": "MII_CS_SDD_Monatliches_Einkommen",
+    "fshType": "CodeSystem",
+    "fshFile": "codesystems/mii-cs-sdd-monatliches-einkommen.fsh",
+    "startLine": 1,
+    "endLine": 36
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-schulabschluss.json",
@@ -85,7 +85,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-schulabschluss.fsh",
     "startLine": 1,
-    "endLine": 20
+    "endLine": 39
   },
   {
     "outputFile": "CodeSystem-mii-cs-sdd-schwerbehindertenausweis.json",
@@ -93,7 +93,7 @@
     "fshType": "CodeSystem",
     "fshFile": "codesystems/mii-cs-sdd-schwerbehindertenausweis.fsh",
     "startLine": 1,
-    "endLine": 15
+    "endLine": 21
   },
   {
     "outputFile": "Observation-mii-exa-sdd-ausbildung.json",
@@ -101,7 +101,7 @@
     "fshType": "Instance",
     "fshFile": "examples/SoziooekonomischeFaktoren/mii-exa-sdd-ausbildung.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 15
   },
   {
     "outputFile": "Observation-mii-exa-sdd-berufliche-stellung.json",
@@ -109,7 +109,7 @@
     "fshType": "Instance",
     "fshFile": "examples/SoziooekonomischeFaktoren/mii-exa-sdd-berufliche-stellung.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 15
   },
   {
     "outputFile": "Observation-mii-exa-sdd-beschaeftigungsstatus.json",
@@ -117,7 +117,7 @@
     "fshType": "Instance",
     "fshFile": "examples/SoziooekonomischeFaktoren/mii-exa-sdd-beschaeftigungsstatus.fsh",
     "startLine": 1,
-    "endLine": 15
+    "endLine": 16
   },
   {
     "outputFile": "Observation-mii-exa-sdd-betreuungssituation.json",
@@ -125,7 +125,7 @@
     "fshType": "Instance",
     "fshFile": "examples/Lebenssituation/mii-exa-sdd-betreuungssituation.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 15
   },
   {
     "outputFile": "Observation-mii-exa-sdd-datenerhebung.json",
@@ -133,15 +133,7 @@
     "fshType": "Instance",
     "fshFile": "examples/mii-exa-sdd-datenerhebung.fsh",
     "startLine": 1,
-    "endLine": 34
-  },
-  {
-    "outputFile": "Observation-mii-exa-sdd-einkommen.json",
-    "fshName": "mii-exa-sdd-einkommen",
-    "fshType": "Instance",
-    "fshFile": "examples/SoziooekonomischeFaktoren/mii-exa-sdd-einkommen.fsh",
-    "startLine": 1,
-    "endLine": 14
+    "endLine": 35
   },
   {
     "outputFile": "Observation-mii-exa-sdd-geburtsland-mutter.json",
@@ -168,6 +160,22 @@
     "endLine": 15
   },
   {
+    "outputFile": "Observation-mii-exa-sdd-monatliches-einkommen.json",
+    "fshName": "mii-exa-sdd-monatliches-einkommen",
+    "fshType": "Instance",
+    "fshFile": "examples/SoziooekonomischeFaktoren/mii-exa-sdd-monatliches-einkommen.fsh",
+    "startLine": 1,
+    "endLine": 15
+  },
+  {
+    "outputFile": "Observation-mii-exa-sdd-partnerschaft-keine-angabe.json",
+    "fshName": "mii-exa-sdd-partnerschaft-keine-angabe",
+    "fshType": "Instance",
+    "fshFile": "examples/Lebenssituation/mii-exa-sdd-partnerschaft-keine-angabe.fsh",
+    "startLine": 1,
+    "endLine": 14
+  },
+  {
     "outputFile": "Observation-mii-exa-sdd-partnerschaft.json",
     "fshName": "mii-exa-sdd-partnerschaft",
     "fshType": "Instance",
@@ -181,7 +189,7 @@
     "fshType": "Instance",
     "fshFile": "examples/SoziooekonomischeFaktoren/mii-exa-sdd-schulabschluss.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 15
   },
   {
     "outputFile": "Observation-mii-exa-sdd-schuljahre.json",
@@ -192,20 +200,20 @@
     "endLine": 15
   },
   {
+    "outputFile": "Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.json",
+    "fshName": "mii-exa-sdd-schwerbehindertenausweis-unbefristet",
+    "fshType": "Instance",
+    "fshFile": "examples/Lebenssituation/mii-exa-sdd-schwerbehindertenausweis-unbefristet.fsh",
+    "startLine": 1,
+    "endLine": 21
+  },
+  {
     "outputFile": "Observation-mii-exa-sdd-schwerbehindertenausweis.json",
     "fshName": "mii-exa-sdd-schwerbehindertenausweis",
     "fshType": "Instance",
     "fshFile": "examples/Lebenssituation/mii-exa-sdd-schwerbehindertenausweis.fsh",
     "startLine": 1,
-    "endLine": 22
-  },
-  {
-    "outputFile": "Observation-mii-exa-sdd-soziooekonomische-faktoren.json",
-    "fshName": "mii-exa-sdd-soziooekonomische-faktoren",
-    "fshType": "Instance",
-    "fshFile": "examples/SoziooekonomischeFaktoren/mii-exa-sdd-soziooekonomische-faktoren.fsh",
-    "startLine": 1,
-    "endLine": 13
+    "endLine": 24
   },
   {
     "outputFile": "Observation-mii-exa-sdd-vertrauensperson.json",
@@ -237,7 +245,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/SoziooekonomischeFaktoren/mii-pr-sdd-ausbildung.fsh",
     "startLine": 1,
-    "endLine": 18
+    "endLine": 20
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-berufliche-stellung.json",
@@ -245,7 +253,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/SoziooekonomischeFaktoren/mii-pr-sdd-beruflicheStellung.fsh",
     "startLine": 1,
-    "endLine": 30
+    "endLine": 33
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.json",
@@ -253,7 +261,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/SoziooekonomischeFaktoren/mii-pr-sdd-beschaeftigungsstatus.fsh",
     "startLine": 1,
-    "endLine": 35
+    "endLine": 38
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-betreuungssituation.json",
@@ -261,7 +269,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/Lebenssituation/mii-pr-sdd-betreuungssituation.fsh",
     "startLine": 1,
-    "endLine": 22
+    "endLine": 24
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-datenerhebung.json",
@@ -269,15 +277,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/mii-pr-sdd-datenerhebung.fsh",
     "startLine": 1,
-    "endLine": 104
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-sdd-einkommen.json",
-    "fshName": "MII_PR_SDD_Einkommen",
-    "fshType": "Profile",
-    "fshFile": "profiles/SoziooekonomischeFaktoren/mii-pr-sdd-einkommen.fsh",
-    "startLine": 1,
-    "endLine": 15
+    "endLine": 119
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-geburtsland-mutter.json",
@@ -285,7 +285,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/Herkunft/mii-pr-sdd-geburtsland-mutter.fsh",
     "startLine": 1,
-    "endLine": 37
+    "endLine": 38
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-geburtsland-vater.json",
@@ -293,7 +293,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/Herkunft/mii-pr-sdd-geburtsland-vater.fsh",
     "startLine": 1,
-    "endLine": 36
+    "endLine": 37
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-haushaltsgroesse.json",
@@ -301,7 +301,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/Lebenssituation/mii-pr-sdd-haushaltsgroesse.fsh",
     "startLine": 1,
-    "endLine": 17
+    "endLine": 30
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-lebenssituation.json",
@@ -312,12 +312,20 @@
     "endLine": 34
   },
   {
+    "outputFile": "StructureDefinition-mii-pr-sdd-monatliches-einkommen.json",
+    "fshName": "MII_PR_SDD_Monatliches_Einkommen",
+    "fshType": "Profile",
+    "fshFile": "profiles/SoziooekonomischeFaktoren/mii-pr-sdd-monatliches-einkommen.fsh",
+    "startLine": 1,
+    "endLine": 17
+  },
+  {
     "outputFile": "StructureDefinition-mii-pr-sdd-partnerschaft.json",
     "fshName": "MII_PR_SDD_Partnerschaft",
     "fshType": "Profile",
     "fshFile": "profiles/Lebenssituation/mii-pr-sdd-partnerschaft.fsh",
     "startLine": 1,
-    "endLine": 16
+    "endLine": 20
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-schulabschluss.json",
@@ -325,7 +333,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/SoziooekonomischeFaktoren/mii-pr-sdd-schulabschluss.fsh",
     "startLine": 1,
-    "endLine": 18
+    "endLine": 20
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-schuljahre.json",
@@ -333,7 +341,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/SoziooekonomischeFaktoren/mii-pr-sdd-schuljahre.fsh",
     "startLine": 1,
-    "endLine": 17
+    "endLine": 19
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.json",
@@ -341,7 +349,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/Lebenssituation/mii-pr-sdd-schwerbehindertenausweis.fsh",
     "startLine": 1,
-    "endLine": 47
+    "endLine": 55
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.json",
@@ -349,7 +357,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/SoziooekonomischeFaktoren/mii-pr-sdd-soziooekonomische-faktoren.fsh",
     "startLine": 1,
-    "endLine": 28
+    "endLine": 34
   },
   {
     "outputFile": "StructureDefinition-mii-pr-sdd-vertrauensperson.json",
@@ -357,7 +365,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/Lebenssituation/mii-pr-sdd-vertrauensperson.fsh",
     "startLine": 1,
-    "endLine": 16
+    "endLine": 20
   },
   {
     "outputFile": "ValueSet-mii-vs-sdd-ausbildung.json",
@@ -408,14 +416,6 @@
     "endLine": 11
   },
   {
-    "outputFile": "ValueSet-mii-vs-sdd-einkommen.json",
-    "fshName": "MII_VS_SDD_Einkommen",
-    "fshType": "ValueSet",
-    "fshFile": "valuesets/mii-vs-sdd-einkommen.fsh",
-    "startLine": 1,
-    "endLine": 11
-  },
-  {
     "outputFile": "ValueSet-mii-vs-sdd-erhebungsmethode.json",
     "fshName": "MII_VS_SDD_Erhebungsmethode",
     "fshType": "ValueSet",
@@ -436,6 +436,14 @@
     "fshName": "MII_VS_SDD_Merkzeichen",
     "fshType": "ValueSet",
     "fshFile": "valuesets/mii-vs-sdd-merkzeichen.fsh",
+    "startLine": 1,
+    "endLine": 11
+  },
+  {
+    "outputFile": "ValueSet-mii-vs-sdd-monatliches-einkommen.json",
+    "fshName": "MII_VS_SDD_Monatliches_Einkommen",
+    "fshType": "ValueSet",
+    "fshFile": "valuesets/mii-vs-sdd-monatliches-einkommen.fsh",
     "startLine": 1,
     "endLine": 11
   },

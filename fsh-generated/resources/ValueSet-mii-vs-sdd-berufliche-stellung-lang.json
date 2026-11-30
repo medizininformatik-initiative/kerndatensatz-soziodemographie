@@ -4,7 +4,7 @@
   "name": "MII_VS_SDD_Berufliche_Stellung_Lang",
   "id": "mii-vs-sdd-berufliche-stellung-lang",
   "title": "MII VS SDD Berufliche Stellung (Langversion)",
-  "description": "Value Set für Berufliche Stellung (Langversion)",
+  "description": "Value Set für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben.",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-berufliche-stellung-lang",
   "meta": {
     "profile": [

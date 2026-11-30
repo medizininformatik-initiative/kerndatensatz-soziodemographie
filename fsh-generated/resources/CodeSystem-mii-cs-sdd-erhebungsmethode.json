@@ -10,15 +10,33 @@
   "concept": [
     {
       "code": "selbstauskunft",
-      "display": "Selbstangabe"
+      "display": "Selbstangabe",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Self-report"
+        }
+      ]
     },
     {
       "code": "fremdeinschätzung",
-      "display": "Fremdeinschätzung"
+      "display": "Fremdeinschätzung",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Third-party assessment"
+        }
+      ]
     },
     {
       "code": "medizinischeeinschätzung",
-      "display": "Einschätzung durch medizinisches Personal"
+      "display": "Einschätzung durch medizinisches Personal",
+      "designation": [
+        {
+          "language": "en",
+          "value": "Assessment by medical staff"
+        }
+      ]
     }
   ],
   "meta": {
@@ -28,6 +46,7 @@
   },
   "experimental": false,
   "caseSensitive": true,
+  "language": "de",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {

@@ -27,12 +27,13 @@
   "code": {
     "coding": [
       {
-        "code": "276031006",
+        "code": "105421008",
         "system": "http://snomed.info/sct"
       }
     ],
     "text": "Höchster allgemeinbildender Schulabschluss"
   },
+  "language": "de",
   "status": "final",
   "subject": {
     "reference": "Patient/mii-exa-sdd-patient"
@@ -41,7 +42,7 @@
   "valueCodeableConcept": {
     "coding": [
       {
-        "code": "8",
+        "code": "H",
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss",
         "display": "Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre"
       }

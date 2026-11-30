@@ -34,9 +34,9 @@
     "text": "Haushaltsgröße"
   },
   "valueQuantity": {
-    "value": 3,
-    "code": "1",
     "system": "http://unitsofmeasure.org",
+    "code": "1",
+    "value": 3,
     "unit": "Personen"
   },
   "status": "final",

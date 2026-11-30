@@ -31,10 +31,17 @@
         "path": "Observation",
         "constraint": [
           {
+            "key": "dar-1",
+            "severity": "error",
+            "human": "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+            "expression": "value.exists() xor dataAbsentReason.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation"
+          },
+          {
             "key": "bts-1",
             "severity": "error",
-            "human": "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code 5 (\"Anmerkung\") verwendet wird.",
-            "expression": "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation' and code = '5').exists() implies value.ofType(CodeableConcept).text.exists()",
+            "human": "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code E (\"Anmerkung\") verwendet wird.",
+            "expression": "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation' and code = 'E').exists() implies value.ofType(CodeableConcept).text.exists()",
             "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation"
           }
         ]
@@ -49,7 +56,7 @@
         "path": "Observation.code.coding",
         "min": 1,
         "patternCoding": {
-          "code": "305060004",
+          "code": "224475003",
           "system": "http://snomed.info/sct"
         },
         "mustSupport": true
@@ -57,24 +64,6 @@
       {
         "id": "Observation.value[x]",
         "path": "Observation.value[x]",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "type",
-              "path": "$this"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        },
-        "min": 1
-      },
-      {
-        "id": "Observation.value[x]:valueCodeableConcept",
-        "path": "Observation.value[x]",
-        "sliceName": "valueCodeableConcept",
-        "min": 1,
-        "max": "1",
         "type": [
           {
             "code": "CodeableConcept"
@@ -87,9 +76,9 @@
         }
       },
       {
-        "id": "Observation.value[x]:valueCodeableConcept.text",
+        "id": "Observation.value[x].text",
         "path": "Observation.value[x].text",
-        "short": "Freitext bei Code 5 (Anmerkung)",
+        "short": "Freitext bei Code E (Anmerkung)",
         "mustSupport": true
       },
       {

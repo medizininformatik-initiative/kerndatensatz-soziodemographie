@@ -4,41 +4,89 @@
   "content": "complete",
   "name": "MII_CS_SDD_Berufliche_Stellung_Lang",
   "id": "mii-cs-sdd-berufliche-stellung-lang",
-  "title": "MII CS SDD Berufliche Stellung (Langfversion)",
-  "description": "Code System für Berufliche Stellung (Langversion)",
+  "title": "MII CS SDD Berufliche Stellung (Langversion)",
+  "description": "Code System für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben.",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-lang",
   "concept": [
     {
-      "code": "1",
-      "display": "Selbstständige:r Landwirt:in oder Genossenschaftsbauer"
+      "code": "A",
+      "display": "Selbstständige:r Landwirt:in oder Genossenschaftsbauer",
+      "designation": [
+        {
+          "language": "en",
+          "value": "self-employed farmer or cooperative farmer"
+        }
+      ]
     },
     {
-      "code": "2",
-      "display": "Akademiker:in in freiem Beruf (Art/Ärztin, Rechtsanwalt/Rechtsanwältin, Steuerberater:in o. ä.)"
+      "code": "B",
+      "display": "Akademiker:in in freiem Beruf (Arzt/Ärztin, Rechtsanwalt/Rechtsanwältin, Steuerberater:in o. ä.)",
+      "designation": [
+        {
+          "language": "en",
+          "value": "academic in a freelance profession (doctor, lawyer, tax advisor, etc.)"
+        }
+      ]
     },
     {
-      "code": "3",
-      "display": "Selbstständig im Handel, im Gastgewerbe, im Handwerk, in der Industrie, in der Dienstleistung, auch Ich-AG oder Mitglied einer Produktionsgenossenschaft des Handwerks (PGH) in der DDR"
+      "code": "C",
+      "display": "Selbstständig im Handel, im Gastgewerbe, im Handwerk, in der Industrie, in der Dienstleistung, auch Ich-AG oder Mitglied einer Produktionsgenossenschaft des Handwerks (PGH) in der DDR",
+      "designation": [
+        {
+          "language": "en",
+          "value": "self-employed in retail, hospitality, skilled trades, industry, or services, also self-employed in a one-person company"
+        }
+      ]
     },
     {
-      "code": "4",
-      "display": "Beamter/Beamtin, Richter:in, Berufssoldat:in"
+      "code": "D",
+      "display": "Beamter/Beamtin, Richter:in, Berufssoldat:in",
+      "designation": [
+        {
+          "language": "en",
+          "value": "public official (not including candidates), judge"
+        }
+      ]
     },
     {
-      "code": "5",
-      "display": "Angestellte:r (Angestellte sind Beschäftigte mit überwiegend geistiger Arbeit/Bürotätigkeiten)"
+      "code": "E",
+      "display": "Angestellte:r (Angestellte sind Beschäftigte mit überwiegend geistiger Arbeit/Bürotätigkeiten)",
+      "designation": [
+        {
+          "language": "en",
+          "value": "salary earner (employees who predominantly perform intellectual/office work)"
+        }
+      ]
     },
     {
-      "code": "6",
-      "display": "Arbeiter:in (Arbeiter verrichten mehrheitlich körperliche Arbeit)"
+      "code": "F",
+      "display": "Arbeiter:in (Arbeiter verrichten mehrheitlich körperliche Arbeit)",
+      "designation": [
+        {
+          "language": "en",
+          "value": "wage earner (workers who primarily perform physical work)"
+        }
+      ]
     },
     {
-      "code": "7",
-      "display": "in einer beruflichen Ausbildung/Lehre"
+      "code": "G",
+      "display": "in einer beruflichen Ausbildung/Lehre",
+      "designation": [
+        {
+          "language": "en",
+          "value": "in vocational training/apprenticeship"
+        }
+      ]
     },
     {
-      "code": "8",
-      "display": "mithelfende:r Familienangehörige:r"
+      "code": "H",
+      "display": "mithelfende:r Familienangehörige:r",
+      "designation": [
+        {
+          "language": "en",
+          "value": "unpaid family worker in a family business"
+        }
+      ]
     }
   ],
   "meta": {
@@ -48,6 +96,7 @@
   },
   "experimental": false,
   "caseSensitive": true,
+  "language": "de",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {

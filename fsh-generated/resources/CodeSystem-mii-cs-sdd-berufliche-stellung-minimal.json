@@ -5,24 +5,48 @@
   "name": "MII_CS_SDD_Berufliche_Stellung_Minimal",
   "id": "mii-cs-sdd-berufliche-stellung-minimal",
   "title": "MII CS SDD Berufliche Stellung (Minimalversion)",
-  "description": "Code System für Berufliche Stellung (Minimalversion)",
+  "description": "Code System für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-minimal",
   "concept": [
     {
-      "code": "1",
-      "display": "Arbeiter"
+      "code": "A",
+      "display": "Arbeiter",
+      "designation": [
+        {
+          "language": "en",
+          "value": "wage earner"
+        }
+      ]
     },
     {
-      "code": "2",
-      "display": "Selbständige einschließlich mithelfender Familienangehöriger"
+      "code": "B",
+      "display": "Selbständige einschließlich mithelfender Familienangehöriger",
+      "designation": [
+        {
+          "language": "en",
+          "value": "self-employed, including unpaid family worker"
+        }
+      ]
     },
     {
-      "code": "3",
-      "display": "Angestellte"
+      "code": "C",
+      "display": "Angestellte",
+      "designation": [
+        {
+          "language": "en",
+          "value": "salary earner"
+        }
+      ]
     },
     {
-      "code": "4",
-      "display": "Beamte"
+      "code": "D",
+      "display": "Beamte",
+      "designation": [
+        {
+          "language": "en",
+          "value": "public official"
+        }
+      ]
     }
   ],
   "meta": {
@@ -32,6 +56,7 @@
   },
   "experimental": false,
   "caseSensitive": true,
+  "language": "de",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
