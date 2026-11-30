@@ -70,6 +70,10 @@ pages:
     title: Profiles
   terminology.md:
     title: Terminology
+  codesystems.md:
+    title: Code Systems
+  valuesets.md:
+    title: Value Sets
   capability-statements.md:
     title: Capability Statements
 #  search-parameters.md: # OPTIONAL (0..1) — see docs/optional-pages.md

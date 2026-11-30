@@ -72,6 +72,16 @@ msgstr "Terminologie"
 
 # ImplementationGuide.definition.page.title
 #: ImplementationGuide.definition.page.title
+msgid "Code Systems"
+msgstr "CodeSystems"
+
+# ImplementationGuide.definition.page.title
+#: ImplementationGuide.definition.page.title
+msgid "Value Sets"
+msgstr "ValueSets"
+
+# ImplementationGuide.definition.page.title
+#: ImplementationGuide.definition.page.title
 msgid "Capability Statements"
 msgstr "CapabilityStatements"
 
