@@ -9,7 +9,7 @@ Description: "Aktuelle Betreuungssituation"
 
 * code 1..1 MS
 * code.coding 1..* MS
-* code.coding = $SCT#305060004 // Patient care statuses (finding)
+* code.coding = $SCT#224475003 // Detail of care and support circumstances and networks (observable entity)
 
 * value[x] only CodeableConcept
 * valueCodeableConcept 0..1 MS
