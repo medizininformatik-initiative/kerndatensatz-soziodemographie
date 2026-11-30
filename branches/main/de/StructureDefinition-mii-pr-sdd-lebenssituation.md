@@ -1,6 +1,6 @@
-# MII PR SDD Lebenssituation - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII PR SDD Lebenssituation - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
 * **MII PR SDD Lebenssituation**
 
@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-lebenssituation | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_SDD_Lebenssituation |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_SDD_Lebenssituation |
 
  
-Lebenssituation des Patienten (abstrakt) 
+Abstraktes Basisprofil für die Merkmale der Lebenssituation. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Partnerschaft, Vertrauensperson, Haushaltsgröße, Betreuungssituation und Schwerbehindertenausweis erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt. 
 
 **Usages:**
 
@@ -101,8 +101,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-l
   "name" : "MII_PR_SDD_Lebenssituation",
   "title" : "MII PR SDD Lebenssituation",
   "status" : "draft",
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -110,7 +123,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-l
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Lebenssituation des Patienten (abstrakt)",
+  "description" : "Abstraktes Basisprofil für die Merkmale der Lebenssituation. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Partnerschaft, Vertrauensperson, Haushaltsgröße, Betreuungssituation und Schwerbehindertenausweis erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

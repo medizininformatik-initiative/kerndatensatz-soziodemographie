@@ -1,6 +1,6 @@
-# MII PR SDD Schwerbehindertenausweis - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII PR SDD Schwerbehindertenausweis - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
 * **MII PR SDD Schwerbehindertenausweis**
 
@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_SDD_Schwerbehindertenausweis |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_SDD_Schwerbehindertenausweis |
 
  
 Vorliegen eines Schwerbehindertenausweises des Patienten 
@@ -17,7 +17,7 @@ Vorliegen eines Schwerbehindertenausweises des Patienten
 **Usages:**
 
 * Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profile: [Observation/mii-exa-sdd-schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md)
+* Examples for this Profile: [Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.md) and [Observation/mii-exa-sdd-schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.json)
 
@@ -49,14 +49,13 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 ** Summary **
 
-Mandatory: 1 element(1 nested mandatory element)
- Must-Support: 7 elements
+Mandatory: 1 element(2 nested mandatory elements)
+ Must-Support: 10 elements
 
 **Slices**
 
 This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
 
-* The element 1 is sliced based on the value of Observation.value[x]
 * The element 1 is sliced based on the value of Observation.component (Closed)
 
  **Schlüsselelemente-Ansicht** 
@@ -83,14 +82,13 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 ** Summary **
 
-Mandatory: 1 element(1 nested mandatory element)
- Must-Support: 7 elements
+Mandatory: 1 element(2 nested mandatory elements)
+ Must-Support: 10 elements
 
 **Slices**
 
 This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
 
-* The element 1 is sliced based on the value of Observation.value[x]
 * The element 1 is sliced based on the value of Observation.component (Closed)
 
  
@@ -110,8 +108,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
   "name" : "MII_PR_SDD_Schwerbehindertenausweis",
   "title" : "MII PR SDD Schwerbehindertenausweis",
   "status" : "draft",
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -168,9 +179,16 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
       "id" : "Observation",
       "path" : "Observation",
       "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis"
+      },
+      {
         "key" : "sba-1",
         "severity" : "error",
-        "human" : "Details (GdB, Merkzeichen, Gültigkeitszeitraum) nur zulässig, wenn ein Schwerbehindertenausweis vorliegt (valueCodeableConcept = ja/Code 1).",
+        "human" : "Details (GdB, Merkzeichen, Gültigkeitszeitraum) nur zulässig, wenn ein Schwerbehindertenausweis vorliegt (valueCodeableConcept = ja/Code Y).",
         "expression" : "component.exists() implies value.ofType(CodeableConcept).coding.where(system = 'http://terminology.hl7.org/CodeSystem/v2-0532' and code = 'Y').exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis"
       }]
@@ -193,27 +211,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.value[x]:valueCodeableConcept",
-      "path" : "Observation.value[x]",
-      "sliceName" : "valueCodeableConcept",
       "short" : "Vorliegen eines Schwerbehindertenausweises",
-      "min" : 0,
-      "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
+        "description" : "Ja/Nein. Das ValueSet v2-0136 enthält trotz seines Namens die Codes Y und N aus dem CodeSystem http://terminology.hl7.org/CodeSystem/v2-0532; Codings müssen daher dieses System verwenden.",
         "valueSet" : "http://terminology.hl7.org/ValueSet/v2-0136"
       }
     },
@@ -242,8 +247,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
       "patternCodeableConcept" : {
         "coding" : [{
           "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-          "code" : "gdb",
-          "display" : "Grad der Behinderung"
+          "code" : "gdb"
         }]
       }
     },
@@ -281,8 +285,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
       "patternCodeableConcept" : {
         "coding" : [{
           "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-          "code" : "merkzeichen",
-          "display" : "Merkzeichen"
+          "code" : "merkzeichen"
         }]
       }
     },
@@ -298,56 +301,45 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
       }
     },
     {
-      "id" : "Observation.component:gueltigVon",
+      "id" : "Observation.component:gueltigkeitszeitraum",
       "path" : "Observation.component",
-      "sliceName" : "gueltigVon",
+      "sliceName" : "gueltigkeitszeitraum",
       "min" : 0,
       "max" : "1",
       "mustSupport" : true
     },
     {
-      "id" : "Observation.component:gueltigVon.code",
+      "id" : "Observation.component:gueltigkeitszeitraum.code",
       "path" : "Observation.component.code",
       "patternCodeableConcept" : {
         "coding" : [{
           "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-          "code" : "gueltig-von",
-          "display" : "Gültigkeitszeitraum von"
+          "code" : "gueltigkeitszeitraum"
         }]
       }
     },
     {
-      "id" : "Observation.component:gueltigVon.value[x]",
+      "id" : "Observation.component:gueltigkeitszeitraum.value[x]",
       "path" : "Observation.component.value[x]",
+      "short" : "Gültigkeitszeitraum laut Schwerbehindertenausweis",
+      "min" : 1,
       "type" : [{
-        "code" : "dateTime"
-      }]
-    },
-    {
-      "id" : "Observation.component:gueltigBis",
-      "path" : "Observation.component",
-      "sliceName" : "gueltigBis",
-      "min" : 0,
-      "max" : "1",
+        "code" : "Period"
+      }],
       "mustSupport" : true
     },
     {
-      "id" : "Observation.component:gueltigBis.code",
-      "path" : "Observation.component.code",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-          "code" : "gueltig-bis",
-          "display" : "Gültigkeitszeitraum bis"
-        }]
-      }
+      "id" : "Observation.component:gueltigkeitszeitraum.value[x].start",
+      "path" : "Observation.component.value[x].start",
+      "short" : "Beginn der Gültigkeit",
+      "mustSupport" : true
     },
     {
-      "id" : "Observation.component:gueltigBis.value[x]",
-      "path" : "Observation.component.value[x]",
-      "type" : [{
-        "code" : "dateTime"
-      }]
+      "id" : "Observation.component:gueltigkeitszeitraum.value[x].end",
+      "path" : "Observation.component.value[x].end",
+      "short" : "Ende der Gültigkeit; fehlt bei unbefristetem Ausweis",
+      "comment" : "Fehlt end, ist der Ausweis unbefristet (laut FHIR dauert der Zeitraum dann an). Ist das Ende nicht bekannt, end mit der Extension data-absent-reason (Code unknown) angeben, damit es nicht als unbefristet gelesen wird.",
+      "mustSupport" : true
     }]
   }
 }

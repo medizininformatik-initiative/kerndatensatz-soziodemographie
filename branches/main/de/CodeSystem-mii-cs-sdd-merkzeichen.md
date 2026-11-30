@@ -1,6 +1,6 @@
-# MII CS SDD Merkzeichen (SGB IX / SchwbAwV) - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII CS SDD Merkzeichen (SGB IX / SchwbAwV) - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
 * **MII CS SDD Merkzeichen (SGB IX / SchwbAwV)**
 
@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_CS_Merkzeichen |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_CS_Merkzeichen |
 
  
 Code System für Merkzeichen (SGB IX / SchwbAwV) 
@@ -33,14 +33,28 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_Merkzeichen",
   "title" : "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -61,39 +75,75 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "count" : 9,
   "concept" : [{
     "code" : "G",
-    "display" : "G – erhebliche Gehbehinderung"
+    "display" : "G – erhebliche Gehbehinderung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "G – significant impairment of mobility in road traffic"
+    }]
   },
   {
     "code" : "aG",
-    "display" : "aG – außergewöhnliche Gehbehinderung"
+    "display" : "aG – außergewöhnliche Gehbehinderung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "aG – exceptional walking difficulty"
+    }]
   },
   {
     "code" : "H",
-    "display" : "H – Hilflosigkeit"
+    "display" : "H – Hilflosigkeit",
+    "designation" : [{
+      "language" : "en",
+      "value" : "H – “helplessness” (as defined in German income tax legislation)"
+    }]
   },
   {
     "code" : "B",
-    "display" : "B – Begleitperson"
+    "display" : "B – Begleitperson",
+    "designation" : [{
+      "language" : "en",
+      "value" : "B – authorization to bring an accompanying person"
+    }]
   },
   {
     "code" : "Bl",
-    "display" : "Bl – Blindheit"
+    "display" : "Bl – Blindheit",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Bl – blindness"
+    }]
   },
   {
     "code" : "Gl",
-    "display" : "Gl – Gehörlosigkeit"
+    "display" : "Gl – Gehörlosigkeit",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Gl – deafness"
+    }]
   },
   {
     "code" : "TBl",
-    "display" : "TBl – Taubblindheit"
+    "display" : "TBl – Taubblindheit",
+    "designation" : [{
+      "language" : "en",
+      "value" : "TBl – deaf-blind"
+    }]
   },
   {
     "code" : "RF",
-    "display" : "RF – Rundfunkbeitragsermäßigung"
+    "display" : "RF – Rundfunkbeitragsermäßigung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "RF – broadcasting fee reduction"
+    }]
   },
   {
     "code" : "1Kl",
-    "display" : "1. Kl. – 1. Klasse (Bahn)"
+    "display" : "1. Kl. – 1. Klasse (Bahn)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "1. Kl. – first class (rail)"
+    }]
   }]
 }
 

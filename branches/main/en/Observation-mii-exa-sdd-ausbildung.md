@@ -1,4 +1,4 @@
-# MII EXA SDD Ausbildung - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII EXA SDD Ausbildung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -11,6 +11,8 @@
 **English**
 
 -------
+
+Language: de
 
 Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
 
@@ -37,6 +39,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -64,7 +67,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung",
-      "code" : "6",
+      "code" : "F",
       "display" : "Bachelor, Diplom (FH)"
     }]
   }

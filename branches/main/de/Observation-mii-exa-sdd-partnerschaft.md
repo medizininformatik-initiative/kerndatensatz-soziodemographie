@@ -1,6 +1,6 @@
-# MII EXA SDD Partnerschaft - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII EXA SDD Partnerschaft - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
 * **MII EXA SDD Partnerschaft**
 
@@ -18,7 +18,7 @@ Profile: [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft
 
 **category**: Social History, Survey
 
-**code**: Aktuelle Partnerschaft
+**code**: Partnerschaft mit einer Person aus dem eigenen Haushalt
 
 **subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
@@ -53,9 +53,9 @@ Profile: [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "224083004"
+      "code" : "408821002"
     }],
-    "text" : "Aktuelle Partnerschaft"
+    "text" : "Partnerschaft mit einer Person aus dem eigenen Haushalt"
   },
   "subject" : {
     "reference" : "Patient/mii-exa-sdd-patient"

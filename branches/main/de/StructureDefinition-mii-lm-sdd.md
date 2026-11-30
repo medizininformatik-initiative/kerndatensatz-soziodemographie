@@ -1,18 +1,18 @@
-# MII LM Soziodemographie - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII LM Soziodemographische Daten - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
-* **MII LM Soziodemographie**
+* **MII LM Soziodemographische Daten**
 
-## Logisches Modell: MII LM Soziodemographie 
+## Logisches Modell: MII LM Soziodemographische Daten 
 
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-lm-sdd | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_LM_SDD |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_LM_SDD |
 
  
-MII LogicalModel Modul Soziodemographie 
+MII LogicalModel Modul Soziodemographische Daten 
 
 **Usages:**
 
@@ -75,10 +75,23 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-lm-sdd",
   "version" : "2027.0.0-ballot",
   "name" : "MII_LM_SDD",
-  "title" : "MII LM Soziodemographie",
+  "title" : "MII LM Soziodemographische Daten",
   "status" : "draft",
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -86,7 +99,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "MII LogicalModel Modul Soziodemographie",
+  "description" : "MII LogicalModel Modul Soziodemographische Daten",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -109,8 +122,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
     "element" : [{
       "id" : "mii-lm-sdd",
       "path" : "mii-lm-sdd",
-      "short" : "MII LM Soziodemographie",
-      "definition" : "MII LogicalModel Modul Soziodemographie"
+      "short" : "MII LM Soziodemographische Daten",
+      "definition" : "MII LogicalModel Modul Soziodemographische Daten"
     },
     {
       "id" : "mii-lm-sdd.erhebungsId",

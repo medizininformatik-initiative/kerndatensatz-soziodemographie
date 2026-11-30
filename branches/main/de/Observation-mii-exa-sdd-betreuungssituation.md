@@ -1,6 +1,6 @@
-# MII EXA SDD Betreuungssituation - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII EXA SDD Betreuungssituation - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
 * **MII EXA SDD Betreuungssituation**
 
@@ -11,6 +11,8 @@
 **German**
 
 -------
+
+Language: de
 
 Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md)
 
@@ -37,6 +39,7 @@ Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuu
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -53,7 +56,7 @@ Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuu
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "305060004"
+      "code" : "224475003"
     }],
     "text" : "Betreuungssituation"
   },
@@ -64,7 +67,7 @@ Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuu
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation",
-      "code" : "3",
+      "code" : "C",
       "display" : "Zeitweise Betreuung (z. B. ambulante Pflege)"
     }]
   }

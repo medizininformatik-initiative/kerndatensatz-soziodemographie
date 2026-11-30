@@ -7,15 +7,15 @@
   "language" : "de",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mii-cs-sdd-beschaeftigungsstatus-lang</b></p><a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang\"> </a><a name=\"de-hcmii-cs-sdd-beschaeftigungsstatus-lang\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html\">Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-1\"> </a></td><td>Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-2\"> </a></td><td>freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-3\"> </a></td><td>Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-4\"> </a></td><td>vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-5\"> </a></td><td>teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-6\"> </a></td><td>in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-7\"> </a></td><td>Rentner:in, Pensionär:in</td></tr><tr><td style=\"white-space:nowrap\">8<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-8\"> </a></td><td>arbeitslos</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-9\"> </a></td><td>dauerhaft erwerbsunfähig</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-10\"> </a></td><td>langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-11\"> </a></td><td>Hausfrau/Hausmann</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-12\"> </a></td><td>sonstiges, und zwar</td></tr></table></div>"
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mii-cs-sdd-beschaeftigungsstatus-lang</b></p><a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang\"> </a><a name=\"de-hcmii-cs-sdd-beschaeftigungsstatus-lang\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: de</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html\">Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>English (English, en)</b></td></tr><tr><td style=\"white-space:nowrap\">A<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-A\"> </a></td><td>Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung</td><td>attending a general education school, studying, vocational training, or retraining</td></tr><tr><td style=\"white-space:nowrap\">B<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-B\"> </a></td><td>freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr</td><td>in voluntary military service, in the Federal Volunteer Service (also social, ecological or cultural year)</td></tr><tr><td style=\"white-space:nowrap\">C<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-C\"> </a></td><td>Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit</td><td>fully released from work due to caregiving, maternity leave, or parental leave without part-time work</td></tr><tr><td style=\"white-space:nowrap\">D<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-D\"> </a></td><td>vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln</td><td>full-time employment</td></tr><tr><td style=\"white-space:nowrap\">E<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-E\"> </a></td><td>teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob</td><td>part-time employment, including midi-jobs, but not mini-jobs</td></tr><tr><td style=\"white-space:nowrap\">F<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-F\"> </a></td><td>in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)</td><td>in marginal, occasional, short-term, or irregular employment (e.g., €538 job, mini-job, one-euro job, seasonal work)</td></tr><tr><td style=\"white-space:nowrap\">G<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-G\"> </a></td><td>Rentner:in, Pensionär:in</td><td>retired</td></tr><tr><td style=\"white-space:nowrap\">H<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-H\"> </a></td><td>arbeitslos</td><td>unemployed</td></tr><tr><td style=\"white-space:nowrap\">I<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-I\"> </a></td><td>dauerhaft erwerbsunfähig</td><td>permanently unfit to work</td></tr><tr><td style=\"white-space:nowrap\">J<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-J\"> </a></td><td>langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)</td><td>illness, accident</td></tr><tr><td style=\"white-space:nowrap\">K<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-K\"> </a></td><td>Hausfrau/Hausmann</td><td>housewife/househusband</td></tr><tr><td style=\"white-space:nowrap\">L<a name=\"de-mii-cs-sdd-beschaeftigungsstatus-lang-L\"> </a></td><td>sonstiges, und zwar</td><td>other, namely</td></tr></table></div>"
   },
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Beschaeftigungsstatus_Lang",
-  "title" : "MII CS SDD Beschaeftigungsstatus (Langfversion)",
+  "title" : "MII CS SDD Beschaeftigungsstatus (Langversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -24,7 +24,7 @@
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Code System für Beschäftigungsstatus (Langversion)",
+  "description" : "Code System für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -36,51 +36,99 @@
   "content" : "complete",
   "count" : 12,
   "concept" : [{
-    "code" : "1",
-    "display" : "Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung"
+    "code" : "A",
+    "display" : "Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "attending a general education school, studying, vocational training, or retraining"
+    }]
   },
   {
-    "code" : "2",
-    "display" : "freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr"
+    "code" : "B",
+    "display" : "freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr",
+    "designation" : [{
+      "language" : "en",
+      "value" : "in voluntary military service, in the Federal Volunteer Service (also social, ecological or cultural year)"
+    }]
   },
   {
-    "code" : "3",
-    "display" : "Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit"
+    "code" : "C",
+    "display" : "Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit",
+    "designation" : [{
+      "language" : "en",
+      "value" : "fully released from work due to caregiving, maternity leave, or parental leave without part-time work"
+    }]
   },
   {
-    "code" : "4",
-    "display" : "vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln"
+    "code" : "D",
+    "display" : "vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln",
+    "designation" : [{
+      "language" : "en",
+      "value" : "full-time employment"
+    }]
   },
   {
-    "code" : "5",
-    "display" : "teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob"
+    "code" : "E",
+    "display" : "teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob",
+    "designation" : [{
+      "language" : "en",
+      "value" : "part-time employment, including midi-jobs, but not mini-jobs"
+    }]
   },
   {
-    "code" : "6",
-    "display" : "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)"
+    "code" : "F",
+    "display" : "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "in marginal, occasional, short-term, or irregular employment (e.g., €538 job, mini-job, one-euro job, seasonal work)"
+    }]
   },
   {
-    "code" : "7",
-    "display" : "Rentner:in, Pensionär:in"
+    "code" : "G",
+    "display" : "Rentner:in, Pensionär:in",
+    "designation" : [{
+      "language" : "en",
+      "value" : "retired"
+    }]
   },
   {
-    "code" : "8",
-    "display" : "arbeitslos"
+    "code" : "H",
+    "display" : "arbeitslos",
+    "designation" : [{
+      "language" : "en",
+      "value" : "unemployed"
+    }]
   },
   {
-    "code" : "9",
-    "display" : "dauerhaft erwerbsunfähig"
+    "code" : "I",
+    "display" : "dauerhaft erwerbsunfähig",
+    "designation" : [{
+      "language" : "en",
+      "value" : "permanently unfit to work"
+    }]
   },
   {
-    "code" : "10",
-    "display" : "langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)"
+    "code" : "J",
+    "display" : "langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "illness, accident"
+    }]
   },
   {
-    "code" : "11",
-    "display" : "Hausfrau/Hausmann"
+    "code" : "K",
+    "display" : "Hausfrau/Hausmann",
+    "designation" : [{
+      "language" : "en",
+      "value" : "housewife/househusband"
+    }]
   },
   {
-    "code" : "12",
-    "display" : "sonstiges, und zwar"
+    "code" : "L",
+    "display" : "sonstiges, und zwar",
+    "designation" : [{
+      "language" : "en",
+      "value" : "other, namely"
+    }]
   }]
 }

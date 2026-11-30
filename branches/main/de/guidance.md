@@ -1,25 +1,24 @@
-# Guidance - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# Anleitung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
+* [**Inhaltsverzeichnis**](toc.md)
+* **Anleitung**
 
-## Guidance
+## Anleitung
 
-Dieser Abschnitt bietet Hinweise für verschiedene Zielgruppen, die den Implementierungsleitfaden MII Kerndatensatz Soziodemographie einsetzen und nutzen.
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-### Allgemeine Umsetzungshinweise
+Dieser Abschnitt bietet Hinweise für verschiedene Zielgruppen, die den Implementierungsleitfaden des MII-Kerndatensatz-Moduls Soziodemographische Daten einsetzen und nutzen.
 
-* **[Datensätze und Beschreibungen](datasets-and-descriptions.md)** - Ddie Datenelemente des Moduls, beschrieben als logische Modelle.
-* **[UML-Diagramme](uml-diagrams.md)** - isuelle Darstellung der Datenmodelle und ihrer Beziehungen.
+### Umsetzungshinweise und Beschreibung des Moduls Soziodemographische Daten
 
-### Zielgruppenspezifische Hinweise
+#### Allgemeine Umsetzungshinweise
 
-* **[Hinweise für Forschende](researcher-guidance.md)** - für Forschende, die Moduldaten nutzen.
-* **[Hinweise für Implementierende](implementer-guidance.md)** - technische Hinweise für DIZ-Implementierende.
+* **[Datensätze und Beschreibungen](datasets-and-descriptions.md)** - Die Datenelemente des Moduls, beschrieben als logisches Modell.
+* **[UML-Diagramme](uml-diagrams.md)** - Visuelle Darstellung der Datenmodelle und ihrer Beziehungen.
+* **[Hinweise für Forschende](researcher-guidance.md)** - Für Forschende, die Moduldaten nutzen.
+* **[Hinweise für Implementierende](implementer-guidance.md)** - Technische Hinweise für DIZ-Implementierende.
 
-### Beschreibung des Moduls Soziodemographie
-
-#### Zweck und Zielsetzung
+#### Zweck und Zielsetzung des Moduls
 
 Das Modul Soziodemographische Daten dient der standardisierten Erfassung von Informationen zum demographischen, sozialen und ökonomischen Hintergrund von Patientinnen und Patienten. Es schafft damit eine einheitliche Grundlage für die Dokumentation dieser Merkmale in der Versorgung.
 
@@ -90,6 +89,30 @@ Für eine Person können mehrere soziodemographische Datenerhebungen zu untersch
 Nicht alle Teilbereiche müssen zu jedem Erhebungszeitpunkt vorliegen. Die spezialisierten Datenbereiche können jeweils optional mit einer Datenerhebung verknüpft werden. Dadurch können auch unvollständige Erhebungen interoperabel abgebildet werden, beispielsweise wenn nur sozioökonomische Faktoren, nicht jedoch Angaben zur Herkunft oder Lebenssituation erhoben wurden.
 
 Für ausgewählte Merkmale, insbesondere Bildung, Ausbildung, Beschäftigungsstatus und berufliche Stellung, stehen eine ausführlichere Langversion und eine vereinfachte Minimalversion zur Verfügung. Dadurch kann die Datentiefe an den jeweiligen Versorgungskontext, die verfügbare Zeit und den konkreten Dokumentationszweck angepasst werden.
+
+#### Zuordnung des logischen Modells zu den Profilen
+
+Die [Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md) fasst die einzelnen Beobachtungen über `Observation.hasMember` zusammen. Die folgende Tabelle zeigt, zu welcher Sektion des [logischen Modells](logical-models.md) eine Beobachtung gehört, welches Profil sie umsetzt und über welchen `hasMember`-Slice sie referenziert wird.
+
+| | | | | |
+| :--- | :--- | :--- | :--- | :--- |
+| Erweiterte Herkunft | `erweiterteHerkunft.geburtslandMutter` | Geburtsland der Mutter | [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md) | `geburtslandMutter` |
+| Erweiterte Herkunft | `erweiterteHerkunft.geburtslandVater` | Geburtsland des Vaters | [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md) | `geburtslandVater` |
+| Lebenssituation | `lebenssituation.partnerschaft` | Partnerschaft | [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md) | `partnerschaft` |
+| Lebenssituation | `lebenssituation.vertrauensperson` | Vertrauensperson | [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md) | `vertrauensperson` |
+| Lebenssituation | `lebenssituation.haushaltsgroesse` | Haushaltsgröße | [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md) | `haushaltsgroesse` |
+| Lebenssituation | `lebenssituation.betreuungssituation` | Betreuungssituation | [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md) | `betreuungssituation` |
+| Lebenssituation | `lebenssituation.schwerbehindertenausweis` | Schwerbehindertenausweis | [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md) | `schwerbehindertenausweis` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.schulbildung` | Schulbildung (Langversion) | [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md) | `schulabschluss` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.schulbildung` | Schulbildung (Minimalversion) | [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md) | `schuljahre` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.ausbildung` | Ausbildung | [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md) | `ausbildung` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.beschaeftigungsstatus` | Beschäftigungsstatus | [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md) | `beschaeftigungsstatus` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.beruflicheStellung` | Berufliche Stellung | [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md) | `beruflichestellung` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.einkommen` | Einkommen | [MII PR SDD Monatliches Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md) | `einkommen` |
+
+Die Elemente `gueltigkeitszeitraumVon` und `gueltigkeitszeitraumBis` des logischen Modells (Gültigkeitszeitraum des Schwerbehindertenausweises) werden gemeinsam auf eine Component mit `valuePeriod.start` und `valuePeriod.end` abgebildet. Ein unbefristeter Ausweis hat einen `start`, aber kein `end`; gemäß der FHIR-Definition von Period bedeutet ein fehlendes `end`, dass der Zeitraum andauert. Gibt es ein Enddatum, das aber nicht bekannt ist, trägt `end` die Extension `data-absent-reason` mit dem Code `unknown`, damit es nicht als unbefristet gelesen wird.
+
+Die Sektionen **Person** (Postleitzahl, Erstsprache, Geburtsland, Staatsangehörigkeit) und **Intensivmedizin** (Größe, Gewicht) des logischen Modells werden nicht durch Profile dieses Moduls abgebildet und daher nicht über `hasMember` referenziert. Sie werden durch das KDS-Modul Person bzw. das KDS-Modul Intensivmedizin abgedeckt (siehe [Anleitung für Implementierende](implementer-guidance.md)).
 
 -------
 

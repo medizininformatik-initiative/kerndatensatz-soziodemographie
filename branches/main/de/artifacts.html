@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -6,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Artefaktübersicht - MII Implementation Guide Soziodemographie v2027.0.0-ballot</title>
+    <title>Artefaktübersicht - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -67,8 +68,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"13"}
-    h3,h4,h5,h6{--heading-prefix:"13.0"}</style>
+    <style type="text/css">h2{--heading-prefix:"15"}
+    h3,h4,h5,h6{--heading-prefix:"15.0"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -139,7 +140,7 @@
 
 
         <div id="ig-status">
-          <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Soziodemographie</span>
+          <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Soziodemographische Daten</span>
             <br/>
             <span style="display:inline-block;">2027.0.0-ballot - 
 
@@ -207,8 +208,10 @@
       <li><a href="artifacts.html">Artefakt-Übersicht</a></li>
       <li><a href="profiles.html">Profile</a></li>
       <li><a href="terminology.html">Terminologie</a></li>
+      <li><a href="codesystems.html">CodeSystems</a></li>
+      <li><a href="valuesets.html">ValueSets</a></li>
       <li><a href="capability-statements.html">CapabilityStatements</a></li>
-      <li><a href="logical-models.html">Logische Modelle</a></li>
+      <li><a href="logical-models.html">Logisches Modell</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -220,12 +223,14 @@
     <a data-toggle="dropdown" href="version-history.html" class="dropdown-toggle">Metadaten<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="version-history.html">Versionierung</a></li>
+      <li><a href="translationinfo.html">Hinweise zur Übersetzung</a></li>
     </ul>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
 
               
+
 
 
 
@@ -245,6 +250,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -255,7 +261,7 @@
     <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Artefaktübersicht</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Artefaktübersicht</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -275,14 +281,14 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Soziodemographie - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Soziodemographische Daten - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Artefaktübersicht</h2>
   
-  <p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
-  
-  Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in der Standardsprache dargestellt.
-  
-  </p>
+<div class="ig-highlight ig-highlight-grey" markdown="1">
+
+Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in der Standardsprache dargestellt.
+
+</div>
   
   
   
@@ -327,12 +333,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             <td style="column-width:30%">
                <a href="StructureDefinition-mii-lm-sdd.html"
                   title="StructureDefinition/mii-lm-sdd">
-                  <span title="StructureDefinition/mii-lm-sdd">MII LM Soziodemographie
+                  <span title="StructureDefinition/mii-lm-sdd">MII LM Soziodemographische Daten
 </span>
                </a>
             </td>
             <td>
-<p>MII LogicalModel Modul Soziodemographie</p>
+<p>MII LogicalModel Modul Soziodemographische Daten</p>
 </td>
          </tr>
       </tbody>
@@ -352,7 +358,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Lebenssituation des Patienten (abstrakt)</p>
+<p>Abstraktes Basisprofil für die Merkmale der Lebenssituation. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Partnerschaft, Vertrauensperson, Haushaltsgröße, Betreuungssituation und Schwerbehindertenausweis erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html"
+                  title="StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren">
+                  <span title="StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren">MII PR SDD Soziooekonomische Faktoren
+</span>
+               </a>
+            </td>
+            <td>
+<p>Abstraktes Basisprofil für die sozioökonomischen Faktoren. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Schulabschluss, Schuljahre, Ausbildung, Beschäftigungsstatus, Berufliche Stellung und Einkommen erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt.</p>
 </td>
          </tr>
       </tbody>
@@ -384,7 +402,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit</p>
+<p>Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben.</p>
 </td>
          </tr>
          <tr>
@@ -396,7 +414,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Aktuell hauptsächlich ausgeübte Tätigkeit</p>
+<p>Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024, angepasst) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben.</p>
 </td>
          </tr>
          <tr>
@@ -421,18 +439,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>Datenerhebung für SDD</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-sdd-einkommen.html"
-                  title="StructureDefinition/mii-pr-sdd-einkommen">
-                  <span title="StructureDefinition/mii-pr-sdd-einkommen">MII PR SDD Einkommen
-</span>
-               </a>
-            </td>
-            <td>
-<p>Durchschnittliches monatliches Nettoeinkommen des Haushalts</p>
 </td>
          </tr>
          <tr>
@@ -473,6 +479,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="StructureDefinition-mii-pr-sdd-monatliches-einkommen.html"
+                  title="StructureDefinition/mii-pr-sdd-monatliches-einkommen">
+                  <span title="StructureDefinition/mii-pr-sdd-monatliches-einkommen">MII PR SDD Monatliches Einkommen
+</span>
+               </a>
+            </td>
+            <td>
+<p>Durchschnittliches monatliches Nettoeinkommen des Haushalts</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html"
                   title="StructureDefinition/mii-pr-sdd-partnerschaft">
                   <span title="StructureDefinition/mii-pr-sdd-partnerschaft">MII PR SDD Partnerschaft
@@ -480,7 +498,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Aktuelle Partnerschaft der Person</p>
+<p>Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt. Erhebungsfrage gemäß den Demographischen Standards 2024: "Leben Sie zurzeit mit einer Person aus Ihrem Haushalt in einer Partnerschaft?" (ja/nein)</p>
 </td>
          </tr>
          <tr>
@@ -504,7 +522,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule</p>
+<p>Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde</p>
 </td>
          </tr>
          <tr>
@@ -521,18 +539,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html"
-                  title="StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren">
-                  <span title="StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren">MII PR SDD Soziooekonomische Faktoren
-</span>
-               </a>
-            </td>
-            <td>
-<p>Soziooekonomische Faktoren für SDD</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
                <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html"
                   title="StructureDefinition/mii-pr-sdd-vertrauensperson">
                   <span title="StructureDefinition/mii-pr-sdd-vertrauensperson">MII PR SDD Vertrauensperson
@@ -540,7 +546,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Existenz mind. einer Person, der die Person uneingeschränkt vertrauen und mit der die Person persönliche Dinge besprechen kann</p>
+<p>Angabe, ob mindestens eine Vertrauensperson vorhanden ist (ja/nein), d. h. eine Person, der die Person uneingeschränkt vertrauen und mit der sie persönliche Dinge besprechen kann</p>
 </td>
          </tr>
       </tbody>
@@ -572,7 +578,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Value Set für Berufliche Stellung (Langversion)</p>
+<p>Value Set für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben.</p>
 </td>
          </tr>
          <tr>
@@ -584,7 +590,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Value Set für Berufliche Stellung (Minimalversion)</p>
+<p>Value Set für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.</p>
 </td>
          </tr>
          <tr>
@@ -596,7 +602,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Value Set für Beschäftigungsstatus (Langversion)</p>
+<p>Value Set für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst.</p>
 </td>
          </tr>
          <tr>
@@ -608,7 +614,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Value Set für Beschäftigungsstatus (Minimalversion)</p>
+<p>Value Set für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.</p>
 </td>
          </tr>
          <tr>
@@ -621,18 +627,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>Value Set für Betreuungssituation</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-sdd-einkommen.html"
-                  title="ValueSet/mii-vs-sdd-einkommen">
-                  <span title="ValueSet/mii-vs-sdd-einkommen">MII VS SDD Einkommen
-</span>
-               </a>
-            </td>
-            <td>
-<p>Value Set für Einkommen</p>
 </td>
          </tr>
          <tr>
@@ -673,6 +667,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="ValueSet-mii-vs-sdd-monatliches-einkommen.html"
+                  title="ValueSet/mii-vs-sdd-monatliches-einkommen">
+                  <span title="ValueSet/mii-vs-sdd-monatliches-einkommen">MII VS SDD Monatliches Einkommen
+</span>
+               </a>
+            </td>
+            <td>
+<p>Value Set für monatliches Einkommen</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="ValueSet-mii-vs-sdd-schulabschluss.html"
                   title="ValueSet/mii-vs-sdd-schulabschluss">
                   <span title="ValueSet/mii-vs-sdd-schulabschluss">MII VS SDD Schulabschluss
@@ -707,12 +713,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             <td style="column-width:30%">
                <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-lang.html"
                   title="CodeSystem/mii-cs-sdd-berufliche-stellung-lang">
-                  <span title="CodeSystem/mii-cs-sdd-berufliche-stellung-lang">MII CS SDD Berufliche Stellung (Langfversion)
+                  <span title="CodeSystem/mii-cs-sdd-berufliche-stellung-lang">MII CS SDD Berufliche Stellung (Langversion)
 </span>
                </a>
             </td>
             <td>
-<p>Code System für Berufliche Stellung (Langversion)</p>
+<p>Code System für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben.</p>
 </td>
          </tr>
          <tr>
@@ -724,19 +730,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Code System für Berufliche Stellung (Minimalversion)</p>
+<p>Code System für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
                <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.html"
                   title="CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang">
-                  <span title="CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang">MII CS SDD Beschaeftigungsstatus (Langfversion)
+                  <span title="CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang">MII CS SDD Beschaeftigungsstatus (Langversion)
 </span>
                </a>
             </td>
             <td>
-<p>Code System für Beschäftigungsstatus (Langversion)</p>
+<p>Code System für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst.</p>
 </td>
          </tr>
          <tr>
@@ -748,7 +754,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Code System für Beschäftigungsstatus (Minimalversion)</p>
+<p>Code System für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.</p>
 </td>
          </tr>
          <tr>
@@ -761,18 +767,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>Code System für Betreuungssituation</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="CodeSystem-mii-cs-sdd-einkommen.html"
-                  title="CodeSystem/mii-cs-sdd-einkommen">
-                  <span title="CodeSystem/mii-cs-sdd-einkommen">MII CS SDD Einkommen
-</span>
-               </a>
-            </td>
-            <td>
-<p>Code System für Einkommen</p>
 </td>
          </tr>
          <tr>
@@ -809,6 +803,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>Code System für Merkzeichen (SGB IX / SchwbAwV)</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-mii-cs-sdd-monatliches-einkommen.html"
+                  title="CodeSystem/mii-cs-sdd-monatliches-einkommen">
+                  <span title="CodeSystem/mii-cs-sdd-monatliches-einkommen">MII CS SDD Monatliches Einkommen
+</span>
+               </a>
+            </td>
+            <td>
+<p>Code System für monatliches Einkommen</p>
 </td>
          </tr>
          <tr>
@@ -864,7 +870,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Beispiel: Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit.</p>
+<p>Beispiel: Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit.</p>
 </td>
          </tr>
          <tr>
@@ -876,7 +882,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Beispiel: Aktuell hauptsächlich ausgeübte Tätigkeit.</p>
+<p>Beispiel: Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet.</p>
 </td>
          </tr>
          <tr>
@@ -901,18 +907,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>Beispiel: Sammel-Beobachtung, die alle Einzelerhebungen der Soziodemographie für einen Patienten referenziert.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Observation-mii-exa-sdd-einkommen.html"
-                  title="Observation/mii-exa-sdd-einkommen">
-                  <span title="Observation/mii-exa-sdd-einkommen">MII EXA SDD Einkommen
-</span>
-               </a>
-            </td>
-            <td>
-<p>Beispiel: Durchschnittliches monatliches Nettoeinkommen des Haushalts.</p>
 </td>
          </tr>
          <tr>
@@ -953,6 +947,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="Observation-mii-exa-sdd-monatliches-einkommen.html"
+                  title="Observation/mii-exa-sdd-monatliches-einkommen">
+                  <span title="Observation/mii-exa-sdd-monatliches-einkommen">MII EXA SDD Monatliches Einkommen
+</span>
+               </a>
+            </td>
+            <td>
+<p>Beispiel: Durchschnittliches monatliches Nettoeinkommen des Haushalts.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="Observation-mii-exa-sdd-partnerschaft.html"
                   title="Observation/mii-exa-sdd-partnerschaft">
                   <span title="Observation/mii-exa-sdd-partnerschaft">MII EXA SDD Partnerschaft
@@ -960,7 +966,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Beispiel: Aktuelle Partnerschaft der Person.</p>
+<p>Beispiel: Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Observation-mii-exa-sdd-partnerschaft-keine-angabe.html"
+                  title="Observation/mii-exa-sdd-partnerschaft-keine-angabe">
+                  <span title="Observation/mii-exa-sdd-partnerschaft-keine-angabe">MII EXA SDD Partnerschaft (keine Angabe)
+</span>
+               </a>
+            </td>
+            <td>
+<p>Beispiel: Die befragte Person hat die Angabe zur Partnerschaft mit einer Person aus dem eigenen Haushalt verweigert (dataAbsentReason statt value).</p>
 </td>
          </tr>
          <tr>
@@ -996,7 +1014,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Beispiel: Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde.</p>
+<p>Beispiel: Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde.</p>
 </td>
          </tr>
          <tr>
@@ -1008,19 +1026,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Beispiel: Vorliegen eines Schwerbehindertenausweises mit Grad der Behinderung und Merkzeichen.</p>
+<p>Beispiel: Vorliegen eines befristeten Schwerbehindertenausweises mit Grad der Behinderung, Merkzeichen und Gültigkeitszeitraum.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Observation-mii-exa-sdd-soziooekonomische-faktoren.html"
-                  title="Observation/mii-exa-sdd-soziooekonomische-faktoren">
-                  <span title="Observation/mii-exa-sdd-soziooekonomische-faktoren">MII EXA SDD Soziooekonomische Faktoren
+               <a href="Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html"
+                  title="Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet">
+                  <span title="Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet">MII EXA SDD Schwerbehindertenausweis (unbefristet)
 </span>
                </a>
             </td>
             <td>
-<p>Beispiel: generische Beobachtung eines sozioökonomischen Faktors.</p>
+<p>Beispiel: Vorliegen eines unbefristeten Schwerbehindertenausweises. Der Gültigkeitszeitraum hat nur einen Beginn; das fehlende Ende kennzeichnet die unbefristete Gültigkeit.</p>
 </td>
          </tr>
          <tr>
@@ -1032,7 +1050,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Beispiel: Existenz mind. einer Vertrauensperson.</p>
+<p>Beispiel: Mindestens eine Vertrauensperson ist vorhanden.</p>
 </td>
          </tr>
       </tbody>
@@ -1061,7 +1079,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 21:29+0000">2026-09-14</span>
+          Erstellt <span title="Mon, Nov 30, 2026 22:46+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -1084,10 +1102,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

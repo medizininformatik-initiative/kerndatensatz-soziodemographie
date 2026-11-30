@@ -1,18 +1,18 @@
-# MII CS SDD Beschaeftigungsstatus (Langfversion) - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII CS SDD Beschaeftigungsstatus (Langversion) - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **MII CS SDD Beschaeftigungsstatus (Langfversion)**
+* **MII CS SDD Beschaeftigungsstatus (Langversion)**
 
-## CodeSystem: MII CS SDD Beschaeftigungsstatus (Langfversion) 
+## CodeSystem: MII CS SDD Beschaeftigungsstatus (Langversion) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_CS_SDD_Beschaeftigungsstatus_Lang |
+| Draft as of 2026-11-30 | *Computable Name*:MII_CS_SDD_Beschaeftigungsstatus_Lang |
 
  
-Code System für Beschäftigungsstatus (Langversion) 
+Code System für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst. 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -33,14 +33,28 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Beschaeftigungsstatus_Lang",
-  "title" : "MII CS SDD Beschaeftigungsstatus (Langfversion)",
+  "title" : "MII CS SDD Beschaeftigungsstatus (Langversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -48,7 +62,7 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Code System für Beschäftigungsstatus (Langversion)",
+  "description" : "Code System für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -60,52 +74,100 @@ This Code system is referenced in the definition of the following value sets:
   "content" : "complete",
   "count" : 12,
   "concept" : [{
-    "code" : "1",
-    "display" : "Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung"
+    "code" : "A",
+    "display" : "Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "attending a general education school, studying, vocational training, or retraining"
+    }]
   },
   {
-    "code" : "2",
-    "display" : "freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr"
+    "code" : "B",
+    "display" : "freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr",
+    "designation" : [{
+      "language" : "en",
+      "value" : "in voluntary military service, in the Federal Volunteer Service (also social, ecological or cultural year)"
+    }]
   },
   {
-    "code" : "3",
-    "display" : "Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit"
+    "code" : "C",
+    "display" : "Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit",
+    "designation" : [{
+      "language" : "en",
+      "value" : "fully released from work due to caregiving, maternity leave, or parental leave without part-time work"
+    }]
   },
   {
-    "code" : "4",
-    "display" : "vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln"
+    "code" : "D",
+    "display" : "vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln",
+    "designation" : [{
+      "language" : "en",
+      "value" : "full-time employment"
+    }]
   },
   {
-    "code" : "5",
-    "display" : "teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob"
+    "code" : "E",
+    "display" : "teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob",
+    "designation" : [{
+      "language" : "en",
+      "value" : "part-time employment, including midi-jobs, but not mini-jobs"
+    }]
   },
   {
-    "code" : "6",
-    "display" : "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)"
+    "code" : "F",
+    "display" : "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "in marginal, occasional, short-term, or irregular employment (e.g., €538 job, mini-job, one-euro job, seasonal work)"
+    }]
   },
   {
-    "code" : "7",
-    "display" : "Rentner:in, Pensionär:in"
+    "code" : "G",
+    "display" : "Rentner:in, Pensionär:in",
+    "designation" : [{
+      "language" : "en",
+      "value" : "retired"
+    }]
   },
   {
-    "code" : "8",
-    "display" : "arbeitslos"
+    "code" : "H",
+    "display" : "arbeitslos",
+    "designation" : [{
+      "language" : "en",
+      "value" : "unemployed"
+    }]
   },
   {
-    "code" : "9",
-    "display" : "dauerhaft erwerbsunfähig"
+    "code" : "I",
+    "display" : "dauerhaft erwerbsunfähig",
+    "designation" : [{
+      "language" : "en",
+      "value" : "permanently unfit to work"
+    }]
   },
   {
-    "code" : "10",
-    "display" : "langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)"
+    "code" : "J",
+    "display" : "langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "illness, accident"
+    }]
   },
   {
-    "code" : "11",
-    "display" : "Hausfrau/Hausmann"
+    "code" : "K",
+    "display" : "Hausfrau/Hausmann",
+    "designation" : [{
+      "language" : "en",
+      "value" : "housewife/househusband"
+    }]
   },
   {
-    "code" : "12",
-    "display" : "sonstiges, und zwar"
+    "code" : "L",
+    "display" : "sonstiges, und zwar",
+    "designation" : [{
+      "language" : "en",
+      "value" : "other, namely"
+    }]
   }]
 }
 

@@ -1,9 +1,19 @@
 <!DOCTYPE HTML>
+<!-- Override of fhir2.base.template 0.1.0 content/searchform.html for ONE
+     defect: the page is not well-formed (IG Publisher 3.0+ HTML_NOT_WELL_FORMED,
+     8 warnings per searchform.html, issue #33). The FHIR logo <img> is not
+     closed, and seven </div> close nothing: the leftover of a removed
+     breadcrumb segment, and a repeated closing block after segment-content.
+     Verbatim from 0.1.0 except that <img> now ends in "/>" and those two
+     blocks are removed - the same two blocks HL7/ig-template-base2 removed on
+     main (2026-09-15 and later), not yet released (HL7/ig-template-base2#7).
+     REMOVAL: delete this file the day the pinned base is a release with that
+     fix (styleguide section 1). -->
 
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
 <head>
    <meta charset="UTF-8"/>
-  <title>Search MII Implementation Guide Soziodemographie (Current Build)</title>
+  <title>Search MII Implementation Guide Soziodemographische Daten (Current Build)</title>
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <meta name="author" content="http://www.hl7.org"/>
@@ -31,14 +41,14 @@
 <body>
 	<div id="segment-header" class="segment">  <!-- segment-header -->	
 		<div class="container">  <!-- container -->
-   <a id="logo" no-external="true" href="http://hl7.org/fhir"><img src="http://hl7.org/fhir/assets-hist/images/fhir-logo-www.png" alt="logo fhir" width="249" height="60"></a>
+   <a id="logo" no-external="true" href="http://hl7.org/fhir"><img src="http://hl7.org/fhir/assets-hist/images/fhir-logo-www.png" alt="logo fhir" width="249" height="60"/></a>
 <div>
 <a id="hl7-logo" no-external="true" href="http://www.hl7.org">
      <img alt="visit the hl7 website" width="42" height="50" src="http://hl7.org/fhir/assets-hist/images/hl7-logo-n.png"/>
     </a>
 			</div>       	
       <div id="ig-status" style="font-size:24px;padding-top: 20px;">
-        <b id="ig-title">Search MII Implementation Guide Soziodemographie (Current Build)</b>
+        <b id="ig-title">Search MII Implementation Guide Soziodemographische Daten (Current Build)</b>
 			</div>       	
 		</div>
 		<div class="container">  <!-- container -->
@@ -74,11 +84,6 @@
 	
 
 
-  <!-- ============BreadCrumb=============== -->
-
-  </div>  <!-- /container -->
- </div>  <!-- /segment-breadcrumb -->
-
 	<div id="segment-content" class="segment">  <!-- segment-content -->
 	<div class="container">  <!-- container -->
             <div class="row">
@@ -87,14 +92,14 @@
 
 <div class="col-12">
 
-<h2>Search MII Implementation Guide Soziodemographie (Current Build)</h2>
+<h2>Search MII Implementation Guide Soziodemographische Daten (Current Build)</h2>
 
-<iframe src="https://duckduckgo.com/search.html?site=file:///workspace/output&amp;prefill=Search MII Implementation Guide Soziodemographie&amp;focus=yes" style="overflow:hidden;margin:0;padding:0;width:408px;height:40px;" frameborder="0"></iframe>
+<iframe src="https://duckduckgo.com/search.html?site=file:///home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/output&amp;prefill=Search MII Implementation Guide Soziodemographische Daten&amp;focus=yes" style="overflow:hidden;margin:0;padding:0;width:408px;height:40px;" frameborder="0"></iframe>
 
 <hr/>
 
 <p>
-Note: this search searches the curent build of MII Implementation Guide Soziodemographie.
+Note: this search searches the curent build of MII Implementation Guide Soziodemographische Daten.
 </p>
 </div>
 
@@ -102,16 +107,6 @@ Note: this search searches the curent build of MII Implementation Guide Soziodem
             </div>  <!-- /row -->
         </div>  <!-- /container -->
 
-    </div>  <!-- /segment-content -->
-
-
-    
-</div>
-
-				</div>  <!-- /inner-wrapper -->
-            </div>  <!-- /row -->
-        </div>  <!-- /container -->
-        
     </div>  <!-- /segment-content -->
 
 

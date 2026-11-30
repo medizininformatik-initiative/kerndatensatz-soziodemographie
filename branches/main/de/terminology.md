@@ -1,13 +1,11 @@
-# Terminology - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# Terminologie - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Terminology**
+* [**Inhaltsverzeichnis**](toc.md)
+* **Terminologie**
 
-## Terminology
+## Terminologie
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
-
-#### Terminologie
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Die Kodierungen des Moduls basieren überwiegend auf den Demographischen Standards 2024 von GESIS. Einzelne Kodierungen wurden für die Anwendung im klinischen Alltag vereinfacht; weitere Kodierungen wurden durch die Arbeitsgruppe für das Modul Soziodemographische Daten entwickelt.
 
@@ -31,7 +29,7 @@ Die Kodierung der Merkzeichen des Schwerbehindertenausweises orientiert sich an 
 | Berufliche Stellung Minimalversion | AG-eigene vereinfachte Kodierung |
 | Einkommen | Demographische Standards 2024, zusammengefasste Kategorien |
 | Erhebungsmethode | AG KDS-Modul Soziodemographische Daten |
-| Partnerschaft | AG KDS-Modul Soziodemographische Daten |
+| Partnerschaft | Demographische Standards 2024 |
 | Vertrauensperson | AG KDS-Modul Soziodemographische Daten |
 | Betreuungssituation | AG KDS-Modul Soziodemographische Daten |
 | Vorliegen Schwerbehindertenausweis | AG KDS-Modul Soziodemographische Daten |

@@ -1,4 +1,4 @@
-# MII CS SDD Schwerbehindertenausweis - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII CS SDD Schwerbehindertenausweis - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_CS_SDD_Schwerbehindertenausweis |
+| Draft as of 2026-11-30 | *Computable Name*:MII_CS_SDD_Schwerbehindertenausweis |
 
  
 Code System für Schwerbehindertenausweis 
@@ -33,14 +33,28 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Schwerbehindertenausweis",
   "title" : "MII CS SDD Schwerbehindertenausweis",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -58,22 +72,30 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 4,
+  "count" : 3,
   "concept" : [{
     "code" : "gdb",
-    "display" : "Grad der Behinderung"
+    "display" : "Grad der Behinderung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "degree of disability"
+    }]
   },
   {
     "code" : "merkzeichen",
-    "display" : "Merkzeichen"
+    "display" : "Merkzeichen",
+    "designation" : [{
+      "language" : "en",
+      "value" : "code (Merkzeichen)"
+    }]
   },
   {
-    "code" : "gueltig-von",
-    "display" : "Gültigkeitszeitraum von"
-  },
-  {
-    "code" : "gueltig-bis",
-    "display" : "Gültigkeitszeitraum bis"
+    "code" : "gueltigkeitszeitraum",
+    "display" : "Gültigkeitszeitraum",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Period of validity"
+    }]
   }]
 }
 

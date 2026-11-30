@@ -1,10 +1,12 @@
-# Guidance for Implementers - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# Anleitung für Implementierende - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
+* [**Inhaltsverzeichnis**](toc.md)
+* [**Anleitung**](guidance.md)
+* **Anleitung für Implementierende**
 
-## Guidance for Implementers
+## Anleitung für Implementierende
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Einordnung im Gesamtprojekt / Bezüge zu anderen Modulen
 
@@ -42,13 +44,4 @@ Beispielsweise können soziodemographische Merkmale genutzt werden, um:
 * Zusammenhänge zwischen Lebenssituation und Versorgungserfolg zu analysieren.
 
 Die Nutzung als Analysemerkmal sollte dabei nicht automatisch als kausale Interpretation verstanden werden. Soziodemographische Merkmale können je nach Fragestellung Confounder, Effektmodifikatoren, Expositionsmerkmale oder reine Beschreibungskriterien sein.
-
-### Referenzen
-
-* GESIS – Leibniz-Institut für Sozialwissenschaften. Demographische Standards 2024. Mannheim: GESIS; 2024.
-* International Organization for Standardization. ISO 3166-1: Codes for the representation of names of countries and subdivisions – Part 1: Country codes.
-* International Organization for Standardization. ISO 639: Codes for the representation of names of languages.
-* Does Healthcare Deliver?: Results from the Patient-Reported Indicator Surveys (PaRIS) OECD Publishing, Paris, OECD 2025, https://doi.org/10.1787/c8af05a5-en.
-* Soziodemografische und erwerbsbezogene Merkmale in der NAKO Gesundheitsstudie. Dragano, N., Reuter, M., Greiser, K.H. et al., Bundesgesundheitsbl 63, 267–278, 2020, https://doi.org/10.1007/s00103-020-03098-8
-* Bundesministerium für Arbeit und Soziales. Schwerbehindertenausweisverordnung, insbesondere § 2–3.
 

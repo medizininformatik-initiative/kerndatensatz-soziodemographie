@@ -7,7 +7,7 @@
   "language" : "de",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mii-cs-sdd-ausbildung</b></p><a name=\"de-mii-cs-sdd-ausbildung\"> </a><a name=\"de-hcmii-cs-sdd-ausbildung\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html\">Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"de-mii-cs-sdd-ausbildung-1\"> </a></td><td>noch in Ausbildung, Studium (Berufsvorbereitungsjahr, Praktikum, [Berufs-] Fachschule o. ä.)</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"de-mii-cs-sdd-ausbildung-2\"> </a></td><td>kein beruflicher Abschluss und bin nicht in beruflicher Ausbildung</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"de-mii-cs-sdd-ausbildung-3\"> </a></td><td>Lehre (beruflich-betriebliche Berufsausbildung)</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"de-mii-cs-sdd-ausbildung-4\"> </a></td><td>berufsqualifizierender Abschluss einer beruflich-schulischen Ausbildung z. B. an einer Berufsfachschule oder einer Kollegschule</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"de-mii-cs-sdd-ausbildung-5\"> </a></td><td>Abschluss einer Fach-, Meister- oder Technikerschule, Verwaltungs- und Wirtschaftsakademie, Berufs- oder Fachakademie</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"de-mii-cs-sdd-ausbildung-6\"> </a></td><td>Bachelor, Diplom (FH)</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"de-mii-cs-sdd-ausbildung-7\"> </a></td><td>Master, Diplom (Uni), Magister, Staatsexamen, Promotion</td></tr><tr><td style=\"white-space:nowrap\">8<a name=\"de-mii-cs-sdd-ausbildung-8\"> </a></td><td>anderer beruflicher Abschluss, und zwar</td></tr></table></div>"
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mii-cs-sdd-ausbildung</b></p><a name=\"de-mii-cs-sdd-ausbildung\"> </a><a name=\"de-hcmii-cs-sdd-ausbildung\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: de</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html\">Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>English (English, en)</b></td></tr><tr><td style=\"white-space:nowrap\">A<a name=\"de-mii-cs-sdd-ausbildung-A\"> </a></td><td>noch in Ausbildung, Studium (Berufsvorbereitungsjahr, Praktikum, [Berufs-] Fachschule o. ä.)</td><td>still in training, studying (vocational preparation year, internship, [vocational] college, or similar)</td></tr><tr><td style=\"white-space:nowrap\">B<a name=\"de-mii-cs-sdd-ausbildung-B\"> </a></td><td>kein beruflicher Abschluss und bin nicht in beruflicher Ausbildung</td><td>no professional qualification and not in vocational training</td></tr><tr><td style=\"white-space:nowrap\">C<a name=\"de-mii-cs-sdd-ausbildung-C\"> </a></td><td>Lehre (beruflich-betriebliche Berufsausbildung)</td><td>apprenticeship, vocational training in the dual system</td></tr><tr><td style=\"white-space:nowrap\">D<a name=\"de-mii-cs-sdd-ausbildung-D\"> </a></td><td>berufsqualifizierender Abschluss einer beruflich-schulischen Ausbildung z. B. an einer Berufsfachschule oder einer Kollegschule</td><td>vocational qualification from a specialised vocational school or dual vocational college</td></tr><tr><td style=\"white-space:nowrap\">E<a name=\"de-mii-cs-sdd-ausbildung-E\"> </a></td><td>Abschluss einer Fach-, Meister- oder Technikerschule, Verwaltungs- und Wirtschaftsakademie, Berufs- oder Fachakademie</td><td>qualification from a technical school, master craftsman's school, administrative and business academy, vocational or technical academy</td></tr><tr><td style=\"white-space:nowrap\">F<a name=\"de-mii-cs-sdd-ausbildung-F\"> </a></td><td>Bachelor, Diplom (FH)</td><td>Bachelor's degree, diploma (FH)</td></tr><tr><td style=\"white-space:nowrap\">G<a name=\"de-mii-cs-sdd-ausbildung-G\"> </a></td><td>Master, Diplom (Uni), Magister, Staatsexamen, Promotion</td><td>Master's degree, diploma (university), state examination, doctorate</td></tr><tr><td style=\"white-space:nowrap\">H<a name=\"de-mii-cs-sdd-ausbildung-H\"> </a></td><td>anderer beruflicher Abschluss, und zwar</td><td>another qualification, namely</td></tr></table></div>"
   },
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung",
   "version" : "2027.0.0-ballot",
@@ -15,7 +15,7 @@
   "title" : "MII CS SDD Ausbildung",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -36,35 +36,67 @@
   "content" : "complete",
   "count" : 8,
   "concept" : [{
-    "code" : "1",
-    "display" : "noch in Ausbildung, Studium (Berufsvorbereitungsjahr, Praktikum, [Berufs-] Fachschule o. ä.)"
+    "code" : "A",
+    "display" : "noch in Ausbildung, Studium (Berufsvorbereitungsjahr, Praktikum, [Berufs-] Fachschule o. ä.)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "still in training, studying (vocational preparation year, internship, [vocational] college, or similar)"
+    }]
   },
   {
-    "code" : "2",
-    "display" : "kein beruflicher Abschluss und bin nicht in beruflicher Ausbildung"
+    "code" : "B",
+    "display" : "kein beruflicher Abschluss und bin nicht in beruflicher Ausbildung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "no professional qualification and not in vocational training"
+    }]
   },
   {
-    "code" : "3",
-    "display" : "Lehre (beruflich-betriebliche Berufsausbildung)"
+    "code" : "C",
+    "display" : "Lehre (beruflich-betriebliche Berufsausbildung)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "apprenticeship, vocational training in the dual system"
+    }]
   },
   {
-    "code" : "4",
-    "display" : "berufsqualifizierender Abschluss einer beruflich-schulischen Ausbildung z. B. an einer Berufsfachschule oder einer Kollegschule"
+    "code" : "D",
+    "display" : "berufsqualifizierender Abschluss einer beruflich-schulischen Ausbildung z. B. an einer Berufsfachschule oder einer Kollegschule",
+    "designation" : [{
+      "language" : "en",
+      "value" : "vocational qualification from a specialised vocational school or dual vocational college"
+    }]
   },
   {
-    "code" : "5",
-    "display" : "Abschluss einer Fach-, Meister- oder Technikerschule, Verwaltungs- und Wirtschaftsakademie, Berufs- oder Fachakademie"
+    "code" : "E",
+    "display" : "Abschluss einer Fach-, Meister- oder Technikerschule, Verwaltungs- und Wirtschaftsakademie, Berufs- oder Fachakademie",
+    "designation" : [{
+      "language" : "en",
+      "value" : "qualification from a technical school, master craftsman's school, administrative and business academy, vocational or technical academy"
+    }]
   },
   {
-    "code" : "6",
-    "display" : "Bachelor, Diplom (FH)"
+    "code" : "F",
+    "display" : "Bachelor, Diplom (FH)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Bachelor's degree, diploma (FH)"
+    }]
   },
   {
-    "code" : "7",
-    "display" : "Master, Diplom (Uni), Magister, Staatsexamen, Promotion"
+    "code" : "G",
+    "display" : "Master, Diplom (Uni), Magister, Staatsexamen, Promotion",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Master's degree, diploma (university), state examination, doctorate"
+    }]
   },
   {
-    "code" : "8",
-    "display" : "anderer beruflicher Abschluss, und zwar"
+    "code" : "H",
+    "display" : "anderer beruflicher Abschluss, und zwar",
+    "designation" : [{
+      "language" : "en",
+      "value" : "another qualification, namely"
+    }]
   }]
 }

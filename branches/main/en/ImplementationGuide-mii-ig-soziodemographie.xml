@@ -9,7 +9,7 @@
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ImplementationGuide/mii-ig-soziodemographie"/>
   <version value="2027.0.0-ballot"/>
   <name value="MII_IG_Soziodemographie"/>
-  <title value="MII Implementation Guide Soziodemographie"/>
+  <title value="MII Implementation Guide Soziodemographische Daten"/>
   <status value="draft"/>
   <date value="2026-09-14"/>
   <publisher value="NUM-DIZ"/>
@@ -36,7 +36,7 @@
     </extension>
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r4"/>
-    <version value="7.3.0"/>
+    <version value="7.5.0"/>
   </dependsOn>
   <dependsOn id="hl7ext">
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
@@ -44,7 +44,7 @@
     </extension>
     <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
     <packageId value="hl7.fhir.uv.extensions.r4"/>
-    <version value="5.3.0"/>
+    <version value="5.4.1"/>
   </dependsOn>
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_meta">
     <uri value="https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta"/>
@@ -606,8 +606,8 @@
       <reference>
         <reference value="CodeSystem/mii-cs-sdd-berufliche-stellung-lang"/>
       </reference>
-      <name value="MII CS SDD Berufliche Stellung (Langfversion)"/>
-      <description value="Code System für Berufliche Stellung (Langversion)"/>
+      <name value="MII CS SDD Berufliche Stellung (Langversion)"/>
+      <description value="Code System für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -618,7 +618,7 @@
         <reference value="CodeSystem/mii-cs-sdd-berufliche-stellung-minimal"/>
       </reference>
       <name value="MII CS SDD Berufliche Stellung (Minimalversion)"/>
-      <description value="Code System für Berufliche Stellung (Minimalversion)"/>
+      <description value="Code System für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -628,8 +628,8 @@
       <reference>
         <reference value="CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang"/>
       </reference>
-      <name value="MII CS SDD Beschaeftigungsstatus (Langfversion)"/>
-      <description value="Code System für Beschäftigungsstatus (Langversion)"/>
+      <name value="MII CS SDD Beschaeftigungsstatus (Langversion)"/>
+      <description value="Code System für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -640,7 +640,7 @@
         <reference value="CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal"/>
       </reference>
       <name value="MII CS SDD Beschaeftigungsstatus (Minimalversion)"/>
-      <description value="Code System für Beschäftigungsstatus (Minimalversion)"/>
+      <description value="Code System für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -652,17 +652,6 @@
       </reference>
       <name value="MII CS SDD Betreuungssituation"/>
       <description value="Code System für Betreuungssituation"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="CodeSystem"/>
-      </extension>
-      <reference>
-        <reference value="CodeSystem/mii-cs-sdd-einkommen"/>
-      </reference>
-      <name value="MII CS SDD Einkommen"/>
-      <description value="Code System für Einkommen"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -696,6 +685,17 @@
       </reference>
       <name value="MII CS SDD Merkzeichen (SGB IX / SchwbAwV)"/>
       <description value="Code System für Merkzeichen (SGB IX / SchwbAwV)"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/mii-cs-sdd-monatliches-einkommen"/>
+      </reference>
+      <name value="MII CS SDD Monatliches Einkommen"/>
+      <description value="Code System für monatliches Einkommen"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -739,7 +739,7 @@
         <reference value="Observation/mii-exa-sdd-berufliche-stellung"/>
       </reference>
       <name value="MII EXA SDD Berufliche Stellung"/>
-      <description value="Beispiel: Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit."/>
+      <description value="Beispiel: Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung"/>
     </resource>
     <resource>
@@ -750,7 +750,7 @@
         <reference value="Observation/mii-exa-sdd-beschaeftigungsstatus"/>
       </reference>
       <name value="MII EXA SDD Beschaeftigungsstatus"/>
-      <description value="Beispiel: Aktuell hauptsächlich ausgeübte Tätigkeit."/>
+      <description value="Beispiel: Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus"/>
     </resource>
     <resource>
@@ -774,17 +774,6 @@
       <name value="MII EXA SDD Datenerhebung"/>
       <description value="Beispiel: Sammel-Beobachtung, die alle Einzelerhebungen der Soziodemographie für einen Patienten referenziert."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/mii-exa-sdd-einkommen"/>
-      </reference>
-      <name value="MII EXA SDD Einkommen"/>
-      <description value="Beispiel: Durchschnittliches monatliches Nettoeinkommen des Haushalts."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-einkommen"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -824,10 +813,32 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/mii-exa-sdd-monatliches-einkommen"/>
+      </reference>
+      <name value="MII EXA SDD Monatliches Einkommen"/>
+      <description value="Beispiel: Durchschnittliches monatliches Nettoeinkommen des Haushalts."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/mii-exa-sdd-partnerschaft"/>
       </reference>
       <name value="MII EXA SDD Partnerschaft"/>
-      <description value="Beispiel: Aktuelle Partnerschaft der Person."/>
+      <description value="Beispiel: Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-sdd-partnerschaft-keine-angabe"/>
+      </reference>
+      <name value="MII EXA SDD Partnerschaft (keine Angabe)"/>
+      <description value="Beispiel: Die befragte Person hat die Angabe zur Partnerschaft mit einer Person aus dem eigenen Haushalt verweigert (dataAbsentReason statt value)."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft"/>
     </resource>
     <resource>
@@ -860,7 +871,7 @@
         <reference value="Observation/mii-exa-sdd-schuljahre"/>
       </reference>
       <name value="MII EXA SDD Schuljahre"/>
-      <description value="Beispiel: Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde."/>
+      <description value="Beispiel: Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre"/>
     </resource>
     <resource>
@@ -871,7 +882,7 @@
         <reference value="Observation/mii-exa-sdd-schwerbehindertenausweis"/>
       </reference>
       <name value="MII EXA SDD Schwerbehindertenausweis"/>
-      <description value="Beispiel: Vorliegen eines Schwerbehindertenausweises mit Grad der Behinderung und Merkzeichen."/>
+      <description value="Beispiel: Vorliegen eines befristeten Schwerbehindertenausweises mit Grad der Behinderung, Merkzeichen und Gültigkeitszeitraum."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis"/>
     </resource>
     <resource>
@@ -879,11 +890,11 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
-        <reference value="Observation/mii-exa-sdd-soziooekonomische-faktoren"/>
+        <reference value="Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet"/>
       </reference>
-      <name value="MII EXA SDD Soziooekonomische Faktoren"/>
-      <description value="Beispiel: generische Beobachtung eines sozioökonomischen Faktors."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren"/>
+      <name value="MII EXA SDD Schwerbehindertenausweis (unbefristet)"/>
+      <description value="Beispiel: Vorliegen eines unbefristeten Schwerbehindertenausweises. Der Gültigkeitszeitraum hat nur einen Beginn; das fehlende Ende kennzeichnet die unbefristete Gültigkeit."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -893,7 +904,7 @@
         <reference value="Observation/mii-exa-sdd-vertrauensperson"/>
       </reference>
       <name value="MII EXA SDD Vertrauensperson"/>
-      <description value="Beispiel: Existenz mind. einer Vertrauensperson."/>
+      <description value="Beispiel: Mindestens eine Vertrauensperson ist vorhanden."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-vertrauensperson"/>
     </resource>
     <resource>
@@ -903,8 +914,8 @@
       <reference>
         <reference value="StructureDefinition/mii-lm-sdd"/>
       </reference>
-      <name value="MII LM Soziodemographie"/>
-      <description value="MII LogicalModel Modul Soziodemographie"/>
+      <name value="MII LM Soziodemographische Daten"/>
+      <description value="MII LogicalModel Modul Soziodemographische Daten"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -926,7 +937,7 @@
         <reference value="StructureDefinition/mii-pr-sdd-berufliche-stellung"/>
       </reference>
       <name value="MII PR SDD Berufliche Stellung"/>
-      <description value="Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit"/>
+      <description value="Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -937,7 +948,7 @@
         <reference value="StructureDefinition/mii-pr-sdd-beschaeftigungsstatus"/>
       </reference>
       <name value="MII PR SDD Beschäftigungsstatus"/>
-      <description value="Aktuell hauptsächlich ausgeübte Tätigkeit"/>
+      <description value="Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024, angepasst) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -960,17 +971,6 @@
       </reference>
       <name value="MII PR SDD Datenerhebung"/>
       <description value="Datenerhebung für SDD"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-sdd-einkommen"/>
-      </reference>
-      <name value="MII PR SDD Einkommen"/>
-      <description value="Durchschnittliches monatliches Nettoeinkommen des Haushalts"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1014,7 +1014,18 @@
         <reference value="StructureDefinition/mii-pr-sdd-lebenssituation"/>
       </reference>
       <name value="MII PR SDD Lebenssituation"/>
-      <description value="Lebenssituation des Patienten (abstrakt)"/>
+      <description value="Abstraktes Basisprofil für die Merkmale der Lebenssituation. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Partnerschaft, Vertrauensperson, Haushaltsgröße, Betreuungssituation und Schwerbehindertenausweis erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-sdd-monatliches-einkommen"/>
+      </reference>
+      <name value="MII PR SDD Monatliches Einkommen"/>
+      <description value="Durchschnittliches monatliches Nettoeinkommen des Haushalts"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1025,7 +1036,7 @@
         <reference value="StructureDefinition/mii-pr-sdd-partnerschaft"/>
       </reference>
       <name value="MII PR SDD Partnerschaft"/>
-      <description value="Aktuelle Partnerschaft der Person"/>
+      <description value="Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt. Erhebungsfrage gemäß den Demographischen Standards 2024: &quot;Leben Sie zurzeit mit einer Person aus Ihrem Haushalt in einer Partnerschaft?&quot; (ja/nein)"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1047,7 +1058,7 @@
         <reference value="StructureDefinition/mii-pr-sdd-schuljahre"/>
       </reference>
       <name value="MII PR SDD Schuljahre"/>
-      <description value="Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule"/>
+      <description value="Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1063,13 +1074,13 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
+        <valueString value="StructureDefinition:resource:abstract"/>
       </extension>
       <reference>
         <reference value="StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren"/>
       </reference>
       <name value="MII PR SDD Soziooekonomische Faktoren"/>
-      <description value="Soziooekonomische Faktoren für SDD"/>
+      <description value="Abstraktes Basisprofil für die sozioökonomischen Faktoren. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Schulabschluss, Schuljahre, Ausbildung, Beschäftigungsstatus, Berufliche Stellung und Einkommen erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1080,7 +1091,7 @@
         <reference value="StructureDefinition/mii-pr-sdd-vertrauensperson"/>
       </reference>
       <name value="MII PR SDD Vertrauensperson"/>
-      <description value="Existenz mind. einer Person, der die Person uneingeschränkt vertrauen und mit der die Person persönliche Dinge besprechen kann"/>
+      <description value="Angabe, ob mindestens eine Vertrauensperson vorhanden ist (ja/nein), d. h. eine Person, der die Person uneingeschränkt vertrauen und mit der sie persönliche Dinge besprechen kann"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1102,7 +1113,7 @@
         <reference value="ValueSet/mii-vs-sdd-berufliche-stellung-lang"/>
       </reference>
       <name value="MII VS SDD Berufliche Stellung (Langversion)"/>
-      <description value="Value Set für Berufliche Stellung (Langversion)"/>
+      <description value="Value Set für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1113,7 +1124,7 @@
         <reference value="ValueSet/mii-vs-sdd-berufliche-stellung-minimal"/>
       </reference>
       <name value="MII VS SDD Berufliche Stellung (Minimalversion)"/>
-      <description value="Value Set für Berufliche Stellung (Minimalversion)"/>
+      <description value="Value Set für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1124,7 +1135,7 @@
         <reference value="ValueSet/mii-vs-sdd-beschaeftigungsstatus-lang"/>
       </reference>
       <name value="MII VS SDD Beschaeftigungsstatus (Langversion)"/>
-      <description value="Value Set für Beschäftigungsstatus (Langversion)"/>
+      <description value="Value Set für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1135,7 +1146,7 @@
         <reference value="ValueSet/mii-vs-sdd-beschaeftigungsstatus-minimal"/>
       </reference>
       <name value="MII VS SDD Beschaeftigungsstatus (Minimalversion)"/>
-      <description value="Value Set für Beschäftigungsstatus (Minimalversion)"/>
+      <description value="Value Set für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1147,17 +1158,6 @@
       </reference>
       <name value="MII VS SDD Betreuungssituation"/>
       <description value="Value Set für Betreuungssituation"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
-        <reference value="ValueSet/mii-vs-sdd-einkommen"/>
-      </reference>
-      <name value="MII VS SDD Einkommen"/>
-      <description value="Value Set für Einkommen"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1191,6 +1191,17 @@
       </reference>
       <name value="MII VS SDD Merkzeichen"/>
       <description value="Value Set für Merkzeichen"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/mii-vs-sdd-monatliches-einkommen"/>
+      </reference>
+      <name value="MII VS SDD Monatliches Einkommen"/>
+      <description value="Value Set für monatliches Einkommen"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1285,6 +1296,22 @@
       </page>
       <page>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
+          <valueUrl value="codesystems.html"/>
+        </extension>
+        <nameUrl value="codesystems.html"/>
+        <title value="Code Systems"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
+          <valueUrl value="valuesets.html"/>
+        </extension>
+        <nameUrl value="valuesets.html"/>
+        <title value="Value Sets"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
           <valueUrl value="capability-statements.html"/>
         </extension>
         <nameUrl value="capability-statements.html"/>
@@ -1296,7 +1323,7 @@
           <valueUrl value="logical-models.html"/>
         </extension>
         <nameUrl value="logical-models.html"/>
-        <title value="Logical Models"/>
+        <title value="Logical Model"/>
         <generation value="markdown"/>
       </page>
       <page>

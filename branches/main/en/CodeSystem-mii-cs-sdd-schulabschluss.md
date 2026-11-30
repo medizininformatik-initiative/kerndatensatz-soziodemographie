@@ -1,4 +1,4 @@
-# MII CS SDD Schulabschluss - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII CS SDD Schulabschluss - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_CS_SDD_Schulabschluss |
+| Draft as of 2026-11-30 | *Computable Name*:MII_CS_SDD_Schulabschluss |
 
  
 Code System für Schulabschluss 
@@ -33,14 +33,28 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Schulabschluss",
   "title" : "MII CS SDD Schulabschluss",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -60,40 +74,76 @@ This Code system is referenced in the definition of the following value sets:
   "content" : "complete",
   "count" : 9,
   "concept" : [{
-    "code" : "1",
-    "display" : "noch Schüler:in an einer allgemeinbildenden Schule"
+    "code" : "A",
+    "display" : "noch Schüler:in an einer allgemeinbildenden Schule",
+    "designation" : [{
+      "language" : "en",
+      "value" : "still a student at a general education school"
+    }]
   },
   {
-    "code" : "2",
-    "display" : "von der Schule abgegangen ohne Schulabschluss"
+    "code" : "B",
+    "display" : "von der Schule abgegangen ohne Schulabschluss",
+    "designation" : [{
+      "language" : "en",
+      "value" : "left school without a school leaving certificate"
+    }]
   },
   {
-    "code" : "3",
-    "display" : "Hauptschulabschluss, Volksschulabschluss oder vergleichbarer Abschluss"
+    "code" : "C",
+    "display" : "Hauptschulabschluss, Volksschulabschluss oder vergleichbarer Abschluss",
+    "designation" : [{
+      "language" : "en",
+      "value" : "secondary general school certificate"
+    }]
   },
   {
-    "code" : "4",
-    "display" : "Polytechnische Oberschule der DDR mit Abschluss der 8. oder 9. Klasse"
+    "code" : "D",
+    "display" : "Polytechnische Oberschule der DDR mit Abschluss der 8. oder 9. Klasse",
+    "designation" : [{
+      "language" : "en",
+      "value" : "school certificate of general education in the GDR obtained after grade 8 or 9"
+    }]
   },
   {
-    "code" : "5",
-    "display" : "Realschulabschluss, Mittlere Reife oder vergleichbarer Abschluss"
+    "code" : "E",
+    "display" : "Realschulabschluss, Mittlere Reife oder vergleichbarer Abschluss",
+    "designation" : [{
+      "language" : "en",
+      "value" : "intermediate school certificate, intermediate school-leaving certificate or equivalent"
+    }]
   },
   {
-    "code" : "6",
-    "display" : "Polytechnische Oberschule der DDR mit Abschluss der 10. Klasse"
+    "code" : "F",
+    "display" : "Polytechnische Oberschule der DDR mit Abschluss der 10. Klasse",
+    "designation" : [{
+      "language" : "en",
+      "value" : "school certificate of general education in the GDR obtained after grade 10"
+    }]
   },
   {
-    "code" : "7",
-    "display" : "Fachhochschulreife"
+    "code" : "G",
+    "display" : "Fachhochschulreife",
+    "designation" : [{
+      "language" : "en",
+      "value" : "entrance qualification for universities of applied sciences"
+    }]
   },
   {
-    "code" : "8",
-    "display" : "Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre"
+    "code" : "H",
+    "display" : "Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre",
+    "designation" : [{
+      "language" : "en",
+      "value" : "higher education entrance qualification (general or subject-restricted)"
+    }]
   },
   {
-    "code" : "9",
-    "display" : "anderer Schulabschluss, und zwar"
+    "code" : "I",
+    "display" : "anderer Schulabschluss, und zwar",
+    "designation" : [{
+      "language" : "en",
+      "value" : "another school leaving certificate (e.g., from another country), namely"
+    }]
   }]
 }
 

@@ -1,4 +1,4 @@
-# MII EXA SDD Schulabschluss - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII EXA SDD Schulabschluss - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -11,6 +11,8 @@
 **English**
 
 -------
+
+Language: de
 
 Profile: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md)
 
@@ -37,6 +39,7 @@ Profile: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschlu
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schulabschluss"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -53,7 +56,7 @@ Profile: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschlu
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "276031006"
+      "code" : "105421008"
     }],
     "text" : "Höchster allgemeinbildender Schulabschluss"
   },
@@ -64,7 +67,7 @@ Profile: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschlu
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss",
-      "code" : "8",
+      "code" : "H",
       "display" : "Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre"
     }]
   }

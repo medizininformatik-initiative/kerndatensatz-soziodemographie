@@ -1,4 +1,4 @@
-# MII CS SDD Berufliche Stellung (Minimalversion) - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII CS SDD Berufliche Stellung (Minimalversion) - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-minimal | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_CS_SDD_Berufliche_Stellung_Minimal |
+| Draft as of 2026-11-30 | *Computable Name*:MII_CS_SDD_Berufliche_Stellung_Minimal |
 
  
-Code System für Berufliche Stellung (Minimalversion) 
+Code System für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten. 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -33,14 +33,28 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-minimal",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Berufliche_Stellung_Minimal",
   "title" : "MII CS SDD Berufliche Stellung (Minimalversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -48,7 +62,7 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Code System für Berufliche Stellung (Minimalversion)",
+  "description" : "Code System für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -60,20 +74,36 @@ This Code system is referenced in the definition of the following value sets:
   "content" : "complete",
   "count" : 4,
   "concept" : [{
-    "code" : "1",
-    "display" : "Arbeiter"
+    "code" : "A",
+    "display" : "Arbeiter",
+    "designation" : [{
+      "language" : "en",
+      "value" : "wage earner"
+    }]
   },
   {
-    "code" : "2",
-    "display" : "Selbständige einschließlich mithelfender Familienangehöriger"
+    "code" : "B",
+    "display" : "Selbständige einschließlich mithelfender Familienangehöriger",
+    "designation" : [{
+      "language" : "en",
+      "value" : "self-employed, including unpaid family worker"
+    }]
   },
   {
-    "code" : "3",
-    "display" : "Angestellte"
+    "code" : "C",
+    "display" : "Angestellte",
+    "designation" : [{
+      "language" : "en",
+      "value" : "salary earner"
+    }]
   },
   {
-    "code" : "4",
-    "display" : "Beamte"
+    "code" : "D",
+    "display" : "Beamte",
+    "designation" : [{
+      "language" : "en",
+      "value" : "public official"
+    }]
   }]
 }
 

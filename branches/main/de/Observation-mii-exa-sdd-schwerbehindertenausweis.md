@@ -1,6 +1,6 @@
-# MII EXA SDD Schwerbehindertenausweis - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII EXA SDD Schwerbehindertenausweis - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
 * **MII EXA SDD Schwerbehindertenausweis**
 
@@ -11,6 +11,8 @@
 **German**
 
 -------
+
+Language: de
 
 Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md)
 
@@ -30,7 +32,7 @@ Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sc
 
 > **component****code**: Merkzeichen**value**: G – erhebliche Gehbehinderung
 
-> **component****code**: Gültigkeitszeitraum von**value**: 2024-01-15
+> **component****code**: Gültigkeitszeitraum**value**: 2024-01-15 --> 2029-01-31
 
 
 
@@ -43,6 +45,7 @@ Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sc
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -108,11 +111,14 @@ Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sc
     "code" : {
       "coding" : [{
         "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-        "code" : "gueltig-von",
-        "display" : "Gültigkeitszeitraum von"
+        "code" : "gueltigkeitszeitraum",
+        "display" : "Gültigkeitszeitraum"
       }]
     },
-    "valueDateTime" : "2024-01-15"
+    "valuePeriod" : {
+      "start" : "2024-01-15",
+      "end" : "2029-01-31"
+    }
   }]
 }
 

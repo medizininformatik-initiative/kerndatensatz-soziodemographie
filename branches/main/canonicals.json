@@ -41,13 +41,6 @@
   "name" : "MII_CS_SDD_Betreuungssituation"
 },
 {
-  "id" : "mii-cs-sdd-einkommen",
-  "type" : "CodeSystem",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-einkommen",
-  "version" : "2027.0.0-ballot",
-  "name" : "MII_CS_SDD_Einkommen"
-},
-{
   "id" : "mii-cs-sdd-erhebungsmethode",
   "type" : "CodeSystem",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode",
@@ -67,6 +60,13 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_Merkzeichen"
+},
+{
+  "id" : "mii-cs-sdd-monatliches-einkommen",
+  "type" : "CodeSystem",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_CS_SDD_Monatliches_Einkommen"
 },
 {
   "id" : "mii-cs-sdd-schulabschluss",
@@ -132,13 +132,6 @@
   "name" : "MII_PR_SDD_Datenerhebung"
 },
 {
-  "id" : "mii-pr-sdd-einkommen",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-einkommen",
-  "version" : "2027.0.0-ballot",
-  "name" : "MII_PR_SDD_Einkommen"
-},
-{
   "id" : "mii-pr-sdd-geburtsland-mutter",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter",
@@ -165,6 +158,13 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-lebenssituation",
   "version" : "2027.0.0-ballot",
   "name" : "MII_PR_SDD_Lebenssituation"
+},
+{
+  "id" : "mii-pr-sdd-monatliches-einkommen",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_PR_SDD_Monatliches_Einkommen"
 },
 {
   "id" : "mii-pr-sdd-partnerschaft",
@@ -251,13 +251,6 @@
   "name" : "MII_VS_SDD_Betreuungssituation"
 },
 {
-  "id" : "mii-vs-sdd-einkommen",
-  "type" : "ValueSet",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-einkommen",
-  "version" : "2027.0.0-ballot",
-  "name" : "MII_VS_SDD_Einkommen"
-},
-{
   "id" : "mii-vs-sdd-erhebungsmethode",
   "type" : "ValueSet",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-erhebungsmethode",
@@ -277,6 +270,13 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-merkzeichen",
   "version" : "2027.0.0-ballot",
   "name" : "MII_VS_SDD_Merkzeichen"
+},
+{
+  "id" : "mii-vs-sdd-monatliches-einkommen",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-monatliches-einkommen",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_VS_SDD_Monatliches_Einkommen"
 },
 {
   "id" : "mii-vs-sdd-schulabschluss",

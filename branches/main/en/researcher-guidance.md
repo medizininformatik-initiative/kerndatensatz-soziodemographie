@@ -1,4 +1,4 @@
-# Guidance for Researchers - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# Guidance for Researchers - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Guidance**](guidance.md)
@@ -12,7 +12,7 @@
 
 Upon admission to an inpatient facility, sociodemographic information is collected as part of the social history. Collection can be complete or partial, depending on the care context and the time available.
 
-For example, current living situation, household size, care/support situation, educational attainment, and employment status are documented. The date of collection and the collection method are stored together with the recorded characteristics.
+For example, current living situation, household size, care/support situation, education, and employment status are documented. The date of collection and the collection method are stored together with the recorded characteristics.
 
 This information supports patient-centered care planning and can be helpful in organizing discharge, outpatient follow-up care, nursing care, rehabilitation, and social support.
 
@@ -34,7 +34,7 @@ Clinical studies may include sociodemographically selected populations, which ca
 
 A research group investigates whether certain patient groups have differing access to diagnostics, therapy, rehabilitation, or follow-up care.
 
-For this purpose, sociodemographic characteristics are linked with care data. The analysis can be conducted, for example, by income, employment status, place of residence, care/support situation, or educational attainment.
+For this purpose, sociodemographic characteristics are linked with care data. The analysis can be conducted, for example, by income, employment status, place of residence, care/support situation, or education.
 
 The module enables an empirical investigation of differences in care, rather than relying exclusively on aggregated estimates or estimates drawn from other locations.
 

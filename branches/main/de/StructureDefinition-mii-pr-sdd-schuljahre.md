@@ -1,6 +1,6 @@
-# MII PR SDD Schuljahre - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII PR SDD Schuljahre - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
 * **MII PR SDD Schuljahre**
 
@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_SDD_Schuljahre |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_SDD_Schuljahre |
 
  
-Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule 
+Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde 
 
 **Usages:**
 
@@ -37,6 +37,8 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
+#### Constraints
+
 #### Terminology Bindings
 
 #### Constraints
@@ -45,7 +47,7 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 ** Summary **
 
-Mandatory: 2 elements
+Mandatory: 1 element
  Must-Support: 3 elements
 
  **Schlüsselelemente-Ansicht** 
@@ -58,6 +60,8 @@ Mandatory: 2 elements
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
+#### Constraints
+
  **Snapshot-AnsichtView** 
 
 #### Terminology Bindings
@@ -68,7 +72,7 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 ** Summary **
 
-Mandatory: 2 elements
+Mandatory: 1 element
  Must-Support: 3 elements
 
  
@@ -88,8 +92,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
   "name" : "MII_PR_SDD_Schuljahre",
   "title" : "MII PR SDD Schuljahre",
   "status" : "draft",
-  "date" : "2026-09-14T21:29:30+00:00",
+  "date" : "2026-11-30T22:46:26+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -97,7 +114,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule",
+  "description" : "Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -144,7 +161,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -164,8 +188,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "short" : "Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde",
-      "min" : 1,
+      "short" : "Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde",
+      "comment" : "Erhebungsfrage: \"Wie viele Jahre haben Sie eine allgemeinbildende Schule besucht?\" Nicht mitgezählt werden Berufsschule, Hochschulstudium und Promotion.",
       "type" : [{
         "code" : "Quantity"
       }],

@@ -1,4 +1,4 @@
-# MII EXA SDD Beschaeftigungsstatus - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII EXA SDD Beschaeftigungsstatus - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -11,6 +11,8 @@
 **English**
 
 -------
+
+Language: de
 
 Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md)
 
@@ -37,6 +39,7 @@ Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-besch
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -64,7 +67,7 @@ Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-besch
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang",
-      "code" : "4",
+      "code" : "D",
       "display" : "vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln"
     }],
     "text" : "vollzeiterwerbstätig"

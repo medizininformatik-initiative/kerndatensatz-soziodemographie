@@ -1,4 +1,4 @@
-# Capability Statements - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# Capability Statements - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * **Capability Statements**
@@ -6,10 +6,6 @@
 ## Capability Statements
 
 The following CapabilityStatements define the expected FHIR capabilities of systems implementing this implementation guide. Each module defines the required FHIR RESTful interactions, search parameters, and supported profiles.
-
-### Capability Statements
-
--------
 
 Each CapabilityStatement specifies:
 

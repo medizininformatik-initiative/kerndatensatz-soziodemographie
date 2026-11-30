@@ -1,4 +1,4 @@
-# Guidance for Implementers - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# Guidance for Implementers - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Guidance**](guidance.md)
@@ -23,7 +23,7 @@ Certain person-related information is extended within the scope of the Person mo
 * Postal code;
 * First language;
 * Country of birth;
-* Nationality.
+* Citizenship.
 
 #### Relationship to the Intensive Care Module
 
@@ -42,13 +42,4 @@ For example, sociodemographic characteristics can be used to:
 * analyze relationships between life circumstances and care outcomes.
 
 Their use as an analytical characteristic should not automatically be understood as a causal interpretation. Depending on the research question, sociodemographic characteristics can be confounders, effect modifiers, exposure characteristics, or purely descriptive criteria.
-
-### References
-
-* GESIS – Leibniz-Institut für Sozialwissenschaften. Demographische Standards 2024. Mannheim: GESIS; 2024.
-* International Organization for Standardization. ISO 3166-1: Codes for the representation of names of countries and subdivisions – Part 1: Country codes.
-* International Organization for Standardization. ISO 639: Codes for the representation of names of languages.
-* Does Healthcare Deliver?: Results from the Patient-Reported Indicator Surveys (PaRIS) OECD Publishing, Paris, OECD 2025, https://doi.org/10.1787/c8af05a5-en.
-* Soziodemografische und erwerbsbezogene Merkmale in der NAKO Gesundheitsstudie. Dragano, N., Reuter, M., Greiser, K.H. et al., Bundesgesundheitsbl 63, 267–278, 2020, https://doi.org/10.1007/s00103-020-03098-8
-* Bundesministerium für Arbeit und Soziales. Schwerbehindertenausweisverordnung, insbesondere § 2–3.
 

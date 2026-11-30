@@ -1,4 +1,4 @@
-# MII EXA SDD Vertrauensperson - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII EXA SDD Vertrauensperson - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -53,7 +53,7 @@ Profile: [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauens
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "445091000124106"
+      "code" : "405076007"
     }],
     "text" : "Vertrauensperson vorhanden"
   },

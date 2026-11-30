@@ -1,6 +1,6 @@
-# MII EXA SDD Datenerhebung - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# MII EXA SDD Datenerhebung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
+* [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
 * **MII EXA SDD Datenerhebung**
 
@@ -11,6 +11,8 @@
 **German**
 
 -------
+
+Language: de
 
 Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
 
@@ -32,16 +34,16 @@ Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung
 
 * [Observation Mother birthplace [PhenX]](Observation-mii-exa-sdd-geburtsland-mutter.md)
 * [Observation Father birthplace](Observation-mii-exa-sdd-geburtsland-vater.md)
-* [Observation Marital or partnership status](Observation-mii-exa-sdd-partnerschaft.md)
-* [Observation Receives as much social support as wanted](Observation-mii-exa-sdd-vertrauensperson.md)
+* [Observation Lives with partner](Observation-mii-exa-sdd-partnerschaft.md)
+* [Observation Social support status](Observation-mii-exa-sdd-vertrauensperson.md)
 * [Observation Household size [#]](Observation-mii-exa-sdd-haushaltsgroesse.md)
-* [Observation Patient care statuses](Observation-mii-exa-sdd-betreuungssituation.md)
+* [Observation Detail of care and support circumstances and networks](Observation-mii-exa-sdd-betreuungssituation.md)
 * [Observation Disability status](Observation-mii-exa-sdd-schwerbehindertenausweis.md)
 * [Observation Highest level of education](Observation-mii-exa-sdd-ausbildung.md)
 * [Observation Employment status - current](Observation-mii-exa-sdd-beschaeftigungsstatus.md)
-* [Observation Monthly household net income](Observation-mii-exa-sdd-einkommen.md)
-* [Observation Employment status - current](Observation-mii-exa-sdd-berufliche-stellung.md)
-* [Observation Details of education](Observation-mii-exa-sdd-schulabschluss.md)
+* [Observation Monthly household net income](Observation-mii-exa-sdd-monatliches-einkommen.md)
+* [Observation Compensation and sector employment type](Observation-mii-exa-sdd-berufliche-stellung.md)
+* [Observation Educational achievement](Observation-mii-exa-sdd-schulabschluss.md)
 * [Observation Years of education [#] - Reported](Observation-mii-exa-sdd-schuljahre.md)
 
 
@@ -55,6 +57,7 @@ Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung"]
   },
+  "language" : "de",
   "identifier" : [{
     "system" : "https://krankenhaus-example.de/sid/sdd-erhebung",
     "value" : "erhebung-2026-000123"
@@ -121,7 +124,7 @@ Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung
     "reference" : "Observation/mii-exa-sdd-beschaeftigungsstatus"
   },
   {
-    "reference" : "Observation/mii-exa-sdd-einkommen"
+    "reference" : "Observation/mii-exa-sdd-monatliches-einkommen"
   },
   {
     "reference" : "Observation/mii-exa-sdd-berufliche-stellung"

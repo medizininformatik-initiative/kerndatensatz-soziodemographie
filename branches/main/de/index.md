@@ -1,14 +1,16 @@
-# Home - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# Startseite - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Home**
+* [**Inhaltsverzeichnis**](toc.md)
+* **Startseite**
 
-## Home
+## Startseite
 
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ImplementationGuide/mii-ig-soziodemographie | *Version*:2027.0.0-ballot |
 | Draft Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_IG_Soziodemographie |
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Einleitung
 
@@ -26,7 +28,7 @@ Diese Spezifikation definiert FHIR-Profile zur Erfassung soziodemographischer Me
 ##### Implementierende
 
 Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
- → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
+ → siehe [Profile](profiles.md) und [Logisches Modell](logical-models.md).
 
 ##### Forschende
 
@@ -55,19 +57,19 @@ Dieser Leitfaden wurde im Rahmen der Medizininformatik-Initiative erstellt und u
 
 * Margaux Gatrio , Berlin Institute of Health at Charité (BIH)
 * Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e.V.
-* Jochen Schmitt, UKDD
-* Daniela Piontek, UKDD
+* Jochen Schmitt, Universitätsklinikum Carl Gustav Carus Dresden
+* Daniela Piontek, Universitätsklinikum Carl Gustav Carus Dresden
 * Rebecca Mukowski-Kickhöfel, Charité - Universitätsmedizin Berlin
 
 Fragen zu dieser Veröffentlichung können auf [chat.fhir.org](https://chat.fhir.org/#narrow/stream/179307-german.2Fmi-initiative) im Stream 'german/mi-initiative' oder auf [mii.zulipchat.com](https://mii.zulipchat.com/#narrow/channel/430086-MII-Kerndatensatz) gestellt werden.
 
 #### Autorinnen und Autoren (alphabetisch)
 
-* Daniela Piontek, UKDD
-* Jochen Schmitt, UKDD
+* Daniela Piontek, Universitätsklinikum Carl Gustav Carus Dresden
+* Jochen Schmitt, Universitätsklinikum Carl Gustav Carus Dresden
 * Margaux Gatrio , Berlin Institute of Health at Charité (BIH)
-* Matthias Rose, Charité - Universitätsmedizin Berlin
-* Rebecca Mukowski-Kickhöfel, Charité - Universitätsmedizin Berlin
+* Matthias Rose, Charité – Universitätsmedizin Berlin
+* Rebecca Mukowski-Kickhöfel, Charité – Universitätsmedizin Berlin
 * Richard Karsch, Zentralinstitut für Seelische Gesundheit
 * Wolfgang Hoffmann, Universitätsmedizin Greifswald
 

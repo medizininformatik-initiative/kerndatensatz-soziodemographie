@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -6,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Profiles - MII Implementation Guide Soziodemographie v2027.0.0-ballot</title>
+    <title>Profiles - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -139,7 +140,7 @@
 
 
         <div id="ig-status">
-          <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Soziodemographie</span>
+          <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Soziodemographische Daten</span>
             <br/>
             <span style="display:inline-block;">2027.0.0-ballot - 
 
@@ -229,10 +230,12 @@
       <li><a href="artifacts.html">Artifacts Summary</a></li>
       <li><a href="profiles.html">Profiles</a></li>
       <li><a href="terminology.html">Terminology</a></li>
+      <li><a href="codesystems.html">Code Systems</a></li>
+      <li><a href="valuesets.html">Value Sets</a></li>
       <li><a href="capability-statements.html">Capability Statements</a></li>
       <!-- OPTIONAL (0..1) — see docs/optional-pages.md -->
       <!-- <li><a href="search-parameters.html">Search Parameters (optional)</a></li> -->
-      <li><a href="logical-models.html">Logical Models</a></li>
+      <li><a href="logical-models.html">Logical Model</a></li>
       <li><a href="examples.html">Examples</a></li>
     </ul>
   </li>
@@ -245,12 +248,14 @@
     <a data-toggle="dropdown" href="version-history.html" class="dropdown-toggle">Metadata<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="version-history.html">Versioning</a></li>
+      <li><a href="translationinfo.html">Translation Information</a></li>
     </ul>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
 
               
+
 
 
 
@@ -267,6 +272,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -300,7 +306,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Soziodemographie - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Soziodemographische Daten - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Profiles</h2>
   
 
@@ -320,8 +326,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 
-<h3 id="profiles">Profiles</h3>
-
 <p>The following profiles have been defined for this implementation guide.</p>
 
 <p><strong>Datenerhebung</strong></p>
@@ -340,31 +344,31 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p><strong>Lebenssituation</strong></p>
 
 <ul>
-  <li><a href="StructureDefinition-mii-pr-sdd-lebenssituation.html">MII PR SDD Lebenssituation</a> - Lebenssituation des Patienten (abstrakt)</li>
+  <li><a href="StructureDefinition-mii-pr-sdd-lebenssituation.html">MII PR SDD Lebenssituation</a> - Abstract base profile: defines the requirements shared by all living situation profiles below (categories, patient reference, time of collection, dataAbsentReason) in one place. It is not instantiated directly; instances always conform to one of the derived profiles.</li>
   <li><a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII PR SDD Betreuungssituation</a> - Aktuelle Betreuungssituation</li>
   <li><a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII PR SDD Haushaltsgroesse</a> - Anzahl der Personen, die ständig im Haushalt der Person leben</li>
-  <li><a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII PR SDD Partnerschaft</a> - Aktuelle Partnerschaft der Person</li>
+  <li><a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII PR SDD Partnerschaft</a> - Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt</li>
   <li><a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII PR SDD Schwerbehindertenausweis</a> - Vorliegen eines Schwerbehindertenausweises des Patienten</li>
-  <li><a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII PR SDD Vertrauensperson</a> - Existenz mind. einer Person, der die Person uneingeschränkt vertrauen und mit der die Person persönliche Dinge besprechen kann</li>
+  <li><a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII PR SDD Vertrauensperson</a> - Angabe, ob mindestens eine Vertrauensperson vorhanden ist (ja/nein), d. h. eine Person, der die Person uneingeschränkt vertrauen und mit der sie persönliche Dinge besprechen kann</li>
 </ul>
 
 <p><strong>Soziooekonomische Faktoren</strong></p>
 
 <ul>
-  <li><a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html">MII PR SDD Soziooekonomische Faktoren</a> - Soziooekonomische Faktoren für SDD</li>
+  <li><a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html">MII PR SDD Soziooekonomische Faktoren</a> - Abstract base profile: defines the requirements shared by all socioeconomic profiles below (categories, patient reference, time of collection, dataAbsentReason) in one place. It is not instantiated directly; instances always conform to one of the derived profiles.</li>
   <li><a href="StructureDefinition-mii-pr-sdd-ausbildung.html">MII PR SDD Ausbildung</a> - Höchster beruflicher Ausbildungsabschluss</li>
-  <li><a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII PR SDD Berufliche Stellung</a> - Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit</li>
-  <li><a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII PR SDD Beschäftigungsstatus</a> - Aktuell hauptsächlich ausgeübte Tätigkeit</li>
-  <li><a href="StructureDefinition-mii-pr-sdd-einkommen.html">MII PR SDD Einkommen</a> - Durchschnittliches monatliches Nettoeinkommen des Haushalts</li>
+  <li><a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII PR SDD Berufliche Stellung</a> - Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit</li>
+  <li><a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII PR SDD Beschäftigungsstatus</a> - Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet</li>
+  <li><a href="StructureDefinition-mii-pr-sdd-monatliches-einkommen.html">MII PR SDD Monatliches Einkommen</a> - Durchschnittliches monatliches Nettoeinkommen des Haushalts</li>
   <li><a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII PR SDD Schulabschluss</a> - Höchster erreichter allgemeinbildender Schulabschluss (Langversion)</li>
-  <li><a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII PR SDD Schuljahre</a> - Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule (Minimalversion)</li>
+  <li><a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII PR SDD Schuljahre</a> - Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde (Minimalversion)</li>
 </ul>
 
 <hr />
 
 <p>For a complete listing of all artifacts (profiles, extensions, value sets, etc.), see the <a href="artifacts.html">Artifacts Overview</a>.</p>
 
-<p>For the conceptual data models, see <a href="logical-models.html">Logical Models</a>.</p>
+<p>For the conceptual data model, see <a href="logical-models.html">Logical Model</a>.</p>
 
 
 
@@ -391,7 +395,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Sep 14, 2026 21:29+0000">2026-09-14</span>
+          Generated <span title="Mon, Nov 30, 2026 22:46+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -414,10 +418,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

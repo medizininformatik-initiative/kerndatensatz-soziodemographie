@@ -1,4 +1,4 @@
-# UML Diagrams - MII Implementation Guide Soziodemographie v2027.0.0-ballot
+# UML Diagrams - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
 * [**Table of Contents**](toc.md)
 * [**Guidance**](guidance.md)
@@ -6,9 +6,11 @@
 
 ## UML Diagrams
 
-This page provides UML class diagrams for the logical models of the MII core dataset base modules. These diagrams illustrate the relationships between the different data elements and classes.
+This page provides a UML class diagram for the logical model of the Sociodemographic Data module. The diagram illustrates the relationships between the different data elements and classes.
 
-The following diagram shows the logical structure of the Soziodemographie module:
+Note that the cardinalities shown between the classes are not to be regarded as binding; those are settled by the FHIR profiles.
+
+The following diagram shows the logical structure of the Sociodemographic Data module:
 
 -------
 
