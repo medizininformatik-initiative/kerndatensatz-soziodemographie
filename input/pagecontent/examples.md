@@ -21,7 +21,7 @@ This Implementation Guide includes example instances for all profiles. The examp
 * [MII EXA SDD Partnerschaft (keine Angabe)](Observation-mii-exa-sdd-partnerschaft-keine-angabe.html) - Partnership not stated: the respondent declined to answer (dataAbsentReason instead of a value)
 * [MII EXA SDD Schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.html) - Presence of a time-limited severe disability pass (Schwerbehindertenausweis) with degree of disability, code (Merkzeichen) and period of validity
 * [MII EXA SDD Schwerbehindertenausweis (unbefristet)](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html) - Presence of a severe disability pass with unlimited validity: the period of validity has a start but no end
-* [MII EXA SDD Vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.html) - Existence of at least one trusted person
+* [MII EXA SDD Vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.html) - At least one trusted person is present
 
 **Socioeconomic Factors**
 

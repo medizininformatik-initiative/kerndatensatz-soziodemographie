@@ -16,7 +16,7 @@ The following profiles have been defined for this implementation guide.
 * [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.html) - Anzahl der Personen, die ständig im Haushalt der Person leben
 * [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.html) - Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt
 * [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html) - Vorliegen eines Schwerbehindertenausweises des Patienten
-* [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.html) - Existenz mind. einer Person, der die Person uneingeschränkt vertrauen und mit der die Person persönliche Dinge besprechen kann
+* [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.html) - Angabe, ob mindestens eine Vertrauensperson vorhanden ist (ja/nein), d. h. eine Person, der die Person uneingeschränkt vertrauen und mit der sie persönliche Dinge besprechen kann
 
 **Soziooekonomische Faktoren**
 
