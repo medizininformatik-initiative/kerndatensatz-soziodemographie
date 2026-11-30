@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-06 | *Computable Name*:MII_PR_SDD_Datenerhebung |
+| Draft as of 2026-11-30 | *Computable Name*:MII_PR_SDD_Datenerhebung |
 
  
 Datenerhebung für SDD 
@@ -41,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
   "name" : "MII_PR_SDD_Datenerhebung",
   "title" : "MII PR SDD Datenerhebung",
   "status" : "draft",
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -411,7 +411,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "max" : "1",
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-einkommen"]
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen"]
       }],
       "mustSupport" : true
     },

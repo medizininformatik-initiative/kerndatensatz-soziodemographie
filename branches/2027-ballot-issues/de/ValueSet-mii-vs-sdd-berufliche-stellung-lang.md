@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-berufliche-stellung-lang | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-06 | *Maschinenlesbarer Name*:MII_VS_SDD_Berufliche_Stellung_Lang |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_SDD_Berufliche_Stellung_Lang |
 
  
-Value Set für Berufliche Stellung (Langversion) 
+Value Set für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben. 
 
  **References** 
 
@@ -45,7 +45,7 @@ Value Set für Berufliche Stellung (Langversion)
   "title" : "MII VS SDD Berufliche Stellung (Langversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -67,7 +67,7 @@ Value Set für Berufliche Stellung (Langversion)
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Value Set für Berufliche Stellung (Langversion)",
+  "description" : "Value Set für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

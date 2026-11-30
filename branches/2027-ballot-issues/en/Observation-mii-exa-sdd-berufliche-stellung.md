@@ -12,6 +12,8 @@
 
 -------
 
+Language: de
+
 Profile: [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md)
 
 **status**: Final
@@ -20,7 +22,7 @@ Profile: [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufli
 
 **code**: Berufliche Stellung
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -37,6 +39,7 @@ Profile: [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufli
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -53,7 +56,7 @@ Profile: [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufli
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "67875-5"
+      "code" : "85104-8"
     }],
     "text" : "Berufliche Stellung"
   },
@@ -64,7 +67,7 @@ Profile: [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufli
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-lang",
-      "code" : "5",
+      "code" : "E",
       "display" : "Angestellte:r (Angestellte sind Beschäftigte mit überwiegend geistiger Arbeit/Bürotätigkeiten)"
     }]
   }

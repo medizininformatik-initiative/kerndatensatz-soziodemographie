@@ -12,6 +12,8 @@
 
 -------
 
+Language: de
+
 Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
 
 **status**: Final
@@ -20,7 +22,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
 
 **code**: Höchster beruflicher Ausbildungsabschluss
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -37,6 +39,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -64,7 +67,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung",
-      "code" : "6",
+      "code" : "F",
       "display" : "Bachelor, Diplom (FH)"
     }]
   }

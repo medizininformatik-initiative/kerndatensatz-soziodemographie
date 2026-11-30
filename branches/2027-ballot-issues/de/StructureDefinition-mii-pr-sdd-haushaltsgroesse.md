@@ -9,15 +9,15 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-06 | *Maschinenlesbarer Name*:MII_PR_SDD_Haushaltsgroesse |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_SDD_Haushaltsgroesse |
 
  
 Anzahl der Personen, die ständig im Haushalt der Person leben. 
 
 **Usages:**
 
-* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profil: [Observation/mii-exa-sdd-haushaltsgroesse](Observation-mii-exa-sdd-haushaltsgroesse.md)
+* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profile: [Observation/mii-exa-sdd-haushaltsgroesse](Observation-mii-exa-sdd-haushaltsgroesse.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-haushaltsgroesse.json)
 
@@ -37,11 +37,24 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
 
+#### Constraints
+
 #### Terminology Bindings
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
+
+** Summary **
+
+Mandatory: 1 element(2 nested mandatory elements)
+ Must-Support: 6 elements
+
+**Slices**
+
+This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
+
+* The element 1 is sliced based on the value of Observation.code.coding
 
  **Schlüsselelemente-Ansicht** 
 
@@ -53,6 +66,8 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
 
+#### Constraints
+
  **Snapshot-AnsichtView** 
 
 #### Terminology Bindings
@@ -60,6 +75,17 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
+
+** Summary **
+
+Mandatory: 1 element(2 nested mandatory elements)
+ Must-Support: 6 elements
+
+**Slices**
+
+This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
+
+* The element 1 is sliced based on the value of Observation.code.coding
 
  
 
@@ -78,7 +104,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-h
   "name" : "MII_PR_SDD_Haushaltsgroesse",
   "title" : "MII PR SDD Haushaltsgroesse",
   "status" : "draft",
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -147,7 +173,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-h
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -194,10 +227,23 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-h
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
       "short" : "Anzahl der Personen im Haushalt",
-      "min" : 1,
       "type" : [{
         "code" : "Quantity"
       }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x].system",
+      "path" : "Observation.value[x].system",
+      "min" : 1,
+      "patternUri" : "http://unitsofmeasure.org",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x].code",
+      "path" : "Observation.value[x].code",
+      "min" : 1,
+      "patternCode" : "1",
       "mustSupport" : true
     }]
   }

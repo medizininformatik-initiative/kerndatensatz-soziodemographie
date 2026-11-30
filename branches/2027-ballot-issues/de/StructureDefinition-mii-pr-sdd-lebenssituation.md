@@ -9,14 +9,14 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-lebenssituation | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-06 | *Maschinenlesbarer Name*:MII_PR_SDD_Lebenssituation |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_SDD_Lebenssituation |
 
  
-Lebenssituation des Patienten (abstrakt) 
+Abstraktes Basisprofil für die Merkmale der Lebenssituation. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Partnerschaft, Vertrauensperson, Haushaltsgröße, Betreuungssituation und Schwerbehindertenausweis erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt. 
 
 **Usages:**
 
-* Derived from this Profil: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md), [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md), [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md), [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md) and [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md)
+* Derived from this Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md), [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md), [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md), [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md) and [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-lebenssituation.json)
 
@@ -42,6 +42,18 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
+** Summary **
+
+Mandatory: 4 elements
+ Must-Support: 6 elements
+ Prohibited: 1 element
+
+**Slices**
+
+This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
+
+* The element 1 is sliced based on the value of Observation.category
+
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -60,6 +72,18 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
+** Summary **
+
+Mandatory: 4 elements
+ Must-Support: 6 elements
+ Prohibited: 1 element
+
+**Slices**
+
+This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
+
+* The element 1 is sliced based on the value of Observation.category
+
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-lebenssituation.csv), [Excel](../StructureDefinition-mii-pr-sdd-lebenssituation.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-lebenssituation.sch) 
@@ -77,7 +101,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-l
   "name" : "MII_PR_SDD_Lebenssituation",
   "title" : "MII PR SDD Lebenssituation",
   "status" : "draft",
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -99,7 +123,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-l
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Lebenssituation des Patienten (abstrakt)",
+  "description" : "Abstraktes Basisprofil für die Merkmale der Lebenssituation. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Partnerschaft, Vertrauensperson, Haushaltsgröße, Betreuungssituation und Schwerbehindertenausweis erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

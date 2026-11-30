@@ -12,6 +12,8 @@
 
 -------
 
+Language: de
+
 Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md)
 
 **status**: Final
@@ -20,7 +22,7 @@ Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-besch
 
 **code**: Beschäftigungsstatus
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -37,6 +39,7 @@ Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-besch
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -64,7 +67,7 @@ Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-besch
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang",
-      "code" : "4",
+      "code" : "D",
       "display" : "vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln"
     }],
     "text" : "vollzeiterwerbstätig"

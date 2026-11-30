@@ -9,15 +9,15 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-06 | *Maschinenlesbarer Name*:MII_PR_SDD_Beschaeftigungsstatus |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_SDD_Beschaeftigungsstatus |
 
  
-Aktuell hauptsächlich ausgeübte Tätigkeit 
+Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024, angepasst) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben. 
 
 **Usages:**
 
-* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profil: [Observation/mii-exa-sdd-beschaeftigungsstatus](Observation-mii-exa-sdd-beschaeftigungsstatus.md)
+* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profile: [Observation/mii-exa-sdd-beschaeftigungsstatus](Observation-mii-exa-sdd-beschaeftigungsstatus.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.json)
 
@@ -47,6 +47,17 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
+** Summary **
+
+Mandatory: 1 element(3 nested mandatory elements)
+ Must-Support: 9 elements
+
+**Slices**
+
+This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
+
+* The element 1 is sliced based on the value of Observation.value[x].coding (Closed)
+
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -69,6 +80,17 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
+** Summary **
+
+Mandatory: 1 element(3 nested mandatory elements)
+ Must-Support: 9 elements
+
+**Slices**
+
+This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
+
+* The element 1 is sliced based on the value of Observation.value[x].coding (Closed)
+
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.csv), [Excel](../StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.sch) 
@@ -86,7 +108,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-b
   "name" : "MII_PR_SDD_Beschaeftigungsstatus",
   "title" : "MII PR SDD Beschäftigungsstatus",
   "status" : "draft",
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -108,7 +130,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-b
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Aktuell hauptsächlich ausgeübte Tätigkeit",
+  "description" : "Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024, angepasst) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -157,10 +179,17 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-b
       "id" : "Observation",
       "path" : "Observation",
       "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus"
+      },
+      {
         "key" : "bs-1",
         "severity" : "error",
-        "human" : "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code 12 der Langversion (\"sonstiges, und zwar\") verwendet wird.",
-        "expression" : "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang' and code = '12').exists() implies value.ofType(CodeableConcept).text.exists()",
+        "human" : "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code L der Langversion (\"sonstiges, und zwar\") verwendet wird.",
+        "expression" : "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang' and code = 'L').exists() implies value.ofType(CodeableConcept).text.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus"
       }]
     },
@@ -182,7 +211,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-b
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "min" : 1,
       "type" : [{
         "code" : "CodeableConcept"
       }],
@@ -206,6 +234,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-b
       "id" : "Observation.value[x].coding:lang",
       "path" : "Observation.value[x].coding",
       "sliceName" : "lang",
+      "short" : "Langversion (Demographische Standards 2024, angepasst)",
       "min" : 0,
       "max" : "1",
       "mustSupport" : true,
@@ -225,6 +254,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-b
       "id" : "Observation.value[x].coding:minimal",
       "path" : "Observation.value[x].coding",
       "sliceName" : "minimal",
+      "short" : "Minimalversion (AG KDS-Modul Soziodemographische Daten)",
       "min" : 0,
       "max" : "1",
       "mustSupport" : true,
@@ -243,7 +273,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-b
     {
       "id" : "Observation.value[x].text",
       "path" : "Observation.value[x].text",
-      "short" : "Freitext bei Code 12 der Langversion (sonstiges)",
+      "short" : "Freitext bei Code L der Langversion (sonstiges)",
       "mustSupport" : true
     }]
   }

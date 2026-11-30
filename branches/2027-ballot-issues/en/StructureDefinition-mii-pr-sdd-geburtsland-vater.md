@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-vater | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-06 | *Computable Name*:MII_PR_SDD_Geburtsland_Vater |
+| Draft as of 2026-11-30 | *Computable Name*:MII_PR_SDD_Geburtsland_Vater |
 
  
 Geburtsland des Vaters des Patienten 
@@ -42,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-geburt
   "name" : "MII_PR_SDD_Geburtsland_Vater",
   "title" : "MII PR SDD Geburtsland Vater",
   "status" : "draft",
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -199,6 +199,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-geburt
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
+      "comment" : "Das Geburtsland wird mit ISO 3166-1 alpha-2 (zzgl. Sonderkonzepten für staatenlos und ungeklärt) kodiert. Die am LOINC-Code hinterlegte Antwortliste (LL197-5, Beispiel) wird nicht verwendet.",
       "type" : [{
         "code" : "CodeableConcept"
       }],

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-06 | *Computable Name*:MII_CS_SDD_Betreuungssituation |
+| Draft as of 2026-11-30 | *Computable Name*:MII_CS_SDD_Betreuungssituation |
 
  
 Code System für Betreuungssituation 
@@ -33,13 +33,14 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Betreuungssituation",
   "title" : "MII CS SDD Betreuungssituation",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -73,24 +74,44 @@ This Code system is referenced in the definition of the following value sets:
   "content" : "complete",
   "count" : 5,
   "concept" : [{
-    "code" : "1",
-    "display" : "Keine Betreuung"
+    "code" : "A",
+    "display" : "Keine Betreuung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "no care"
+    }]
   },
   {
-    "code" : "2",
-    "display" : "Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf) "
+    "code" : "B",
+    "display" : "Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Care on request (e.g. assisted living, home emergency call system)"
+    }]
   },
   {
-    "code" : "3",
-    "display" : "Zeitweise Betreuung (z. B. ambulante Pflege)"
+    "code" : "C",
+    "display" : "Zeitweise Betreuung (z. B. ambulante Pflege)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Temporary care (e.g. outpatient nursing care)"
+    }]
   },
   {
-    "code" : "4",
-    "display" : "Dauerhafte Betreuung (z. B. Pflegeheim)"
+    "code" : "D",
+    "display" : "Dauerhafte Betreuung (z. B. Pflegeheim)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Permanent care (e.g. nursing home)"
+    }]
   },
   {
-    "code" : "5",
-    "display" : "Anmerkung"
+    "code" : "E",
+    "display" : "Anmerkung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Comment"
+    }]
   }]
 }
 

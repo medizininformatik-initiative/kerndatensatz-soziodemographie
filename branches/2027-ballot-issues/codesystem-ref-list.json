@@ -27,8 +27,8 @@
     "version" : "2027.0.0-ballot",
     "status" : "draft",
     "name" : "MII_CS_SDD_Berufliche_Stellung_Lang",
-    "title" : "MII CS SDD Berufliche Stellung (Langfversion)",
-    "description" : "Code System für Berufliche Stellung (Langversion)",
+    "title" : "MII CS SDD Berufliche Stellung (Langversion)",
+    "description" : "Code System für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-berufliche-stellung-lang.html" : "MII VS SDD Berufliche Stellung (Langversion)"
@@ -39,7 +39,7 @@
     "status" : "draft",
     "name" : "MII_CS_SDD_Berufliche_Stellung_Minimal",
     "title" : "MII CS SDD Berufliche Stellung (Minimalversion)",
-    "description" : "Code System für Berufliche Stellung (Minimalversion)",
+    "description" : "Code System für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-berufliche-stellung-minimal.html" : "MII VS SDD Berufliche Stellung (Minimalversion)"
@@ -49,8 +49,8 @@
     "version" : "2027.0.0-ballot",
     "status" : "draft",
     "name" : "MII_CS_SDD_Beschaeftigungsstatus_Lang",
-    "title" : "MII CS SDD Beschaeftigungsstatus (Langfversion)",
-    "description" : "Code System für Beschäftigungsstatus (Langversion)",
+    "title" : "MII CS SDD Beschaeftigungsstatus (Langversion)",
+    "description" : "Code System für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.html" : "MII VS SDD Beschaeftigungsstatus (Langversion)"
@@ -61,7 +61,7 @@
     "status" : "draft",
     "name" : "MII_CS_SDD_Beschaeftigungsstatus_Minimal",
     "title" : "MII CS SDD Beschaeftigungsstatus (Minimalversion)",
-    "description" : "Code System für Beschäftigungsstatus (Minimalversion)",
+    "description" : "Code System für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.html" : "MII VS SDD Beschaeftigungsstatus (Minimalversion)"
@@ -76,17 +76,6 @@
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-betreuungssituation.html" : "MII VS SDD Betreuungssituation"
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-einkommen",
-    "version" : "2027.0.0-ballot",
-    "status" : "draft",
-    "name" : "MII_CS_SDD_Einkommen",
-    "title" : "MII CS SDD Einkommen",
-    "description" : "Code System für Einkommen",
-    "uses" : {
-    },
-    "ValueSet-mii-vs-sdd-einkommen.html" : "MII VS SDD Einkommen"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode",
@@ -120,6 +109,17 @@
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-merkzeichen.html" : "MII VS SDD Merkzeichen"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen",
+    "version" : "2027.0.0-ballot",
+    "status" : "draft",
+    "name" : "MII_CS_SDD_Monatliches_Einkommen",
+    "title" : "MII CS SDD Monatliches Einkommen",
+    "description" : "Code System für monatliches Einkommen",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-sdd-monatliches-einkommen.html" : "MII VS SDD Monatliches Einkommen"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss",

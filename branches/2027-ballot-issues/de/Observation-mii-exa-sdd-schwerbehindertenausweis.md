@@ -12,7 +12,9 @@
 
 -------
 
-Profil: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md)
+Language: de
+
+Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md)
 
 **status**: Final
 
@@ -20,7 +22,7 @@ Profil: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sch
 
 **code**: Schwerbehindertenausweis
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -30,7 +32,7 @@ Profil: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sch
 
 > **component****code**: Merkzeichen**value**: G – erhebliche Gehbehinderung
 
-> **component****code**: Gültigkeitszeitraum von**value**: 2024-01-15
+> **component****code**: Gültigkeitszeitraum**value**: 2024-01-15 --> 2029-01-31
 
 
 
@@ -43,6 +45,7 @@ Profil: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sch
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -108,11 +111,14 @@ Profil: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sch
     "code" : {
       "coding" : [{
         "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-        "code" : "gueltig-von",
-        "display" : "Gültigkeitszeitraum von"
+        "code" : "gueltigkeitszeitraum",
+        "display" : "Gültigkeitszeitraum"
       }]
     },
-    "valueDateTime" : "2024-01-15"
+    "valuePeriod" : {
+      "start" : "2024-01-15",
+      "end" : "2029-01-31"
+    }
   }]
 }
 

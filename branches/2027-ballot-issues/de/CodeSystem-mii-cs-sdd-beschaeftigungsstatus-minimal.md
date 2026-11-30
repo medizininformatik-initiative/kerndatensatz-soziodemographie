@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-06 | *Maschinenlesbarer Name*:MII_CS_SDD_Beschaeftigungsstatus_Minimal |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_CS_SDD_Beschaeftigungsstatus_Minimal |
 
  
-Code System für Beschäftigungsstatus (Minimalversion) 
+Code System für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten. 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -33,13 +33,14 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Beschaeftigungsstatus_Minimal",
   "title" : "MII CS SDD Beschaeftigungsstatus (Minimalversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -61,7 +62,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Code System für Beschäftigungsstatus (Minimalversion)",
+  "description" : "Code System für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -73,32 +74,60 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "content" : "complete",
   "count" : 7,
   "concept" : [{
-    "code" : "1",
-    "display" : "Schüler, Auszubildender, Student"
+    "code" : "A",
+    "display" : "Schüler, Auszubildender, Student",
+    "designation" : [{
+      "language" : "en",
+      "value" : "School pupil, trainee or student"
+    }]
   },
   {
-    "code" : "2",
-    "display" : "nicht berufstätig wegen einer Erkrankung"
+    "code" : "B",
+    "display" : "nicht berufstätig wegen einer Erkrankung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "not working due to illness"
+    }]
   },
   {
-    "code" : "3",
-    "display" : "Rente, Hausfrau/-mann, etc."
+    "code" : "C",
+    "display" : "Rente, Hausfrau/-mann, etc.",
+    "designation" : [{
+      "language" : "en",
+      "value" : "retired, housewife/househusband"
+    }]
   },
   {
-    "code" : "4",
-    "display" : "arbeitssuchend"
+    "code" : "D",
+    "display" : "arbeitssuchend",
+    "designation" : [{
+      "language" : "en",
+      "value" : "seeking work"
+    }]
   },
   {
-    "code" : "5",
-    "display" : "teilzeitbeschäftigt"
+    "code" : "E",
+    "display" : "teilzeitbeschäftigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "employed part-time"
+    }]
   },
   {
-    "code" : "6",
-    "display" : "vollzeitbeschäftigt"
+    "code" : "F",
+    "display" : "vollzeitbeschäftigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "employed full-time"
+    }]
   },
   {
-    "code" : "7",
-    "display" : "gelegentlich oder unregelmäßig beschäftigt"
+    "code" : "G",
+    "display" : "gelegentlich oder unregelmäßig beschäftigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "employed occasionally or irregularly"
+    }]
   }]
 }
 

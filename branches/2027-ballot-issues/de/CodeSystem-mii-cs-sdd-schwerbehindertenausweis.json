@@ -7,7 +7,7 @@
   "language" : "de",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mii-cs-sdd-schwerbehindertenausweis</b></p><a name=\"de-mii-cs-sdd-schwerbehindertenausweis\"> </a><a name=\"de-hcmii-cs-sdd-schwerbehindertenausweis\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html\">Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">gdb<a name=\"de-mii-cs-sdd-schwerbehindertenausweis-gdb\"> </a></td><td>Grad der Behinderung</td></tr><tr><td style=\"white-space:nowrap\">merkzeichen<a name=\"de-mii-cs-sdd-schwerbehindertenausweis-merkzeichen\"> </a></td><td>Merkzeichen</td></tr><tr><td style=\"white-space:nowrap\">gueltig-von<a name=\"de-mii-cs-sdd-schwerbehindertenausweis-gueltig-von\"> </a></td><td>Gültigkeitszeitraum von</td></tr><tr><td style=\"white-space:nowrap\">gueltig-bis<a name=\"de-mii-cs-sdd-schwerbehindertenausweis-gueltig-bis\"> </a></td><td>Gültigkeitszeitraum bis</td></tr></table></div>"
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mii-cs-sdd-schwerbehindertenausweis</b></p><a name=\"de-mii-cs-sdd-schwerbehindertenausweis\"> </a><a name=\"de-hcmii-cs-sdd-schwerbehindertenausweis\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: de</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html\">Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>English (English, en)</b></td></tr><tr><td style=\"white-space:nowrap\">gdb<a name=\"de-mii-cs-sdd-schwerbehindertenausweis-gdb\"> </a></td><td>Grad der Behinderung</td><td>degree of disability</td></tr><tr><td style=\"white-space:nowrap\">merkzeichen<a name=\"de-mii-cs-sdd-schwerbehindertenausweis-merkzeichen\"> </a></td><td>Merkzeichen</td><td>code (Merkzeichen)</td></tr><tr><td style=\"white-space:nowrap\">gueltigkeitszeitraum<a name=\"de-mii-cs-sdd-schwerbehindertenausweis-gueltigkeitszeitraum\"> </a></td><td>Gültigkeitszeitraum</td><td>Period of validity</td></tr></table></div>"
   },
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
   "version" : "2027.0.0-ballot",
@@ -15,7 +15,7 @@
   "title" : "MII CS SDD Schwerbehindertenausweis",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -34,21 +34,29 @@
   }],
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 4,
+  "count" : 3,
   "concept" : [{
     "code" : "gdb",
-    "display" : "Grad der Behinderung"
+    "display" : "Grad der Behinderung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "degree of disability"
+    }]
   },
   {
     "code" : "merkzeichen",
-    "display" : "Merkzeichen"
+    "display" : "Merkzeichen",
+    "designation" : [{
+      "language" : "en",
+      "value" : "code (Merkzeichen)"
+    }]
   },
   {
-    "code" : "gueltig-von",
-    "display" : "Gültigkeitszeitraum von"
-  },
-  {
-    "code" : "gueltig-bis",
-    "display" : "Gültigkeitszeitraum bis"
+    "code" : "gueltigkeitszeitraum",
+    "display" : "Gültigkeitszeitraum",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Period of validity"
+    }]
   }]
 }

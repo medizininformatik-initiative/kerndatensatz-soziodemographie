@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-06 | *Computable Name*:MII_PR_SDD_Schuljahre |
+| Draft as of 2026-11-30 | *Computable Name*:MII_PR_SDD_Schuljahre |
 
  
-Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule 
+Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde 
 
 **Usages:**
 
@@ -42,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-schulj
   "name" : "MII_PR_SDD_Schuljahre",
   "title" : "MII PR SDD Schuljahre",
   "status" : "draft",
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -64,7 +64,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-schulj
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule",
+  "description" : "Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -111,7 +111,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-schulj
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -131,8 +138,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-schulj
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "short" : "Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde",
-      "min" : 1,
+      "short" : "Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde",
+      "comment" : "Erhebungsfrage: \"Wie viele Jahre haben Sie eine allgemeinbildende Schule besucht?\" Nicht mitgezählt werden Berufsschule, Hochschulstudium und Promotion.",
       "type" : [{
         "code" : "Quantity"
       }],

@@ -1,11 +1,10 @@
-<html lang="en">
+<html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
     <title>IP Review</title>
     <link rel="stylesheet" href="fhir.css"/>
   </head>
   <body>
-    <h1>IP Review</h1>
     <h2>Unattributed Code Systems</h2>
     <ul>
       <li>
@@ -25,16 +24,16 @@
 <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation</code>        </a>
       </li>
       <li>
-        <a href="Observation-mii-exa-sdd-einkommen.html">
-<code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-einkommen</code>        </a>
-      </li>
-      <li>
         <a href="Observation-mii-exa-sdd-datenerhebung.html">
 <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode</code>        </a>
       </li>
       <li>
         <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">
 <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen</code>        </a>
+      </li>
+      <li>
+        <a href="Observation-mii-exa-sdd-monatliches-einkommen.html">
+<code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen</code>        </a>
       </li>
       <li>
         <a href="Observation-mii-exa-sdd-schulabschluss.html">
@@ -56,8 +55,8 @@ This fragment is available on       <a href="en/ImplementationGuide-mii-ig-sozio
 
         <li>
 ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page:           <a href="https://www.iso.org/iso-3166-country-codes.html">https://www.iso.org/iso-3166-country-codes.html</a>
-          <div id="ipp_1" data-fhir="generated">
-             <button onClick="var t = document.getElementById('ipp_1'); var s = document.getElementById('ipp2_1'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+          <div onClick="if (document.getElementById('ipp2_1').innerHTML != '') {document.getElementById('ipp_1').innerHTML = document.getElementById('ipp2_1').innerHTML; document.getElementById('ipp2_1').innerHTML = ''}" id="ipp_1" data-fhir="generated">
+             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
           </div>
           <div style="display: none" id="ipp2_1">
 
@@ -67,10 +66,10 @@ ISO maintains the copyright on the country codes, and controls its use carefully
                 <a href="http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html">ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code</a>
 :                 <a href="CodeSystem-mii-cs-sdd-merkzeichen.html">MII_CS_Merkzeichen</a>
 ,                 <a href="CodeSystem-mii-cs-sdd-ausbildung.html">MII_CS_SDD_Ausbildung</a>
-                <span id="ips_1">
-... <button onClick="var s = document.getElementById('ips_1'); s.innerHTML = document.getElementById('ips2_1').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 41 more</button>                </span>
+                <span onClick="document.getElementById('ips_1').innerHTML = document.getElementById('ips2_1').innerHTML" id="ips_1">
+... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 41 more</span>                </span>
                 <span style="display: none" id="ips2_1">
-, <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-lang.html">MII_CS_SDD_Berufliche_Stellung_Lang</a>, <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.html">MII_CS_SDD_Berufliche_Stellung_Minimal</a>, <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.html">MII_CS_SDD_Beschaeftigungsstatus_Lang</a>, <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.html">MII_CS_SDD_Beschaeftigungsstatus_Minimal</a>, <a href="CodeSystem-mii-cs-sdd-betreuungssituation.html">MII_CS_SDD_Betreuungssituation</a>, <a href="CodeSystem-mii-cs-sdd-einkommen.html">MII_CS_SDD_Einkommen</a>, <a href="CodeSystem-mii-cs-sdd-erhebungsmethode.html">MII_CS_SDD_Erhebungsmethode</a>, <a href="CodeSystem-mii-cs-sdd-laendercodes-sonder.html">MII_CS_SDD_Laendercodes_Sonder</a>, <a href="CodeSystem-mii-cs-sdd-schulabschluss.html">MII_CS_SDD_Schulabschluss</a>, <a href="CodeSystem-mii-cs-sdd-schwerbehindertenausweis.html">MII_CS_SDD_Schwerbehindertenausweis</a>, <a href="index.html">MII_IG_Soziodemographie</a>, <a href="StructureDefinition-mii-lm-sdd.html">MII_LM_SDD</a>, <a href="StructureDefinition-mii-pr-sdd-ausbildung.html">MII_PR_SDD_Ausbildung</a>, <a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII_PR_SDD_Berufliche_Stellung</a>, <a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII_PR_SDD_Beschaeftigungsstatus</a>, <a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII_PR_SDD_Betreuungssituation</a>, <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>, <a href="StructureDefinition-mii-pr-sdd-einkommen.html">MII_PR_SDD_Einkommen</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII_PR_SDD_Geburtsland_Mutter</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII_PR_SDD_Geburtsland_Vater</a>, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-lebenssituation.html">MII_PR_SDD_Lebenssituation</a>, <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>, <a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII_PR_SDD_Schulabschluss</a>, <a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII_PR_SDD_Schuljahre</a>, <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>, <a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html">MII_PR_SDD_SoziooekonomischeFaktoren</a>, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="ValueSet-mii-vs-sdd-ausbildung.html">MII_VS_SDD_Ausbildung</a>, <a href="ValueSet-mii-vs-sdd-berufliche-stellung-lang.html">MII_VS_SDD_Berufliche_Stellung_Lang</a>, <a href="ValueSet-mii-vs-sdd-berufliche-stellung-minimal.html">MII_VS_SDD_Berufliche_Stellung_Minimal</a>, <a href="ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.html">MII_VS_SDD_Beschaeftigungsstatus_Lang</a>, <a href="ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.html">MII_VS_SDD_Beschaeftigungsstatus_Minimal</a>, <a href="ValueSet-mii-vs-sdd-betreuungssituation.html">MII_VS_SDD_Betreuungssituation</a>, <a href="ValueSet-mii-vs-sdd-einkommen.html">MII_VS_SDD_Einkommen</a>, <a href="ValueSet-mii-vs-sdd-erhebungsmethode.html">MII_VS_SDD_Erhebungsmethode</a>, <a href="ValueSet-mii-vs-sdd-laendercodes.html">MII_VS_SDD_Laendercodes</a>, <a href="ValueSet-mii-vs-sdd-merkzeichen.html">MII_VS_SDD_Merkzeichen</a>, <a href="ValueSet-mii-vs-sdd-schulabschluss.html">MII_VS_SDD_Schulabschluss</a>, <a href="Observation-mii-exa-sdd-geburtsland-mutter.html">Observation/mii-exa-sdd-geburtsland-mutter</a> and <a href="Observation-mii-exa-sdd-geburtsland-vater.html">Observation/mii-exa-sdd-geburtsland-vater</a>                </span>
+, <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-lang.html">MII_CS_SDD_Berufliche_Stellung_Lang</a>, <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.html">MII_CS_SDD_Berufliche_Stellung_Minimal</a>, <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.html">MII_CS_SDD_Beschaeftigungsstatus_Lang</a>, <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.html">MII_CS_SDD_Beschaeftigungsstatus_Minimal</a>, <a href="CodeSystem-mii-cs-sdd-betreuungssituation.html">MII_CS_SDD_Betreuungssituation</a>, <a href="CodeSystem-mii-cs-sdd-erhebungsmethode.html">MII_CS_SDD_Erhebungsmethode</a>, <a href="CodeSystem-mii-cs-sdd-laendercodes-sonder.html">MII_CS_SDD_Laendercodes_Sonder</a>, <a href="CodeSystem-mii-cs-sdd-monatliches-einkommen.html">MII_CS_SDD_Monatliches_Einkommen</a>, <a href="CodeSystem-mii-cs-sdd-schulabschluss.html">MII_CS_SDD_Schulabschluss</a>, <a href="CodeSystem-mii-cs-sdd-schwerbehindertenausweis.html">MII_CS_SDD_Schwerbehindertenausweis</a>, <a href="index.html">MII_IG_Soziodemographie</a>, <a href="StructureDefinition-mii-lm-sdd.html">MII_LM_SDD</a>, <a href="StructureDefinition-mii-pr-sdd-ausbildung.html">MII_PR_SDD_Ausbildung</a>, <a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII_PR_SDD_Berufliche_Stellung</a>, <a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII_PR_SDD_Beschaeftigungsstatus</a>, <a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII_PR_SDD_Betreuungssituation</a>, <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII_PR_SDD_Geburtsland_Mutter</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII_PR_SDD_Geburtsland_Vater</a>, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-lebenssituation.html">MII_PR_SDD_Lebenssituation</a>, <a href="StructureDefinition-mii-pr-sdd-monatliches-einkommen.html">MII_PR_SDD_Monatliches_Einkommen</a>, <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>, <a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII_PR_SDD_Schulabschluss</a>, <a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII_PR_SDD_Schuljahre</a>, <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>, <a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html">MII_PR_SDD_SoziooekonomischeFaktoren</a>, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="ValueSet-mii-vs-sdd-ausbildung.html">MII_VS_SDD_Ausbildung</a>, <a href="ValueSet-mii-vs-sdd-berufliche-stellung-lang.html">MII_VS_SDD_Berufliche_Stellung_Lang</a>, <a href="ValueSet-mii-vs-sdd-berufliche-stellung-minimal.html">MII_VS_SDD_Berufliche_Stellung_Minimal</a>, <a href="ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.html">MII_VS_SDD_Beschaeftigungsstatus_Lang</a>, <a href="ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.html">MII_VS_SDD_Beschaeftigungsstatus_Minimal</a>, <a href="ValueSet-mii-vs-sdd-betreuungssituation.html">MII_VS_SDD_Betreuungssituation</a>, <a href="ValueSet-mii-vs-sdd-erhebungsmethode.html">MII_VS_SDD_Erhebungsmethode</a>, <a href="ValueSet-mii-vs-sdd-laendercodes.html">MII_VS_SDD_Laendercodes</a>, <a href="ValueSet-mii-vs-sdd-merkzeichen.html">MII_VS_SDD_Merkzeichen</a>, <a href="ValueSet-mii-vs-sdd-monatliches-einkommen.html">MII_VS_SDD_Monatliches_Einkommen</a>, <a href="ValueSet-mii-vs-sdd-schulabschluss.html">MII_VS_SDD_Schulabschluss</a>, <a href="Observation-mii-exa-sdd-geburtsland-mutter.html">Observation/mii-exa-sdd-geburtsland-mutter</a> and <a href="Observation-mii-exa-sdd-geburtsland-vater.html">Observation/mii-exa-sdd-geburtsland-vater</a>                </span>
               </li>
 
 
@@ -82,8 +81,8 @@ ISO maintains the copyright on the country codes, and controls its use carefully
 
         <li>
 The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved.           <a href="https://ucum.org/trac/wiki/TermsOfUse">https://ucum.org/trac/wiki/TermsOfUse</a>
-          <div id="ipp_2" data-fhir="generated">
-             <button onClick="var t = document.getElementById('ipp_2'); var s = document.getElementById('ipp2_2'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+          <div onClick="if (document.getElementById('ipp2_2').innerHTML != '') {document.getElementById('ipp_2').innerHTML = document.getElementById('ipp2_2').innerHTML; document.getElementById('ipp2_2').innerHTML = ''}" id="ipp_2" data-fhir="generated">
+             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
           </div>
           <div style="display: none" id="ipp2_2">
 
@@ -93,7 +92,8 @@ The UCUM codes, UCUM table (regardless of format), and UCUM Specification are co
                 <a href="http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html">Unified Code for Units of Measure (UCUM)</a>
 :                 <a href="Observation-mii-exa-sdd-haushaltsgroesse.html">Observation/mii-exa-sdd-haushaltsgroesse</a>
 ,                 <a href="Observation-mii-exa-sdd-schuljahre.html">Observation/mii-exa-sdd-schuljahre</a>
- and                 <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a>
+,                 <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a>
+ and                 <a href="Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html">Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet</a>
               </li>
 
 
@@ -106,8 +106,8 @@ The UCUM codes, UCUM table (regardless of format), and UCUM Specification are co
         <li>
 This material contains content from           <a href="http://loinc.org">LOINC</a>
 . LOINC is copyright &copy; 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the           <a href="http://loinc.org/license">license</a>
-. LOINC&reg; is a registered United States trademark of Regenstrief Institute, Inc.          <div id="ipp_3" data-fhir="generated">
-             <button onClick="var t = document.getElementById('ipp_3'); var s = document.getElementById('ipp2_3'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+. LOINC&reg; is a registered United States trademark of Regenstrief Institute, Inc.          <div onClick="if (document.getElementById('ipp2_3').innerHTML != '') {document.getElementById('ipp_3').innerHTML = document.getElementById('ipp2_3').innerHTML; document.getElementById('ipp2_3').innerHTML = ''}" id="ipp_3" data-fhir="generated">
+             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
           </div>
           <div style="display: none" id="ipp2_3">
 
@@ -117,10 +117,10 @@ This material contains content from           <a href="http://loinc.org">LOINC</
                 <a href="http://terminology.hl7.org/6.2.0/CodeSystem-v3-loinc.html">LOINC</a>
 :                 <a href="StructureDefinition-mii-pr-sdd-ausbildung.html">MII_PR_SDD_Ausbildung</a>
 ,                 <a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII_PR_SDD_Berufliche_Stellung</a>
-                <span id="ips_3">
-... <button onClick="var s = document.getElementById('ips_3'); s.innerHTML = document.getElementById('ips2_3').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 18 more</button>                </span>
+                <span onClick="document.getElementById('ips_3').innerHTML = document.getElementById('ips2_3').innerHTML" id="ips_3">
+... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 19 more</span>                </span>
                 <span style="display: none" id="ips2_3">
-, <a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII_PR_SDD_Beschaeftigungsstatus</a>, <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>, <a href="StructureDefinition-mii-pr-sdd-einkommen.html">MII_PR_SDD_Einkommen</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII_PR_SDD_Geburtsland_Mutter</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII_PR_SDD_Geburtsland_Vater</a>, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII_PR_SDD_Schuljahre</a>, <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>, <a href="Observation-mii-exa-sdd-ausbildung.html">Observation/mii-exa-sdd-ausbildung</a>, <a href="Observation-mii-exa-sdd-berufliche-stellung.html">Observation/mii-exa-sdd-berufliche-stellung</a>, <a href="Observation-mii-exa-sdd-beschaeftigungsstatus.html">Observation/mii-exa-sdd-beschaeftigungsstatus</a>, <a href="Observation-mii-exa-sdd-datenerhebung.html">Observation/mii-exa-sdd-datenerhebung</a>, <a href="Observation-mii-exa-sdd-einkommen.html">Observation/mii-exa-sdd-einkommen</a>, <a href="Observation-mii-exa-sdd-geburtsland-mutter.html">Observation/mii-exa-sdd-geburtsland-mutter</a>, <a href="Observation-mii-exa-sdd-geburtsland-vater.html">Observation/mii-exa-sdd-geburtsland-vater</a>, <a href="Observation-mii-exa-sdd-haushaltsgroesse.html">Observation/mii-exa-sdd-haushaltsgroesse</a>, <a href="Observation-mii-exa-sdd-schuljahre.html">Observation/mii-exa-sdd-schuljahre</a> and <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a>                </span>
+, <a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII_PR_SDD_Beschaeftigungsstatus</a>, <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII_PR_SDD_Geburtsland_Mutter</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII_PR_SDD_Geburtsland_Vater</a>, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-monatliches-einkommen.html">MII_PR_SDD_Monatliches_Einkommen</a>, <a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII_PR_SDD_Schuljahre</a>, <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>, <a href="Observation-mii-exa-sdd-ausbildung.html">Observation/mii-exa-sdd-ausbildung</a>, <a href="Observation-mii-exa-sdd-berufliche-stellung.html">Observation/mii-exa-sdd-berufliche-stellung</a>, <a href="Observation-mii-exa-sdd-beschaeftigungsstatus.html">Observation/mii-exa-sdd-beschaeftigungsstatus</a>, <a href="Observation-mii-exa-sdd-datenerhebung.html">Observation/mii-exa-sdd-datenerhebung</a>, <a href="Observation-mii-exa-sdd-geburtsland-mutter.html">Observation/mii-exa-sdd-geburtsland-mutter</a>, <a href="Observation-mii-exa-sdd-geburtsland-vater.html">Observation/mii-exa-sdd-geburtsland-vater</a>, <a href="Observation-mii-exa-sdd-haushaltsgroesse.html">Observation/mii-exa-sdd-haushaltsgroesse</a>, <a href="Observation-mii-exa-sdd-monatliches-einkommen.html">Observation/mii-exa-sdd-monatliches-einkommen</a>, <a href="Observation-mii-exa-sdd-schuljahre.html">Observation/mii-exa-sdd-schuljahre</a>, <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a> and <a href="Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html">Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet</a>                </span>
               </li>
 
 
@@ -133,8 +133,8 @@ This material contains content from           <a href="http://loinc.org">LOINC</
         <li>
 This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact           <a href="https://www.snomed.org/get-snomed">https://www.snomed.org/get-snomed</a>
  or           <a href="mailto:info@snomed.org">info@snomed.org</a>
-.          <div id="ipp_4" data-fhir="generated">
-             <button onClick="var t = document.getElementById('ipp_4'); var s = document.getElementById('ipp2_4'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+.          <div onClick="if (document.getElementById('ipp2_4').innerHTML != '') {document.getElementById('ipp_4').innerHTML = document.getElementById('ipp2_4').innerHTML; document.getElementById('ipp2_4').innerHTML = ''}" id="ipp_4" data-fhir="generated">
+             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
           </div>
           <div style="display: none" id="ipp2_4">
 
@@ -144,10 +144,10 @@ This material contains content that is copyright of SNOMED International. Implem
                 <a href="http://hl7.org/fhir/R4/codesystem-snomedct.html">SNOMED Clinical Terms&amp;reg; (SNOMED CT&amp;reg;)</a>
 :                 <a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII_PR_SDD_Betreuungssituation</a>
 ,                 <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>
-                <span id="ips_4">
-... <button onClick="var s = document.getElementById('ips_4'); s.innerHTML = document.getElementById('ips2_4').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 10 more</button>                </span>
+                <span onClick="document.getElementById('ips_4').innerHTML = document.getElementById('ips2_4').innerHTML" id="ips_4">
+... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 10 more</span>                </span>
                 <span style="display: none" id="ips2_4">
-, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>, <a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII_PR_SDD_Schulabschluss</a>, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="Observation-mii-exa-sdd-betreuungssituation.html">Observation/mii-exa-sdd-betreuungssituation</a>, <a href="Observation-mii-exa-sdd-datenerhebung.html">Observation/mii-exa-sdd-datenerhebung</a>, <a href="Observation-mii-exa-sdd-partnerschaft.html">Observation/mii-exa-sdd-partnerschaft</a>, <a href="Observation-mii-exa-sdd-schulabschluss.html">Observation/mii-exa-sdd-schulabschluss</a>, <a href="Observation-mii-exa-sdd-soziooekonomische-faktoren.html">Observation/mii-exa-sdd-soziooekonomische-faktoren</a> and <a href="Observation-mii-exa-sdd-vertrauensperson.html">Observation/mii-exa-sdd-vertrauensperson</a>                </span>
+, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>, <a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII_PR_SDD_Schulabschluss</a>, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="Observation-mii-exa-sdd-betreuungssituation.html">Observation/mii-exa-sdd-betreuungssituation</a>, <a href="Observation-mii-exa-sdd-datenerhebung.html">Observation/mii-exa-sdd-datenerhebung</a>, <a href="Observation-mii-exa-sdd-partnerschaft.html">Observation/mii-exa-sdd-partnerschaft</a>, <a href="Observation-mii-exa-sdd-partnerschaft-keine-angabe.html">Observation/mii-exa-sdd-partnerschaft-keine-angabe</a>, <a href="Observation-mii-exa-sdd-schulabschluss.html">Observation/mii-exa-sdd-schulabschluss</a> and <a href="Observation-mii-exa-sdd-vertrauensperson.html">Observation/mii-exa-sdd-vertrauensperson</a>                </span>
               </li>
 
 
@@ -159,21 +159,26 @@ This material contains content that is copyright of SNOMED International. Implem
 
         <li>
 This material derives from the HL7 Terminology (THO). THO is copyright &copy;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see:           <a href="https://terminology.hl7.org/license.html">https://terminology.hl7.org/license.html</a>
-          <div id="ipp_5" data-fhir="generated">
-             <button onClick="var t = document.getElementById('ipp_5'); var s = document.getElementById('ipp2_5'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+          <div onClick="if (document.getElementById('ipp2_5').innerHTML != '') {document.getElementById('ipp_5').innerHTML = document.getElementById('ipp2_5').innerHTML; document.getElementById('ipp2_5').innerHTML = ''}" id="ipp_5" data-fhir="generated">
+             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
           </div>
           <div style="display: none" id="ipp2_5">
 
             <ul>
 
               <li>
+                <a href="http://terminology.hl7.org/7.5.0/CodeSystem-data-absent-reason.html">DataAbsentReason</a>
+:                 <a href="Observation-mii-exa-sdd-partnerschaft-keine-angabe.html">Observation/mii-exa-sdd-partnerschaft-keine-angabe</a>
+              </li>
+
+              <li>
                 <a href="http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html">Observation Category Codes</a>
 :                 <a href="StructureDefinition-mii-pr-sdd-ausbildung.html">MII_PR_SDD_Ausbildung</a>
 ,                 <a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII_PR_SDD_Berufliche_Stellung</a>
-                <span id="ips_5">
-... <button onClick="var s = document.getElementById('ips_5'); s.innerHTML = document.getElementById('ips2_5').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 29 more</button>                </span>
-                <span style="display: none" id="ips2_5">
-, <a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII_PR_SDD_Beschaeftigungsstatus</a>, <a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII_PR_SDD_Betreuungssituation</a>, <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>, <a href="StructureDefinition-mii-pr-sdd-einkommen.html">MII_PR_SDD_Einkommen</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII_PR_SDD_Geburtsland_Mutter</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII_PR_SDD_Geburtsland_Vater</a>, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-lebenssituation.html">MII_PR_SDD_Lebenssituation</a>, <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>, <a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII_PR_SDD_Schulabschluss</a>, <a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII_PR_SDD_Schuljahre</a>, <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>, <a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html">MII_PR_SDD_SoziooekonomischeFaktoren</a>, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="Observation-mii-exa-sdd-ausbildung.html">Observation/mii-exa-sdd-ausbildung</a>, <a href="Observation-mii-exa-sdd-berufliche-stellung.html">Observation/mii-exa-sdd-berufliche-stellung</a>, <a href="Observation-mii-exa-sdd-beschaeftigungsstatus.html">Observation/mii-exa-sdd-beschaeftigungsstatus</a>, <a href="Observation-mii-exa-sdd-betreuungssituation.html">Observation/mii-exa-sdd-betreuungssituation</a>, <a href="Observation-mii-exa-sdd-datenerhebung.html">Observation/mii-exa-sdd-datenerhebung</a>, <a href="Observation-mii-exa-sdd-einkommen.html">Observation/mii-exa-sdd-einkommen</a>, <a href="Observation-mii-exa-sdd-geburtsland-mutter.html">Observation/mii-exa-sdd-geburtsland-mutter</a>, <a href="Observation-mii-exa-sdd-geburtsland-vater.html">Observation/mii-exa-sdd-geburtsland-vater</a>, <a href="Observation-mii-exa-sdd-haushaltsgroesse.html">Observation/mii-exa-sdd-haushaltsgroesse</a>, <a href="Observation-mii-exa-sdd-partnerschaft.html">Observation/mii-exa-sdd-partnerschaft</a>, <a href="Observation-mii-exa-sdd-schulabschluss.html">Observation/mii-exa-sdd-schulabschluss</a>, <a href="Observation-mii-exa-sdd-schuljahre.html">Observation/mii-exa-sdd-schuljahre</a>, <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a>, <a href="Observation-mii-exa-sdd-soziooekonomische-faktoren.html">Observation/mii-exa-sdd-soziooekonomische-faktoren</a> and <a href="Observation-mii-exa-sdd-vertrauensperson.html">Observation/mii-exa-sdd-vertrauensperson</a>                </span>
+                <span onClick="document.getElementById('ips_6').innerHTML = document.getElementById('ips2_6').innerHTML" id="ips_6">
+... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 30 more</span>                </span>
+                <span style="display: none" id="ips2_6">
+, <a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII_PR_SDD_Beschaeftigungsstatus</a>, <a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII_PR_SDD_Betreuungssituation</a>, <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII_PR_SDD_Geburtsland_Mutter</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII_PR_SDD_Geburtsland_Vater</a>, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-lebenssituation.html">MII_PR_SDD_Lebenssituation</a>, <a href="StructureDefinition-mii-pr-sdd-monatliches-einkommen.html">MII_PR_SDD_Monatliches_Einkommen</a>, <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>, <a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII_PR_SDD_Schulabschluss</a>, <a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII_PR_SDD_Schuljahre</a>, <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>, <a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html">MII_PR_SDD_SoziooekonomischeFaktoren</a>, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="Observation-mii-exa-sdd-ausbildung.html">Observation/mii-exa-sdd-ausbildung</a>, <a href="Observation-mii-exa-sdd-berufliche-stellung.html">Observation/mii-exa-sdd-berufliche-stellung</a>, <a href="Observation-mii-exa-sdd-beschaeftigungsstatus.html">Observation/mii-exa-sdd-beschaeftigungsstatus</a>, <a href="Observation-mii-exa-sdd-betreuungssituation.html">Observation/mii-exa-sdd-betreuungssituation</a>, <a href="Observation-mii-exa-sdd-datenerhebung.html">Observation/mii-exa-sdd-datenerhebung</a>, <a href="Observation-mii-exa-sdd-geburtsland-mutter.html">Observation/mii-exa-sdd-geburtsland-mutter</a>, <a href="Observation-mii-exa-sdd-geburtsland-vater.html">Observation/mii-exa-sdd-geburtsland-vater</a>, <a href="Observation-mii-exa-sdd-haushaltsgroesse.html">Observation/mii-exa-sdd-haushaltsgroesse</a>, <a href="Observation-mii-exa-sdd-monatliches-einkommen.html">Observation/mii-exa-sdd-monatliches-einkommen</a>, <a href="Observation-mii-exa-sdd-partnerschaft.html">Observation/mii-exa-sdd-partnerschaft</a>, <a href="Observation-mii-exa-sdd-partnerschaft-keine-angabe.html">Observation/mii-exa-sdd-partnerschaft-keine-angabe</a>, <a href="Observation-mii-exa-sdd-schulabschluss.html">Observation/mii-exa-sdd-schulabschluss</a>, <a href="Observation-mii-exa-sdd-schuljahre.html">Observation/mii-exa-sdd-schuljahre</a>, <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a>, <a href="Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html">Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet</a> and <a href="Observation-mii-exa-sdd-vertrauensperson.html">Observation/mii-exa-sdd-vertrauensperson</a>                </span>
               </li>
 
               <li>
@@ -185,10 +190,10 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
                 <a href="http://terminology.hl7.org/7.5.0/CodeSystem-v2-0532.html">expandedYes-NoIndicator</a>
 :                 <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>
 ,                 <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>
-                <span id="ips_7">
-... <button onClick="var s = document.getElementById('ips_7'); s.innerHTML = document.getElementById('ips2_7').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 4 more</button>                </span>
-                <span style="display: none" id="ips2_7">
-, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="Observation-mii-exa-sdd-partnerschaft.html">Observation/mii-exa-sdd-partnerschaft</a>, <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a> and <a href="Observation-mii-exa-sdd-vertrauensperson.html">Observation/mii-exa-sdd-vertrauensperson</a>                </span>
+                <span onClick="document.getElementById('ips_8').innerHTML = document.getElementById('ips2_8').innerHTML" id="ips_8">
+... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 5 more</span>                </span>
+                <span style="display: none" id="ips2_8">
+, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="Observation-mii-exa-sdd-partnerschaft.html">Observation/mii-exa-sdd-partnerschaft</a>, <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a>, <a href="Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html">Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet</a> and <a href="Observation-mii-exa-sdd-vertrauensperson.html">Observation/mii-exa-sdd-vertrauensperson</a>                </span>
               </li>
 
 
@@ -212,13 +217,15 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
 
           IG &copy; 2026+ NUM-DIZ.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot based on FHIR 4.0.1.
-          Generated 2026-11-06
+          Generated 2026-11-30
           
           
             
 
+
           Links: Table of Contents |
-                 QA Report
+                 QA Report |
+                 Validate an instance
                  
                  | netzwerk-universitaetsmedizin.de
                  | medizininformatik-initiative.de
@@ -228,7 +235,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
                  HL7&reg;, FHIR&reg; and the FHIR flame design are registered trademarks of Health Level Seven International. Their use does not constitute endorsement by HL7.
 
           
-         (        <a href="en/version-history.html">src</a>
+         (        <a href="validate.html">src</a>
 )
       </li>
       <li>
@@ -238,13 +245,15 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
 
           IG &copy; 2026+ NUM-DIZ.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf FHIR 4.0.1.
-          Erstellt 2026-11-06
+          Erstellt 2026-11-30
           
           
             
 
+
           Links: Inhaltsverzeichnis |
-                 QA-Bericht
+                 QA-Bericht |
+                 Instanz validieren
                  
                  | netzwerk-universitaetsmedizin.de
                  | medizininformatik-initiative.de
@@ -266,7 +275,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
 )
       </li>
       <li>
-HL7&reg;, FHIR&reg; and the FHIR flame design are registered trademarks of Health Level Seven International. Their use does not constitute endorsement by HL7. (        <a href="en/version-history.html">src</a>
+HL7&reg;, FHIR&reg; and the FHIR flame design are registered trademarks of Health Level Seven International. Their use does not constitute endorsement by HL7. (        <a href="validate.html">src</a>
 )
       </li>
       <li>
@@ -277,7 +286,7 @@ MII Implementation Guide Soziodemographische Daten - Local Development build (v2
 This material contains content from LOINC. LOINC is copyright &copy; 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license. LOINC&reg; is a registered United States trademark of Regenstrief Institute, Inc. Show Usage
 
 
-* LOINC: MII_PR_SDD_Ausbildung, MII_PR_SDD_Berufliche_Stellung... Show 18 more, MII_PR_SDD_Beschaeftigungsstatus, MII_PR_SDD_Datenerhebung, MII_PR_SDD_Einkommen, MII_PR_SDD_Geburtsland_Mutter, MII_PR_SDD_Geburtsland_Vater, MII_PR_SDD_Haushaltsgroesse, MII_PR_SDD_Schuljahre, MII_PR_SDD_Schwerbehindertenausweis, Observation/mii-exa-sdd-ausbildung, Observation/mii-exa-sdd-berufliche-stellung, Observation/mii-exa-sdd-beschaeftigungsstatus, Observation/mii-exa-sdd-datenerhebung, Observation/mii-exa-sdd-einkommen, Observation/mii-exa-sdd-geburtsland-mutter, Observation/mii-exa-sdd-geburtsland-vater, Observation/mii-exa-sdd-haushaltsgroesse, Observation/mii-exa-sdd-schuljahre and Observation/mii-exa-sdd-schwerbehindertenausweis
+* LOINC: MII_PR_SDD_Ausbildung, MII_PR_SDD_Berufliche_Stellung... Show 19 more, MII_PR_SDD_Beschaeftigungsstatus, MII_PR_SDD_Datenerhebung, MII_PR_SDD_Geburtsland_Mutter, MII_PR_SDD_Geburtsland_Vater, MII_PR_SDD_Haushaltsgroesse, MII_PR_SDD_Monatliches_Einkommen, MII_PR_SDD_Schuljahre, MII_PR_SDD_Schwerbehindertenausweis, Observation/mii-exa-sdd-ausbildung, Observation/mii-exa-sdd-berufliche-stellung, Observation/mii-exa-sdd-beschaeftigungsstatus, Observation/mii-exa-sdd-datenerhebung, Observation/mii-exa-sdd-geburtsland-mutter, Observation/mii-exa-sdd-geburtsland-vater, Observation/mii-exa-sdd-haushaltsgroesse, Observation/mii-exa-sdd-monatliches-einkommen, Observation/mii-exa-sdd-schuljahre, Observation/mii-exa-sdd-schwerbehindertenausweis and Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet
 
 
 
@@ -289,11 +298,13 @@ This material contains content from LOINC. LOINC is copyright &copy; 1995-2020, 
 This material derives from the HL7 Terminology (THO). THO is copyright &copy;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html Show Usage
 
 
-* Observation Category Codes: MII_PR_SDD_Ausbildung, MII_PR_SDD_Berufliche_Stellung... Show 29 more, MII_PR_SDD_Beschaeftigungsstatus, MII_PR_SDD_Betreuungssituation, MII_PR_SDD_Datenerhebung, MII_PR_SDD_Einkommen, MII_PR_SDD_Geburtsland_Mutter, MII_PR_SDD_Geburtsland_Vater, MII_PR_SDD_Haushaltsgroesse, MII_PR_SDD_Lebenssituation, MII_PR_SDD_Partnerschaft, MII_PR_SDD_Schulabschluss, MII_PR_SDD_Schuljahre, MII_PR_SDD_Schwerbehindertenausweis, MII_PR_SDD_SoziooekonomischeFaktoren, MII_PR_SDD_Vertrauensperson, Observation/mii-exa-sdd-ausbildung, Observation/mii-exa-sdd-berufliche-stellung, Observation/mii-exa-sdd-beschaeftigungsstatus, Observation/mii-exa-sdd-betreuungssituation, Observation/mii-exa-sdd-datenerhebung, Observation/mii-exa-sdd-einkommen, Observation/mii-exa-sdd-geburtsland-mutter, Observation/mii-exa-sdd-geburtsland-vater, Observation/mii-exa-sdd-haushaltsgroesse, Observation/mii-exa-sdd-partnerschaft, Observation/mii-exa-sdd-schulabschluss, Observation/mii-exa-sdd-schuljahre, Observation/mii-exa-sdd-schwerbehindertenausweis, Observation/mii-exa-sdd-soziooekonomische-faktoren and Observation/mii-exa-sdd-vertrauensperson
+* DataAbsentReason: Observation/mii-exa-sdd-partnerschaft-keine-angabe
+
+* Observation Category Codes: MII_PR_SDD_Ausbildung, MII_PR_SDD_Berufliche_Stellung... Show 30 more, MII_PR_SDD_Beschaeftigungsstatus, MII_PR_SDD_Betreuungssituation, MII_PR_SDD_Datenerhebung, MII_PR_SDD_Geburtsland_Mutter, MII_PR_SDD_Geburtsland_Vater, MII_PR_SDD_Haushaltsgroesse, MII_PR_SDD_Lebenssituation, MII_PR_SDD_Monatliches_Einkommen, MII_PR_SDD_Partnerschaft, MII_PR_SDD_Schulabschluss, MII_PR_SDD_Schuljahre, MII_PR_SDD_Schwerbehindertenausweis, MII_PR_SDD_SoziooekonomischeFaktoren, MII_PR_SDD_Vertrauensperson, Observation/mii-exa-sdd-ausbildung, Observation/mii-exa-sdd-berufliche-stellung, Observation/mii-exa-sdd-beschaeftigungsstatus, Observation/mii-exa-sdd-betreuungssituation, Observation/mii-exa-sdd-datenerhebung, Observation/mii-exa-sdd-geburtsland-mutter, Observation/mii-exa-sdd-geburtsland-vater, Observation/mii-exa-sdd-haushaltsgroesse, Observation/mii-exa-sdd-monatliches-einkommen, Observation/mii-exa-sdd-partnerschaft, Observation/mii-exa-sdd-partnerschaft-keine-angabe, Observation/mii-exa-sdd-schulabschluss, Observation/mii-exa-sdd-schuljahre, Observation/mii-exa-sdd-schwerbehindertenausweis, Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet and Observation/mii-exa-sdd-vertrauensperson
 
 * identifierType: Patient/mii-exa-sdd-patient
 
-* expandedYes-NoIndicator: MII_PR_SDD_Partnerschaft, MII_PR_SDD_Schwerbehindertenausweis... Show 4 more, MII_PR_SDD_Vertrauensperson, Observation/mii-exa-sdd-partnerschaft, Observation/mii-exa-sdd-schwerbehindertenausweis and Observation/mii-exa-sdd-vertrauensperson
+* expandedYes-NoIndicator: MII_PR_SDD_Partnerschaft, MII_PR_SDD_Schwerbehindertenausweis... Show 5 more, MII_PR_SDD_Vertrauensperson, Observation/mii-exa-sdd-partnerschaft, Observation/mii-exa-sdd-schwerbehindertenausweis, Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet and Observation/mii-exa-sdd-vertrauensperson
 
 
 
@@ -445,7 +456,7 @@ Konformität<b class="caret"> </b>          </a>
 .  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Erstellt           <span title="Fri, Nov 6, 2026 08:43+0000">2026-11-06</span>
+          Erstellt           <span title="Mon, Nov 30, 2026 22:37+0000">2026-11-30</span>
 
                     <br/>
 
@@ -471,10 +482,23 @@ Konformität<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/" target="_blank">medizininformatik-initiative.de</a>
@@ -522,12 +546,26 @@ Konformität<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -579,12 +617,26 @@ Konformität<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -636,12 +688,26 @@ Konformität<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -673,8 +739,8 @@ Konformität<b class="caret"> </b>          </a>
         </td>
         <td>
 ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page:           <a href="https://www.iso.org/iso-3166-country-codes.html">https://www.iso.org/iso-3166-country-codes.html</a>
-          <div id="ipp_1" data-fhir="generated">
-             <button onclick="var t = document.getElementById('ipp_1'); var s = document.getElementById('ipp2_1'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+          <div onclick="if (document.getElementById('ipp2_1').innerHTML != '') {document.getElementById('ipp_1').innerHTML = document.getElementById('ipp2_1').innerHTML; document.getElementById('ipp2_1').innerHTML = ''}" id="ipp_1" data-fhir="generated">
+             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
           </div>
           <div style="display: none" id="ipp2_1">
 
@@ -684,10 +750,10 @@ ISO maintains the copyright on the country codes, and controls its use carefully
                 <a href="http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html">ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code</a>
 :                 <a href="CodeSystem-mii-cs-sdd-merkzeichen.html">MII_CS_Merkzeichen</a>
 ,                 <a href="CodeSystem-mii-cs-sdd-ausbildung.html">MII_CS_SDD_Ausbildung</a>
-                <span id="ips_1">
-... <button onclick="var s = document.getElementById('ips_1'); s.innerHTML = document.getElementById('ips2_1').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 41 more</button>                </span>
+                <span onclick="document.getElementById('ips_1').innerHTML = document.getElementById('ips2_1').innerHTML" id="ips_1">
+... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 41 more</span>                </span>
                 <span style="display: none" id="ips2_1">
-, <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-lang.html">MII_CS_SDD_Berufliche_Stellung_Lang</a>, <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.html">MII_CS_SDD_Berufliche_Stellung_Minimal</a>, <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.html">MII_CS_SDD_Beschaeftigungsstatus_Lang</a>, <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.html">MII_CS_SDD_Beschaeftigungsstatus_Minimal</a>, <a href="CodeSystem-mii-cs-sdd-betreuungssituation.html">MII_CS_SDD_Betreuungssituation</a>, <a href="CodeSystem-mii-cs-sdd-einkommen.html">MII_CS_SDD_Einkommen</a>, <a href="CodeSystem-mii-cs-sdd-erhebungsmethode.html">MII_CS_SDD_Erhebungsmethode</a>, <a href="CodeSystem-mii-cs-sdd-laendercodes-sonder.html">MII_CS_SDD_Laendercodes_Sonder</a>, <a href="CodeSystem-mii-cs-sdd-schulabschluss.html">MII_CS_SDD_Schulabschluss</a>, <a href="CodeSystem-mii-cs-sdd-schwerbehindertenausweis.html">MII_CS_SDD_Schwerbehindertenausweis</a>, <a href="index.html">MII_IG_Soziodemographie</a>, <a href="StructureDefinition-mii-lm-sdd.html">MII_LM_SDD</a>, <a href="StructureDefinition-mii-pr-sdd-ausbildung.html">MII_PR_SDD_Ausbildung</a>, <a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII_PR_SDD_Berufliche_Stellung</a>, <a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII_PR_SDD_Beschaeftigungsstatus</a>, <a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII_PR_SDD_Betreuungssituation</a>, <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>, <a href="StructureDefinition-mii-pr-sdd-einkommen.html">MII_PR_SDD_Einkommen</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII_PR_SDD_Geburtsland_Mutter</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII_PR_SDD_Geburtsland_Vater</a>, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-lebenssituation.html">MII_PR_SDD_Lebenssituation</a>, <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>, <a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII_PR_SDD_Schulabschluss</a>, <a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII_PR_SDD_Schuljahre</a>, <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>, <a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html">MII_PR_SDD_SoziooekonomischeFaktoren</a>, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="ValueSet-mii-vs-sdd-ausbildung.html">MII_VS_SDD_Ausbildung</a>, <a href="ValueSet-mii-vs-sdd-berufliche-stellung-lang.html">MII_VS_SDD_Berufliche_Stellung_Lang</a>, <a href="ValueSet-mii-vs-sdd-berufliche-stellung-minimal.html">MII_VS_SDD_Berufliche_Stellung_Minimal</a>, <a href="ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.html">MII_VS_SDD_Beschaeftigungsstatus_Lang</a>, <a href="ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.html">MII_VS_SDD_Beschaeftigungsstatus_Minimal</a>, <a href="ValueSet-mii-vs-sdd-betreuungssituation.html">MII_VS_SDD_Betreuungssituation</a>, <a href="ValueSet-mii-vs-sdd-einkommen.html">MII_VS_SDD_Einkommen</a>, <a href="ValueSet-mii-vs-sdd-erhebungsmethode.html">MII_VS_SDD_Erhebungsmethode</a>, <a href="ValueSet-mii-vs-sdd-laendercodes.html">MII_VS_SDD_Laendercodes</a>, <a href="ValueSet-mii-vs-sdd-merkzeichen.html">MII_VS_SDD_Merkzeichen</a>, <a href="ValueSet-mii-vs-sdd-schulabschluss.html">MII_VS_SDD_Schulabschluss</a>, <a href="Observation-mii-exa-sdd-geburtsland-mutter.html">Observation/mii-exa-sdd-geburtsland-mutter</a> and <a href="Observation-mii-exa-sdd-geburtsland-vater.html">Observation/mii-exa-sdd-geburtsland-vater</a>                </span>
+, <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-lang.html">MII_CS_SDD_Berufliche_Stellung_Lang</a>, <a href="CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.html">MII_CS_SDD_Berufliche_Stellung_Minimal</a>, <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.html">MII_CS_SDD_Beschaeftigungsstatus_Lang</a>, <a href="CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.html">MII_CS_SDD_Beschaeftigungsstatus_Minimal</a>, <a href="CodeSystem-mii-cs-sdd-betreuungssituation.html">MII_CS_SDD_Betreuungssituation</a>, <a href="CodeSystem-mii-cs-sdd-erhebungsmethode.html">MII_CS_SDD_Erhebungsmethode</a>, <a href="CodeSystem-mii-cs-sdd-laendercodes-sonder.html">MII_CS_SDD_Laendercodes_Sonder</a>, <a href="CodeSystem-mii-cs-sdd-monatliches-einkommen.html">MII_CS_SDD_Monatliches_Einkommen</a>, <a href="CodeSystem-mii-cs-sdd-schulabschluss.html">MII_CS_SDD_Schulabschluss</a>, <a href="CodeSystem-mii-cs-sdd-schwerbehindertenausweis.html">MII_CS_SDD_Schwerbehindertenausweis</a>, <a href="index.html">MII_IG_Soziodemographie</a>, <a href="StructureDefinition-mii-lm-sdd.html">MII_LM_SDD</a>, <a href="StructureDefinition-mii-pr-sdd-ausbildung.html">MII_PR_SDD_Ausbildung</a>, <a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII_PR_SDD_Berufliche_Stellung</a>, <a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII_PR_SDD_Beschaeftigungsstatus</a>, <a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII_PR_SDD_Betreuungssituation</a>, <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">MII_PR_SDD_Datenerhebung</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII_PR_SDD_Geburtsland_Mutter</a>, <a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII_PR_SDD_Geburtsland_Vater</a>, <a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII_PR_SDD_Haushaltsgroesse</a>, <a href="StructureDefinition-mii-pr-sdd-lebenssituation.html">MII_PR_SDD_Lebenssituation</a>, <a href="StructureDefinition-mii-pr-sdd-monatliches-einkommen.html">MII_PR_SDD_Monatliches_Einkommen</a>, <a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII_PR_SDD_Partnerschaft</a>, <a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII_PR_SDD_Schulabschluss</a>, <a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII_PR_SDD_Schuljahre</a>, <a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII_PR_SDD_Schwerbehindertenausweis</a>, <a href="StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.html">MII_PR_SDD_SoziooekonomischeFaktoren</a>, <a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII_PR_SDD_Vertrauensperson</a>, <a href="ValueSet-mii-vs-sdd-ausbildung.html">MII_VS_SDD_Ausbildung</a>, <a href="ValueSet-mii-vs-sdd-berufliche-stellung-lang.html">MII_VS_SDD_Berufliche_Stellung_Lang</a>, <a href="ValueSet-mii-vs-sdd-berufliche-stellung-minimal.html">MII_VS_SDD_Berufliche_Stellung_Minimal</a>, <a href="ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.html">MII_VS_SDD_Beschaeftigungsstatus_Lang</a>, <a href="ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.html">MII_VS_SDD_Beschaeftigungsstatus_Minimal</a>, <a href="ValueSet-mii-vs-sdd-betreuungssituation.html">MII_VS_SDD_Betreuungssituation</a>, <a href="ValueSet-mii-vs-sdd-erhebungsmethode.html">MII_VS_SDD_Erhebungsmethode</a>, <a href="ValueSet-mii-vs-sdd-laendercodes.html">MII_VS_SDD_Laendercodes</a>, <a href="ValueSet-mii-vs-sdd-merkzeichen.html">MII_VS_SDD_Merkzeichen</a>, <a href="ValueSet-mii-vs-sdd-monatliches-einkommen.html">MII_VS_SDD_Monatliches_Einkommen</a>, <a href="ValueSet-mii-vs-sdd-schulabschluss.html">MII_VS_SDD_Schulabschluss</a>, <a href="Observation-mii-exa-sdd-geburtsland-mutter.html">Observation/mii-exa-sdd-geburtsland-mutter</a> and <a href="Observation-mii-exa-sdd-geburtsland-vater.html">Observation/mii-exa-sdd-geburtsland-vater</a>                </span>
               </li>
 
 
@@ -706,8 +772,8 @@ ISO maintains the copyright on the country codes, and controls its use carefully
         </td>
         <td>
 The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved.           <a href="https://ucum.org/trac/wiki/TermsOfUse">https://ucum.org/trac/wiki/TermsOfUse</a>
-          <div id="ipp_2" data-fhir="generated">
-             <button onclick="var t = document.getElementById('ipp_2'); var s = document.getElementById('ipp2_2'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+          <div onclick="if (document.getElementById('ipp2_2').innerHTML != '') {document.getElementById('ipp_2').innerHTML = document.getElementById('ipp2_2').innerHTML; document.getElementById('ipp2_2').innerHTML = ''}" id="ipp_2" data-fhir="generated">
+             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
           </div>
           <div style="display: none" id="ipp2_2">
 
@@ -717,7 +783,8 @@ The UCUM codes, UCUM table (regardless of format), and UCUM Specification are co
                 <a href="http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html">Unified Code for Units of Measure (UCUM)</a>
 :                 <a href="Observation-mii-exa-sdd-haushaltsgroesse.html">Observation/mii-exa-sdd-haushaltsgroesse</a>
 ,                 <a href="Observation-mii-exa-sdd-schuljahre.html">Observation/mii-exa-sdd-schuljahre</a>
- and                 <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a>
+,                 <a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">Observation/mii-exa-sdd-schwerbehindertenausweis</a>
+ and                 <a href="Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html">Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet</a>
               </li>
 
 
@@ -950,6 +1017,112 @@ nicht dieser Leitfaden.
       </tr>
       <tr>
         <td>
+          <a href="de/translationinfo.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/kerndatensatz-soziodemographie/issues">github.com</a>
+        </td>
+        <td>
+als Issue im           <a href="https://github.com/medizininformatik-initiative/kerndatensatz-soziodemographie/issues">GitHub-Repository dieses Moduls</a>
+, mit Angabe der betroffenen Seite und Sprachversion, oder
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/translationinfo.html">web</a>
+        </td>
+        <td>
+          <a href="https://mii.zulipchat.com/#narrow/channel/430086-MII-Kerndatensatz">mii.zulipchat.com</a>
+        </td>
+        <td>
+auf           <a href="https://chat.fhir.org/#narrow/stream/179307-german.2Fmi-initiative">chat.fhir.org</a>
+ im Stream 'german/mi-initiative' oder auf           <a href="https://mii.zulipchat.com/#narrow/channel/430086-MII-Kerndatensatz">mii.zulipchat.com</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest">github.com</a>
+        </td>
+        <td>
+          <code>validator_cli.jar</code>
+ aus den
+          <a rel="noopener" href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest" target="_blank">HL7-FHIR-Core-Releases</a>
+
+herunterladen (Java 11 oder neuer), dann:
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/mii-fhir-validator/">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Dokumentation:
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/mii-fhir-validator/" target="_blank">der Leitfaden des Validators</a>
+
+sowie seine
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">Seite in der Data-Node-Dokumentation</a>
+.
+Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
+          <code>IG_PARAMS</code>
+ gesetzt - dort           <code>-ig de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot</code>
+ ergänzen oder
+auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Dokumentation:
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/mii-fhir-validator/" target="_blank">der Leitfaden des Validators</a>
+
+sowie seine
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">Seite in der Data-Node-Dokumentation</a>
+.
+Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
+          <code>IG_PARAMS</code>
+ gesetzt - dort           <code>-ig de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot</code>
+ ergänzen oder
+auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/mii-fhir-validator/releases">github.com</a>
+        </td>
+        <td>
+          <strong>Seine Schnittstelle ist nicht die aus Weg C.</strong>
+ Er beantwortet
+          <code>POST /validateResource</code>
+ mit der Ressource als Rumpf, den Optionen
+als Query-Parametern und einem           <code>OperationOutcome</code>
+ als Ergebnis. Er
+passt damit in eine Pipeline oder ein Skript, kann die Live-Box unten aber
+nicht bedienen - eine Browser-Seite benötigt           <code>POST /validate</code>
+ des
+Wrappers. Er erscheint zudem bislang als Vorabversion
+          <a rel="noopener" href="https://github.com/medizininformatik-initiative/mii-fhir-validator/releases" target="_blank">
+(derzeit <code>0.0.1-alpha</code>)
+          </a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="de/version-history.html">web</a>
         </td>
         <td>
@@ -1089,7 +1262,7 @@ Conformance<b class="caret"> </b>          </a>
 .  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Generated           <span title="Fri, Nov 6, 2026 08:43+0000">2026-11-06</span>
+          Generated           <span title="Mon, Nov 30, 2026 22:37+0000">2026-11-30</span>
 
                     <br/>
 
@@ -1115,10 +1288,23 @@ Conformance<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/" target="_blank">medizininformatik-initiative.de</a>
@@ -1166,12 +1352,26 @@ Conformance<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -1223,12 +1423,26 @@ Conformance<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -1280,12 +1494,26 @@ Conformance<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -1491,6 +1719,112 @@ by the DIMP configuration, not by this guide.
       </tr>
       <tr>
         <td>
+          <a href="en/translationinfo.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/kerndatensatz-soziodemographie/issues">github.com</a>
+        </td>
+        <td>
+as an issue in the           <a href="https://github.com/medizininformatik-initiative/kerndatensatz-soziodemographie/issues">GitHub repository of this module</a>
+, naming the affected page and language version, or
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/translationinfo.html">web</a>
+        </td>
+        <td>
+          <a href="https://mii.zulipchat.com/#narrow/channel/430086-MII-Kerndatensatz">mii.zulipchat.com</a>
+        </td>
+        <td>
+on           <a href="https://chat.fhir.org/#narrow/stream/179307-german.2Fmi-initiative">chat.fhir.org</a>
+ in the stream 'german/mi-initiative' or on           <a href="https://mii.zulipchat.com/#narrow/channel/430086-MII-Kerndatensatz">mii.zulipchat.com</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest">github.com</a>
+        </td>
+        <td>
+Download           <code>validator_cli.jar</code>
+ from the
+          <a rel="noopener" href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest" target="_blank">HL7 FHIR core releases</a>
+
+(Java 11 or newer), then:
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/mii-fhir-validator/">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Documentation:
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/mii-fhir-validator/" target="_blank">the validator's own guide</a>
+
+and its
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">page in the data-node documentation</a>
+.
+Which guides it loads is fixed when the container starts, through
+          <code>IG_PARAMS</code>
+ - add           <code>-ig de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot</code>
+, or point it at a
+package file for a version that is not on the registry.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Documentation:
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/mii-fhir-validator/" target="_blank">the validator's own guide</a>
+
+and its
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">page in the data-node documentation</a>
+.
+Which guides it loads is fixed when the container starts, through
+          <code>IG_PARAMS</code>
+ - add           <code>-ig de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot</code>
+, or point it at a
+package file for a version that is not on the registry.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/mii-fhir-validator/releases">github.com</a>
+        </td>
+        <td>
+          <strong>Its interface is not the one route C describes.</strong>
+ It answers
+          <code>POST /validateResource</code>
+ with the bare resource as the body, the
+options as query parameters, and an           <code>OperationOutcome</code>
+ as the
+result. So it fits a pipeline or a script, and it cannot serve the live box
+below - a browser page needs the wrapper's           <code>POST /validate</code>
+. Note
+also that it is published as a pre-release
+          <a rel="noopener" href="https://github.com/medizininformatik-initiative/mii-fhir-validator/releases" target="_blank">
+(<code>0.0.1-alpha</code> at the time of writing)
+          </a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="en/version-history.html">web</a>
         </td>
         <td>
@@ -1508,6 +1842,12 @@ after the merge.
     </table>
     <h2>Internal Images</h2>
     <table class="grid">
+      <tr>
+        <td>
+sdd-uml-en.png          <br/>
+          <img src="sdd-uml-en.png" alt="sdd-uml-en.png" width="600px" height="auto"/>
+        </td>
+      </tr>
       <tr>
         <td>
 sdd-uml.png          <br/>

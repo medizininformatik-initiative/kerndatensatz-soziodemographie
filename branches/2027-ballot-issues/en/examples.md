@@ -15,28 +15,29 @@ This Implementation Guide includes example instances for all profiles. The examp
 
 * [MII EXA SDD Datenerhebung](Observation-mii-exa-sdd-datenerhebung.md) - Grouping observation that references all individual sociodemographic observations of a patient
 
-**Extended Origin**
+**Family Origins**
 
 * [MII EXA SDD Geburtsland Mutter](Observation-mii-exa-sdd-geburtsland-mutter.md) - Country of birth of the patient's mother
 * [MII EXA SDD Geburtsland Vater](Observation-mii-exa-sdd-geburtsland-vater.md) - Country of birth of the patient's father
 
-**Life Situation**
+**Living Situation**
 
 * [MII EXA SDD Betreuungssituation](Observation-mii-exa-sdd-betreuungssituation.md) - Current care/support situation
 * [MII EXA SDD Haushaltsgroesse](Observation-mii-exa-sdd-haushaltsgroesse.md) - Number of persons permanently living in the person's household
-* [MII EXA SDD Partnerschaft](Observation-mii-exa-sdd-partnerschaft.md) - Current partnership of the person
-* [MII EXA SDD Schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md) - Presence of a severe disability certificate (Schwerbehindertenausweis) with degree of disability and markers (Merkzeichen)
-* [MII EXA SDD Vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.md) - Existence of at least one trusted contact person
+* [MII EXA SDD Partnerschaft](Observation-mii-exa-sdd-partnerschaft.md) - Current partnership with a person from the same household
+* [MII EXA SDD Partnerschaft (keine Angabe)](Observation-mii-exa-sdd-partnerschaft-keine-angabe.md) - Partnership not stated: the respondent declined to answer (dataAbsentReason instead of a value)
+* [MII EXA SDD Schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md) - Presence of a time-limited severe disability pass (Schwerbehindertenausweis) with degree of disability, code (Merkzeichen) and period of validity
+* [MII EXA SDD Schwerbehindertenausweis (unbefristet)](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.md) - Presence of a severe disability pass with unlimited validity: the period of validity has a start but no end
+* [MII EXA SDD Vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.md) - At least one trusted person is present
 
 **Socioeconomic Factors**
 
-* [MII EXA SDD Soziooekonomische Faktoren](Observation-mii-exa-sdd-soziooekonomische-faktoren.md) - Generic observation of a socioeconomic factor
 * [MII EXA SDD Ausbildung](Observation-mii-exa-sdd-ausbildung.md) - Highest vocational qualification
-* [MII EXA SDD Berufliche Stellung](Observation-mii-exa-sdd-berufliche-stellung.md) - Occupational position in the main employment
-* [MII EXA SDD Beschäftigungsstatus](Observation-mii-exa-sdd-beschaeftigungsstatus.md) - Current main activity
-* [MII EXA SDD Einkommen](Observation-mii-exa-sdd-einkommen.md) - Average monthly net household income
+* [MII EXA SDD Berufliche Stellung](Observation-mii-exa-sdd-berufliche-stellung.md) - Occupational position in the main employment, i.e. the role within the current or former employment
+* [MII EXA SDD Beschäftigungsstatus](Observation-mii-exa-sdd-beschaeftigungsstatus.md) - Current main activity, i.e. whether and to what extent the person currently works
+* [MII EXA SDD Monatliches Einkommen](Observation-mii-exa-sdd-monatliches-einkommen.md) - Average monthly net household income
 * [MII EXA SDD Schulabschluss](Observation-mii-exa-sdd-schulabschluss.md) - Highest general school-leaving qualification
-* [MII EXA SDD Schuljahre](Observation-mii-exa-sdd-schuljahre.md) - Total number of years of school attendance
+* [MII EXA SDD Schuljahre](Observation-mii-exa-sdd-schuljahre.md) - Total number of years of attendance at a general education school
 
 -------
 

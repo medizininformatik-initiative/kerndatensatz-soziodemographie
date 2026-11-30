@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-06 | *Computable Name*:MII_PR_SDD_Ausbildung |
+| Draft as of 2026-11-30 | *Computable Name*:MII_PR_SDD_Ausbildung |
 
  
 Höchster beruflicher Ausbildungsabschluss 
@@ -42,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-ausbil
   "name" : "MII_PR_SDD_Ausbildung",
   "title" : "MII PR SDD Ausbildung",
   "status" : "draft",
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -111,7 +111,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-ausbil
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -134,6 +141,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-ausbil
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-ausbildung"
@@ -142,7 +150,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-ausbil
     {
       "id" : "Observation.value[x].text",
       "path" : "Observation.value[x].text",
-      "short" : "Freitext bei Code 8 (anderer beruflicher Abschluss)",
+      "short" : "Freitext bei Code H (anderer beruflicher Abschluss)",
       "mustSupport" : true
     }]
   }

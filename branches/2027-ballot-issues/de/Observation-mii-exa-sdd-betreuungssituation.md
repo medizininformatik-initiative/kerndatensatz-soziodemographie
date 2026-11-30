@@ -12,7 +12,9 @@
 
 -------
 
-Profil: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md)
+Language: de
+
+Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md)
 
 **status**: Final
 
@@ -20,7 +22,7 @@ Profil: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuun
 
 **code**: Betreuungssituation
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -37,6 +39,7 @@ Profil: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuun
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -53,7 +56,7 @@ Profil: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuun
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "305060004"
+      "code" : "224475003"
     }],
     "text" : "Betreuungssituation"
   },
@@ -64,7 +67,7 @@ Profil: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuun
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation",
-      "code" : "3",
+      "code" : "C",
       "display" : "Zeitweise Betreuung (z. B. ambulante Pflege)"
     }]
   }

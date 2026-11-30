@@ -12,7 +12,7 @@
 
 -------
 
-Profil: [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md)
+Profile: [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md)
 
 **status**: Final
 
@@ -20,7 +20,7 @@ Profil: [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensp
 
 **code**: Vertrauensperson vorhanden
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -53,7 +53,7 @@ Profil: [MII PR SDD Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensp
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "445091000124106"
+      "code" : "405076007"
     }],
     "text" : "Vertrauensperson vorhanden"
   },

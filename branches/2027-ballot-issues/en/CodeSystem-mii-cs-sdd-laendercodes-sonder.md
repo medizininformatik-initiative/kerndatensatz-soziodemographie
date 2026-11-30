@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-06 | *Computable Name*:MII_CS_SDD_Laendercodes_Sonder |
+| Draft as of 2026-11-30 | *Computable Name*:MII_CS_SDD_Laendercodes_Sonder |
 
  
 Sonderkonzepte für Ländercodes, die nicht in ISO 3166-1 alpha-2 enthalten sind: staatenlos und ungeklärte Staatsangehörigkeit. 
@@ -33,13 +33,14 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Laendercodes_Sonder",
   "title" : "MII CS SDD Laendercodes Sonder",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -74,11 +75,19 @@ This Code system is referenced in the definition of the following value sets:
   "count" : 2,
   "concept" : [{
     "code" : "ZZ",
-    "display" : "Staatenlos"
+    "display" : "Staatenlos",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Stateless"
+    }]
   },
   {
     "code" : "QU",
-    "display" : "Ungeklärte Staatsangehörigkeit"
+    "display" : "Ungeklärte Staatsangehörigkeit",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Undetermined nationality"
+    }]
   }]
 }
 

@@ -12,7 +12,7 @@
 
 -------
 
-Profil: [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
+Profile: [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
 
 **status**: Final
 
@@ -20,11 +20,11 @@ Profil: [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
 
 **code**: Anzahl Schuljahre
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
-**value**: 16 Jahre (Details: UCUM code1 = '1')
+**value**: 12 Jahre (Details: UCUM codea = 'a')
 
 
 
@@ -62,10 +62,10 @@ Profil: [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
   },
   "effectiveDateTime" : "2026-06-15",
   "valueQuantity" : {
-    "value" : 16,
+    "value" : 12,
     "unit" : "Jahre",
     "system" : "http://unitsofmeasure.org",
-    "code" : "1"
+    "code" : "a"
   }
 }
 

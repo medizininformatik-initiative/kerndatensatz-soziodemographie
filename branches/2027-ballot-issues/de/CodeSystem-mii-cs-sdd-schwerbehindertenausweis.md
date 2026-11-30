@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-06 | *Maschinenlesbarer Name*:MII_CS_SDD_Schwerbehindertenausweis |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_CS_SDD_Schwerbehindertenausweis |
 
  
 Code System für Schwerbehindertenausweis 
@@ -33,13 +33,14 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
   "version" : "2027.0.0-ballot",
   "name" : "MII_CS_SDD_Schwerbehindertenausweis",
   "title" : "MII CS SDD Schwerbehindertenausweis",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -71,22 +72,30 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   }],
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 4,
+  "count" : 3,
   "concept" : [{
     "code" : "gdb",
-    "display" : "Grad der Behinderung"
+    "display" : "Grad der Behinderung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "degree of disability"
+    }]
   },
   {
     "code" : "merkzeichen",
-    "display" : "Merkzeichen"
+    "display" : "Merkzeichen",
+    "designation" : [{
+      "language" : "en",
+      "value" : "code (Merkzeichen)"
+    }]
   },
   {
-    "code" : "gueltig-von",
-    "display" : "Gültigkeitszeitraum von"
-  },
-  {
-    "code" : "gueltig-bis",
-    "display" : "Gültigkeitszeitraum bis"
+    "code" : "gueltigkeitszeitraum",
+    "display" : "Gültigkeitszeitraum",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Period of validity"
+    }]
   }]
 }
 

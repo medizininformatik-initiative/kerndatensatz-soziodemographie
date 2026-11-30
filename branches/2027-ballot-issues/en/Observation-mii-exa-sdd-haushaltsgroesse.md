@@ -20,7 +20,7 @@ Profile: [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsg
 
 **code**: Haushaltsgröße
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 

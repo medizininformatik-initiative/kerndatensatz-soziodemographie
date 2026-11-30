@@ -5,7 +5,7 @@
 
 ## Anleitung
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Dieser Abschnitt bietet Hinweise für verschiedene Zielgruppen, die den Implementierungsleitfaden des MII-Kerndatensatz-Moduls Soziodemographische Daten einsetzen und nutzen.
 
@@ -108,7 +108,9 @@ Die [Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md) fasst die e
 | Sozioökonomische Faktoren | `soziooekonomischeFaktoren.ausbildung` | Ausbildung | [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md) | `ausbildung` |
 | Sozioökonomische Faktoren | `soziooekonomischeFaktoren.beschaeftigungsstatus` | Beschäftigungsstatus | [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md) | `beschaeftigungsstatus` |
 | Sozioökonomische Faktoren | `soziooekonomischeFaktoren.beruflicheStellung` | Berufliche Stellung | [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md) | `beruflichestellung` |
-| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.einkommen` | Einkommen | [MII PR SDD Einkommen](StructureDefinition-mii-pr-sdd-einkommen.md) | `einkommen` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.einkommen` | Einkommen | [MII PR SDD Monatliches Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md) | `einkommen` |
+
+Die Elemente `gueltigkeitszeitraumVon` und `gueltigkeitszeitraumBis` des logischen Modells (Gültigkeitszeitraum des Schwerbehindertenausweises) werden gemeinsam auf eine Component mit `valuePeriod.start` und `valuePeriod.end` abgebildet. Ein unbefristeter Ausweis hat einen `start`, aber kein `end`; gemäß der FHIR-Definition von Period bedeutet ein fehlendes `end`, dass der Zeitraum andauert. Gibt es ein Enddatum, das aber nicht bekannt ist, trägt `end` die Extension `data-absent-reason` mit dem Code `unknown`, damit es nicht als unbefristet gelesen wird.
 
 Die Sektionen **Person** (Postleitzahl, Erstsprache, Geburtsland, Staatsangehörigkeit) und **Intensivmedizin** (Größe, Gewicht) des logischen Modells werden nicht durch Profile dieses Moduls abgebildet und daher nicht über `hasMember` referenziert. Sie werden durch das KDS-Modul Person bzw. das KDS-Modul Intensivmedizin abgedeckt (siehe [Anleitung für Implementierende](implementer-guidance.md)).
 

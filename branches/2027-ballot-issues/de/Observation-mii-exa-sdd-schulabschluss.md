@@ -12,7 +12,9 @@
 
 -------
 
-Profil: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md)
+Language: de
+
+Profile: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md)
 
 **status**: Final
 
@@ -20,7 +22,7 @@ Profil: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschlus
 
 **code**: Höchster allgemeinbildender Schulabschluss
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -37,6 +39,7 @@ Profil: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschlus
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schulabschluss"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -64,7 +67,7 @@ Profil: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschlus
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss",
-      "code" : "8",
+      "code" : "H",
       "display" : "Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre"
     }]
   }

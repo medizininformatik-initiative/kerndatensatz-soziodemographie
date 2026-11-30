@@ -45,7 +45,7 @@
     "status" : "draft",
     "name" : "MII_VS_SDD_Berufliche_Stellung_Lang",
     "title" : "MII VS SDD Berufliche Stellung (Langversion)",
-    "description" : "Value Set für Berufliche Stellung (Langversion)",
+    "description" : "Value Set für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-lang"],
     "uses" : {
     },
@@ -57,7 +57,7 @@
     "status" : "draft",
     "name" : "MII_VS_SDD_Berufliche_Stellung_Minimal",
     "title" : "MII VS SDD Berufliche Stellung (Minimalversion)",
-    "description" : "Value Set für Berufliche Stellung (Minimalversion)",
+    "description" : "Value Set für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-minimal"],
     "uses" : {
     },
@@ -69,7 +69,7 @@
     "status" : "draft",
     "name" : "MII_VS_SDD_Beschaeftigungsstatus_Lang",
     "title" : "MII VS SDD Beschaeftigungsstatus (Langversion)",
-    "description" : "Value Set für Beschäftigungsstatus (Langversion)",
+    "description" : "Value Set für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang"],
     "uses" : {
     },
@@ -81,7 +81,7 @@
     "status" : "draft",
     "name" : "MII_VS_SDD_Beschaeftigungsstatus_Minimal",
     "title" : "MII VS SDD Beschaeftigungsstatus (Minimalversion)",
-    "description" : "Value Set für Beschäftigungsstatus (Minimalversion)",
+    "description" : "Value Set für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal"],
     "uses" : {
     },
@@ -98,18 +98,6 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-sdd-betreuungssituation.html" : "MII PR SDD Betreuungssituation"
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-einkommen",
-    "version" : "2027.0.0-ballot",
-    "status" : "draft",
-    "name" : "MII_VS_SDD_Einkommen",
-    "title" : "MII VS SDD Einkommen",
-    "description" : "Value Set für Einkommen",
-    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-einkommen"],
-    "uses" : {
-    },
-    "StructureDefinition-mii-pr-sdd-einkommen.html" : "MII PR SDD Einkommen"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-erhebungsmethode",
@@ -134,8 +122,8 @@
     "urn:iso:std:iso:3166"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-sdd-geburtsland-vater.html" : "MII PR SDD Geburtsland Vater",
-    "StructureDefinition-mii-pr-sdd-geburtsland-mutter.html" : "MII PR SDD Geburtsland Mutter"
+    "StructureDefinition-mii-pr-sdd-geburtsland-mutter.html" : "MII PR SDD Geburtsland Mutter",
+    "StructureDefinition-mii-pr-sdd-geburtsland-vater.html" : "MII PR SDD Geburtsland Vater"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-merkzeichen",
@@ -148,6 +136,18 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html" : "MII PR SDD Schwerbehindertenausweis"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-monatliches-einkommen",
+    "version" : "2027.0.0-ballot",
+    "status" : "draft",
+    "name" : "MII_VS_SDD_Monatliches_Einkommen",
+    "title" : "MII VS SDD Monatliches Einkommen",
+    "description" : "Value Set für monatliches Einkommen",
+    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-sdd-monatliches-einkommen.html" : "MII PR SDD Monatliches Einkommen"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-schulabschluss",

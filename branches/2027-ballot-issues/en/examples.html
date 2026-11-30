@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -67,8 +68,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"7"}
-    h3,h4,h5,h6{--heading-prefix:"7"}</style>
+    <style type="text/css">h2{--heading-prefix:"9"}
+    h3,h4,h5,h6{--heading-prefix:"9"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -229,6 +230,8 @@
       <li><a href="artifacts.html">Artifacts Summary</a></li>
       <li><a href="profiles.html">Profiles</a></li>
       <li><a href="terminology.html">Terminology</a></li>
+      <li><a href="codesystems.html">Code Systems</a></li>
+      <li><a href="valuesets.html">Value Sets</a></li>
       <li><a href="capability-statements.html">Capability Statements</a></li>
       <!-- OPTIONAL (0..1) — see docs/optional-pages.md -->
       <!-- <li><a href="search-parameters.html">Search Parameters (optional)</a></li> -->
@@ -245,12 +248,14 @@
     <a data-toggle="dropdown" href="version-history.html" class="dropdown-toggle">Metadata<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="version-history.html">Versioning</a></li>
+      <li><a href="translationinfo.html">Translation Information</a></li>
     </ul>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
 
               
+
 
 
 
@@ -267,6 +272,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -334,33 +340,34 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="Observation-mii-exa-sdd-datenerhebung.html">MII EXA SDD Datenerhebung</a> - Grouping observation that references all individual sociodemographic observations of a patient</li>
 </ul>
 
-<p><strong>Extended Origin</strong></p>
+<p><strong>Family Origins</strong></p>
 
 <ul>
   <li><a href="Observation-mii-exa-sdd-geburtsland-mutter.html">MII EXA SDD Geburtsland Mutter</a> - Country of birth of the patient's mother</li>
   <li><a href="Observation-mii-exa-sdd-geburtsland-vater.html">MII EXA SDD Geburtsland Vater</a> - Country of birth of the patient's father</li>
 </ul>
 
-<p><strong>Life Situation</strong></p>
+<p><strong>Living Situation</strong></p>
 
 <ul>
   <li><a href="Observation-mii-exa-sdd-betreuungssituation.html">MII EXA SDD Betreuungssituation</a> - Current care/support situation</li>
   <li><a href="Observation-mii-exa-sdd-haushaltsgroesse.html">MII EXA SDD Haushaltsgroesse</a> - Number of persons permanently living in the person's household</li>
-  <li><a href="Observation-mii-exa-sdd-partnerschaft.html">MII EXA SDD Partnerschaft</a> - Current partnership of the person</li>
-  <li><a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">MII EXA SDD Schwerbehindertenausweis</a> - Presence of a severe disability certificate (Schwerbehindertenausweis) with degree of disability and markers (Merkzeichen)</li>
-  <li><a href="Observation-mii-exa-sdd-vertrauensperson.html">MII EXA SDD Vertrauensperson</a> - Existence of at least one trusted contact person</li>
+  <li><a href="Observation-mii-exa-sdd-partnerschaft.html">MII EXA SDD Partnerschaft</a> - Current partnership with a person from the same household</li>
+  <li><a href="Observation-mii-exa-sdd-partnerschaft-keine-angabe.html">MII EXA SDD Partnerschaft (keine Angabe)</a> - Partnership not stated: the respondent declined to answer (dataAbsentReason instead of a value)</li>
+  <li><a href="Observation-mii-exa-sdd-schwerbehindertenausweis.html">MII EXA SDD Schwerbehindertenausweis</a> - Presence of a time-limited severe disability pass (Schwerbehindertenausweis) with degree of disability, code (Merkzeichen) and period of validity</li>
+  <li><a href="Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html">MII EXA SDD Schwerbehindertenausweis (unbefristet)</a> - Presence of a severe disability pass with unlimited validity: the period of validity has a start but no end</li>
+  <li><a href="Observation-mii-exa-sdd-vertrauensperson.html">MII EXA SDD Vertrauensperson</a> - At least one trusted person is present</li>
 </ul>
 
 <p><strong>Socioeconomic Factors</strong></p>
 
 <ul>
-  <li><a href="Observation-mii-exa-sdd-soziooekonomische-faktoren.html">MII EXA SDD Soziooekonomische Faktoren</a> - Generic observation of a socioeconomic factor</li>
   <li><a href="Observation-mii-exa-sdd-ausbildung.html">MII EXA SDD Ausbildung</a> - Highest vocational qualification</li>
-  <li><a href="Observation-mii-exa-sdd-berufliche-stellung.html">MII EXA SDD Berufliche Stellung</a> - Occupational position in the main employment</li>
-  <li><a href="Observation-mii-exa-sdd-beschaeftigungsstatus.html">MII EXA SDD Beschäftigungsstatus</a> - Current main activity</li>
-  <li><a href="Observation-mii-exa-sdd-einkommen.html">MII EXA SDD Einkommen</a> - Average monthly net household income</li>
+  <li><a href="Observation-mii-exa-sdd-berufliche-stellung.html">MII EXA SDD Berufliche Stellung</a> - Occupational position in the main employment, i.e. the role within the current or former employment</li>
+  <li><a href="Observation-mii-exa-sdd-beschaeftigungsstatus.html">MII EXA SDD Beschäftigungsstatus</a> - Current main activity, i.e. whether and to what extent the person currently works</li>
+  <li><a href="Observation-mii-exa-sdd-monatliches-einkommen.html">MII EXA SDD Monatliches Einkommen</a> - Average monthly net household income</li>
   <li><a href="Observation-mii-exa-sdd-schulabschluss.html">MII EXA SDD Schulabschluss</a> - Highest general school-leaving qualification</li>
-  <li><a href="Observation-mii-exa-sdd-schuljahre.html">MII EXA SDD Schuljahre</a> - Total number of years of school attendance</li>
+  <li><a href="Observation-mii-exa-sdd-schuljahre.html">MII EXA SDD Schuljahre</a> - Total number of years of attendance at a general education school</li>
 </ul>
 
 <hr />
@@ -399,7 +406,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Nov 6, 2026 08:43+0000">2026-11-06</span>
+          Generated <span title="Mon, Nov 30, 2026 22:37+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -422,10 +429,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

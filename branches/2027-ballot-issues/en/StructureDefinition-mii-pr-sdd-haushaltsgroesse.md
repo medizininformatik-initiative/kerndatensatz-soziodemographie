@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-06 | *Computable Name*:MII_PR_SDD_Haushaltsgroesse |
+| Draft as of 2026-11-30 | *Computable Name*:MII_PR_SDD_Haushaltsgroesse |
 
  
 Anzahl der Personen, die ständig im Haushalt der Person leben. 
@@ -42,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-hausha
   "name" : "MII_PR_SDD_Haushaltsgroesse",
   "title" : "MII PR SDD Haushaltsgroesse",
   "status" : "draft",
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -111,7 +111,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-hausha
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -158,10 +165,23 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-hausha
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
       "short" : "Anzahl der Personen im Haushalt",
-      "min" : 1,
       "type" : [{
         "code" : "Quantity"
       }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x].system",
+      "path" : "Observation.value[x].system",
+      "min" : 1,
+      "patternUri" : "http://unitsofmeasure.org",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x].code",
+      "path" : "Observation.value[x].code",
+      "min" : 1,
+      "patternCode" : "1",
       "mustSupport" : true
     }]
   }

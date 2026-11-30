@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-berufliche-stellung-minimal | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-06 | *Computable Name*:MII_VS_SDD_Berufliche_Stellung_Minimal |
+| Draft as of 2026-11-30 | *Computable Name*:MII_VS_SDD_Berufliche_Stellung_Minimal |
 
  
-Value Set für Berufliche Stellung (Minimalversion) 
+Value Set für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten. 
 
  **References** 
 
@@ -45,7 +45,7 @@ Value Set für Berufliche Stellung (Minimalversion)
   "title" : "MII VS SDD Berufliche Stellung (Minimalversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-06T08:43:32+00:00",
+  "date" : "2026-11-30T22:37:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -67,7 +67,7 @@ Value Set für Berufliche Stellung (Minimalversion)
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Value Set für Berufliche Stellung (Minimalversion)",
+  "description" : "Value Set für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

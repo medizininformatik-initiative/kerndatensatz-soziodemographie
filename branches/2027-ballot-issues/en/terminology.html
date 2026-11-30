@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -229,6 +230,8 @@
       <li><a href="artifacts.html">Artifacts Summary</a></li>
       <li><a href="profiles.html">Profiles</a></li>
       <li><a href="terminology.html">Terminology</a></li>
+      <li><a href="codesystems.html">Code Systems</a></li>
+      <li><a href="valuesets.html">Value Sets</a></li>
       <li><a href="capability-statements.html">Capability Statements</a></li>
       <!-- OPTIONAL (0..1) — see docs/optional-pages.md -->
       <!-- <li><a href="search-parameters.html">Search Parameters (optional)</a></li> -->
@@ -245,12 +248,14 @@
     <a data-toggle="dropdown" href="version-history.html" class="dropdown-toggle">Metadata<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="version-history.html">Versioning</a></li>
+      <li><a href="translationinfo.html">Translation Information</a></li>
     </ul>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
 
               
+
 
 
 
@@ -267,6 +272,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -322,9 +328,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>The codings of the module are predominantly based on the GESIS Demographic Standards 2024. Individual codings were simplified for use in everyday clinical practice; further codings were developed by the working group for the Sociodemographic Data module.</p>
 
-<p>Country information for country of birth and nationality is to be represented using ISO 3166-1 Alpha-2. First language is to be coded using ISO 639.</p>
+<p>Country information for country of birth and citizenship is to be represented using ISO 3166-1 Alpha-2. First language is to be coded using ISO 639.</p>
 
-<p>The coding of the markers (Merkzeichen) on the severe disability certificate (Schwerbehindertenausweis) is based on the relevant provisions of the Severe Disability Certificate Ordinance (Schwerbehindertenausweisverordnung).</p>
+<p>The coding of the code (Merkzeichen) on the severe disability pass (Schwerbehindertenausweis) is based on the relevant provisions of the Severe Disability Certificate Ordinance (Schwerbehindertenausweisverordnung).</p>
 
 <table>
   <thead>
@@ -392,7 +398,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     </tr>
     <tr>
       <td>Partnerschaft</td>
-      <td>AG KDS-Modul Soziodemographische Daten</td>
+      <td>Demographische Standards 2024</td>
     </tr>
     <tr>
       <td>Vertrauensperson</td>
@@ -413,7 +419,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<p>For the characteristics educational attainment, vocational training, employment status, and occupational position, collection variants of differing levels of detail are provided. The long versions allow for a more differentiated evaluation, while the minimal versions allow for a lower documentation burden in everyday clinical practice. A minimal-version entry must not automatically be converted into a specific category of the long version if the information required to do so is not available.</p>
+<p>For the characteristics education, vocational qualification, employment status, and occupational position, collection variants of differing levels of detail are provided. The long versions allow for a more differentiated evaluation, while the minimal versions allow for a lower documentation burden in everyday clinical practice. A minimal-version entry must not automatically be converted into a specific category of the long version if the information required to do so is not available.</p>
 
 
 
@@ -439,7 +445,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Nov 6, 2026 08:43+0000">2026-11-06</span>
+          Generated <span title="Mon, Nov 30, 2026 22:37+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -462,10 +468,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

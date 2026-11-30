@@ -12,7 +12,7 @@
 
 -------
 
-Profil: [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md)
+Profile: [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md)
 
 **status**: Final
 
@@ -20,7 +20,7 @@ Profil: [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtslan
 
 **code**: Geburtsland des Vaters
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
