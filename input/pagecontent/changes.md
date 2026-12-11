@@ -22,6 +22,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
   * Vertrauensperson: SNOMED CT 445091000124106 → 405076007 |Social support status|
 * `value[x]` is now 0..1 in all Lebenssituation and Sozioökonomische Faktoren profiles and is restricted to one data type each; instead of a value, `dataAbsentReason` can be given (invariant dar-1), in line with obs-6.
 * MII PR SDD Soziooekonomische Faktoren is now an abstract base profile like MII PR SDD Lebenssituation; both descriptions explain their purpose.
+* MII PR SDD Geburtsland Mutter and MII PR SDD Geburtsland Vater now derive from the new abstract base profile MII PR SDD Erweiterte Herkunft, like the Lebenssituation and Sozioökonomische Faktoren profiles: `valueCodeableConcept` is now Must Support and 0..1, `dataAbsentReason` can be given instead (invariant dar-1), and `component` and `hasMember` are no longer allowed.
 * MII PR SDD Haushaltsgroesse: additional SNOMED CT coding 224525003 |Number in household|; `valueQuantity` has the fixed UCUM code `1`.
 * Descriptions sharpened: Schuljahre now counts only years at a general education school; Partnerschaft refers to a partner from the same household; Vertrauensperson asks whether a trusted person exists; Beschäftigungsstatus and Berufliche Stellung are clearly separated; Berufliche Stellung and Beschäftigungsstatus explain the long and minimal version and their sources.
 * All CodeSystems of the module are declared as German (`language = de`) and have English designations for every code.
