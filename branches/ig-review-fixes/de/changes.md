@@ -59,6 +59,7 @@ Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des M
  
 * `value[x]` ist in allen Profilen der Lebenssituation und der Sozioökonomischen Faktoren jetzt 0..1 und auf jeweils einen Datentyp eingeschränkt; statt eines Werts kann `dataAbsentReason` angegeben werden (Invariante dar-1), passend zu obs-6.
 * MII PR SDD Soziooekonomische Faktoren ist jetzt wie MII PR SDD Lebenssituation ein abstraktes Basisprofil; beide Beschreibungen erklären ihren Zweck.
+* MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater erben jetzt wie die Profile der Lebenssituation und der Sozioökonomischen Faktoren von einem abstrakten Basisprofil, dem neuen MII PR SDD Erweiterte Herkunft: `valueCodeableConcept` ist jetzt Must Support und 0..1, statt eines Werts kann `dataAbsentReason` angegeben werden (Invariante dar-1), und `component` sowie `hasMember` sind nicht mehr zulässig.
 *  
 
 | | | |

@@ -400,6 +400,7 @@ versioning scheme described on the <a href="version-history.html">Versioning</a>
   </li>
   <li><code class="language-plaintext highlighter-rouge">value[x]</code> is now 0..1 in all Lebenssituation and Sozioökonomische Faktoren profiles and is restricted to one data type each; instead of a value, <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> can be given (invariant dar-1), in line with obs-6.</li>
   <li>MII PR SDD Soziooekonomische Faktoren is now an abstract base profile like MII PR SDD Lebenssituation; both descriptions explain their purpose.</li>
+  <li>MII PR SDD Geburtsland Mutter and MII PR SDD Geburtsland Vater now derive from the new abstract base profile MII PR SDD Erweiterte Herkunft, like the Lebenssituation and Sozioökonomische Faktoren profiles: <code class="language-plaintext highlighter-rouge">valueCodeableConcept</code> is now Must Support and 0..1, <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> can be given instead (invariant dar-1), and <code class="language-plaintext highlighter-rouge">component</code> and <code class="language-plaintext highlighter-rouge">hasMember</code> are no longer allowed.</li>
   <li>
     <table>
       <tbody>
@@ -480,7 +481,7 @@ versioning scheme described on the <a href="version-history.html">Versioning</a>
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Dec 11, 2026 16:00+0000">2026-12-11</span>
+          Generated <span title="Fri, Dec 11, 2026 16:08+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

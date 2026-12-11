@@ -57,6 +57,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
  
 * `value[x]` is now 0..1 in all Lebenssituation and Sozioökonomische Faktoren profiles and is restricted to one data type each; instead of a value, `dataAbsentReason` can be given (invariant dar-1), in line with obs-6.
 * MII PR SDD Soziooekonomische Faktoren is now an abstract base profile like MII PR SDD Lebenssituation; both descriptions explain their purpose.
+* MII PR SDD Geburtsland Mutter and MII PR SDD Geburtsland Vater now derive from the new abstract base profile MII PR SDD Erweiterte Herkunft, like the Lebenssituation and Sozioökonomische Faktoren profiles: `valueCodeableConcept` is now Must Support and 0..1, `dataAbsentReason` can be given instead (invariant dar-1), and `component` and `hasMember` are no longer allowed.
 *  
 
 | | | |

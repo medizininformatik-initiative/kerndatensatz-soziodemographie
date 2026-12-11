@@ -27,6 +27,10 @@
         "title": "MII PR SDD Datenerhebung"
       },
       {
+        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-erweiterte-herkunft",
+        "title": "MII PR SDD Erweiterte Herkunft"
+      },
+      {
         "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter",
         "title": "MII PR SDD Geburtsland Mutter"
       },

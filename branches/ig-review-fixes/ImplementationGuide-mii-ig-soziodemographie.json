@@ -1242,6 +1242,18 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource:abstract"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-sdd-erweiterte-herkunft"
+      },
+      "name" : "MII PR SDD Erweiterte Herkunft",
+      "description" : "Abstraktes Basisprofil für die Merkmale der erweiterten Herkunft. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubter Datentyp für value[x] sowie dataAbsentReason. Die Profile Geburtsland Mutter und Geburtsland Vater erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
       }],
       "reference" : {
@@ -1260,7 +1272,7 @@
         "reference" : "StructureDefinition/mii-pr-sdd-geburtsland-vater"
       },
       "name" : "MII PR SDD Geburtsland Vater",
-      "description" : "Geburtsland des Vaters des Patienten",
+      "description" : "Geburtsland des Vaters",
       "exampleBoolean" : false
     },
     {

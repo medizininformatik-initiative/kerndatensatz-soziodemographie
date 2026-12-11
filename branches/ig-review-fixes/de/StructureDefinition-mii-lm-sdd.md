@@ -77,7 +77,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
   "name" : "MII_LM_SDD",
   "title" : "MII LM Soziodemographische Daten",
   "status" : "draft",
-  "date" : "2026-12-11T16:00:17+00:00",
+  "date" : "2026-12-11T16:08:38+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

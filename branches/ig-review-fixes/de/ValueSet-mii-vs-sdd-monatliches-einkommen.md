@@ -45,7 +45,7 @@ Value Set für monatliches Einkommen
   "title" : "MII VS SDD Monatliches Einkommen",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-11T16:00:17+00:00",
+  "date" : "2026-12-11T16:08:38+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

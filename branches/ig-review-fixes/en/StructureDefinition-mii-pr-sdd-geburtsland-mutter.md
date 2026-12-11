@@ -42,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-geburt
   "name" : "MII_PR_SDD_Geburtsland_Mutter",
   "title" : "MII PR SDD Geburtsland Mutter",
   "status" : "draft",
-  "date" : "2026-12-11T16:00:17+00:00",
+  "date" : "2026-12-11T16:08:38+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -106,61 +106,19 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-geburt
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
-  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Observation",
+  "baseDefinition" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-erweiterte-herkunft",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
-    },
-    {
-      "id" : "Observation.meta.profile",
-      "path" : "Observation.meta.profile",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.status",
-      "path" : "Observation.status",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category",
-      "path" : "Observation.category",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "pattern",
-          "path" : "$this"
-        }],
-        "rules" : "open"
-      },
-      "min" : 2,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category:social-history",
-      "path" : "Observation.category",
-      "sliceName" : "social-history",
-      "min" : 1,
-      "max" : "1",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code" : "social-history"
-        }]
-      }
-    },
-    {
-      "id" : "Observation.category:survey",
-      "path" : "Observation.category",
-      "sliceName" : "survey",
-      "min" : 1,
-      "max" : "1",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code" : "survey"
-        }]
-      }
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -178,31 +136,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-geburt
       "mustSupport" : true
     },
     {
-      "id" : "Observation.subject",
-      "path" : "Observation.subject",
-      "min" : 1,
-      "type" : [{
-        "code" : "Reference",
-        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Patient"]
-      }],
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.effective[x]",
-      "path" : "Observation.effective[x]",
-      "min" : 1,
-      "type" : [{
-        "code" : "dateTime"
-      }],
-      "mustSupport" : true
-    },
-    {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
       "comment" : "Das Geburtsland wird mit ISO 3166-1 alpha-2 (zzgl. Sonderkonzepten für staatenlos und ungeklärt) kodiert. Die am LOINC-Code hinterlegte Antwortliste (LL1067-9, normativ) wird nicht verwendet.",
-      "type" : [{
-        "code" : "CodeableConcept"
-      }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "extensible",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-laendercodes"

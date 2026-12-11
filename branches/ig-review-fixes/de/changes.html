@@ -382,6 +382,7 @@ beschreibt.</p>
   </li>
   <li><code class="language-plaintext highlighter-rouge">value[x]</code> ist in allen Profilen der Lebenssituation und der Sozioökonomischen Faktoren jetzt 0..1 und auf jeweils einen Datentyp eingeschränkt; statt eines Werts kann <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> angegeben werden (Invariante dar-1), passend zu obs-6.</li>
   <li>MII PR SDD Soziooekonomische Faktoren ist jetzt wie MII PR SDD Lebenssituation ein abstraktes Basisprofil; beide Beschreibungen erklären ihren Zweck.</li>
+  <li>MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater erben jetzt wie die Profile der Lebenssituation und der Sozioökonomischen Faktoren von einem abstrakten Basisprofil, dem neuen MII PR SDD Erweiterte Herkunft: <code class="language-plaintext highlighter-rouge">valueCodeableConcept</code> ist jetzt Must Support und 0..1, statt eines Werts kann <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> angegeben werden (Invariante dar-1), und <code class="language-plaintext highlighter-rouge">component</code> sowie <code class="language-plaintext highlighter-rouge">hasMember</code> sind nicht mehr zulässig.</li>
   <li>
     <table>
       <tbody>
@@ -461,7 +462,7 @@ beschreibt.</p>
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Fri, Dec 11, 2026 16:00+0000">2026-12-11</span>
+          Erstellt <span title="Fri, Dec 11, 2026 16:08+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

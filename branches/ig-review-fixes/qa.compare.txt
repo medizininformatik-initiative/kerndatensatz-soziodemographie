@@ -1,7 +1,7 @@
 MII_IG_Soziodemographie : Validation Results
 =========================================
 
-err = 1, warn = 233, info = 281
+err = 1, warn = 236, info = 282
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.soziodemographie#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
  Build Errors : 0 / 1 / 0
@@ -41,8 +41,9 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-beschaeftigungsstatus : 0 / 3 / 7
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-betreuungssituation : 0 / 3 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-datenerhebung : 0 / 4 / 6
- /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-mutter : 0 / 3 / 5
- /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-vater : 0 / 3 / 5
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-erweiterte-herkunft : 0 / 3 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-mutter : 0 / 3 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-vater : 0 / 3 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-haushaltsgroesse : 0 / 4 / 5
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-lebenssituation : 0 / 3 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-monatliches-einkommen : 0 / 3 / 4
@@ -499,9 +500,15 @@ WARNING: StructureDefinition/mii-pr-sdd-datenerhebung: StructureDefinition.snaps
 WARNING: StructureDefinition/mii-pr-sdd-datenerhebung: StructureDefinition.snapshot: The slice 'survey' on path 'Observation.category' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
 WARNING: StructureDefinition/mii-pr-sdd-datenerhebung: StructureDefinition.snapshot: The slice 'snomed' on path 'Observation.code.coding' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-datenerhebung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-erweiterte-herkunft.json ==
+WARNING: StructureDefinition/mii-pr-sdd-erweiterte-herkunft: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-erweiterte-herkunft: StructureDefinition.differential.element[3].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-erweiterte-herkunft: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+WARNING: StructureDefinition/mii-pr-sdd-erweiterte-herkunft: StructureDefinition.snapshot: The slice 'social-history' on path 'Observation.category' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
+WARNING: StructureDefinition/mii-pr-sdd-erweiterte-herkunft: StructureDefinition.snapshot: The slice 'survey' on path 'Observation.category' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-erweiterte-herkunft could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 == fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-mutter.json ==
 WARNING: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.differential.element[3].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 WARNING: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.snapshot: The slice 'social-history' on path 'Observation.category' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
@@ -509,7 +516,6 @@ WARNING: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-geburtsland-mutter could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 == fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-vater.json ==
 WARNING: StructureDefinition/mii-pr-sdd-geburtsland-vater: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-vater: StructureDefinition.differential.element[3].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-vater: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-vater: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 WARNING: StructureDefinition/mii-pr-sdd-geburtsland-vater: StructureDefinition.snapshot: The slice 'social-history' on path 'Observation.category' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true

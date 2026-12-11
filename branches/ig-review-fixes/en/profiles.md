@@ -13,8 +13,9 @@ The following profiles have been defined for this implementation guide.
 
 **Herkunft**
 
+* [MII PR SDD Erweiterte Herkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.md) - Abstract base profile: defines the requirements shared by all extended origin profiles below (categories, patient reference, time of collection, dataAbsentReason) in one place. It is not instantiated directly; instances always conform to one of the derived profiles.
 * [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md) - Geburtsland der Mutter
-* [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md) - Geburtsland des Vaters des Patienten
+* [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md) - Geburtsland des Vaters
 
 **Lebenssituation**
 
