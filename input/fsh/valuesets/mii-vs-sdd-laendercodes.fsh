@@ -8,7 +8,6 @@ Description: "ISO 3166-1 alpha-2 zzgl. Sonderkonzepte für staatenlos und ungekl
 * ^experimental = false
 * insert Publisher
 * insert PR_CS_VS_Version
-// * include codes from system urn:iso:std:iso:3166-2
-* include codes from valueset $iso3166-alpha2  // Terminolgie Server kann vermutlich das ValueSet auflösen, system könnte Probleme machen
+* include codes from valueset $iso3166-alpha2
 * include codes from system $mii-cs-sdd-laendercodes-sonder
 

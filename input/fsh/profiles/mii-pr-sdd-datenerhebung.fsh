@@ -63,9 +63,7 @@ Description: "Datenerhebung für SDD"
 * hasMember ^slicing.discriminator.path = "resolve()"
 * hasMember ^slicing.rules = #open
 * hasMember contains
-    // Herkunft
-    // geburtsland 0..1 MS and
-    // staatsangehoerigkeit 0..* MS and
+    // Erweiterte Herkunft
     geburtslandMutter 0..1 MS and
     geburtslandVater 0..1 MS and
     // Lebenssituation
@@ -74,7 +72,7 @@ Description: "Datenerhebung für SDD"
     haushaltsgroesse 0..1 MS and
     betreuungssituation 0..1 MS and
     schwerbehindertenausweis 0..1 MS and
-    // Soziodemographische Faktoren
+    // Sozioökonomische Faktoren
     ausbildung 0..1 MS and
     beschaeftigungsstatus 0..1 MS and
     einkommen 0..1 MS and
@@ -82,9 +80,7 @@ Description: "Datenerhebung für SDD"
     schulabschluss 0..1 MS and
     schuljahre 0..1 MS
 
-// Herkunft
-// * hasMember[geburtsland] only Reference(MII_PR_SDD_Geburtsland)
-// * hasMember[staatsangehoerigkeit] only Reference(MII_PR_SDD_Staatsangehoerigkeit)
+// Erweiterte Herkunft
 * hasMember[geburtslandMutter] only Reference(MII_PR_SDD_Geburtsland_Mutter)
 * hasMember[geburtslandVater] only Reference(MII_PR_SDD_Geburtsland_Vater)
 
@@ -95,7 +91,7 @@ Description: "Datenerhebung für SDD"
 * hasMember[betreuungssituation] only Reference(MII_PR_SDD_Betreuungssituation)
 * hasMember[schwerbehindertenausweis] only Reference(MII_PR_SDD_Schwerbehindertenausweis)
 
-// Soziodemographische Faktoren
+// Sozioökonomische Faktoren
 * hasMember[ausbildung] only Reference(MII_PR_SDD_Ausbildung)
 * hasMember[beschaeftigungsstatus] only Reference(MII_PR_SDD_Beschaeftigungsstatus)
 * hasMember[einkommen] only Reference(MII_PR_SDD_Monatliches_Einkommen)
