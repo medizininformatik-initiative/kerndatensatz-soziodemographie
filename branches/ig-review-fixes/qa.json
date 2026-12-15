@@ -7,8 +7,8 @@
   "status" : "draft",
   "package-id" : "de.medizininformatikinitiative.kerndatensatz.soziodemographie",
   "ig-ver" : "2027.0.0-ballot",
-  "date" : "Tue, 15 Dec, 2026 16:01:04 +0000",
-  "dateISO8601" : "2026-12-15T16:01:04+00:00",
+  "date" : "Tue, 15 Dec, 2026 16:07:35 +0000",
+  "dateISO8601" : "2026-12-15T16:07:35+00:00",
   "errs" : 1,
   "warnings" : 205,
   "hints" : 278,
@@ -17,5 +17,5 @@
   "suppressed-warnings" : 20,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 2174526624
+  "maxMemory" : 2110754600
 }

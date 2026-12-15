@@ -32,3 +32,12 @@ The coding of the code (Merkzeichen) on the severe disability pass (Schwerbehind
 
 For the characteristics education, vocational qualification, employment status, and occupational position, collection variants of differing levels of detail are provided. The long versions allow for a more differentiated evaluation, while the minimal versions allow for a lower documentation burden in everyday clinical practice. A minimal-version entry must not automatically be converted into a specific category of the long version if the information required to do so is not available.
 
+### Pinned code system versions
+
+The value sets of this module are expanded and validated against the following code system versions (expansion-parameters manifest, MII Terminology Version Policy):
+
+* Parameter: system-version
+  * Value: SNOMED CT[DE rel. null 0274]
+* Parameter: system-version
+  * Value: [Artifact Version Policy Codes v3.0.0](http://terminology.hl7.org/7.5.0/CodeSystem-artifact-version-policy-codes.html)
+

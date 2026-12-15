@@ -18,6 +18,7 @@ window.artifactsTableData = {
       ,"-term-valueset": "These define sets of codes used by systems conforming to this implementation guide."
       ,"-term-codesystem": "These define new code systems used by systems conforming to this implementation guide."
       ,"-ex-example": "These are example instances that show what data produced and consumed by systems conforming with this implementation guide might look like."
+      ,"-other": "These are resources that are used within this implementation guide that do not fit into one of the other categories."
     },
     "rows": [
       { "p":1, "gid":"-str-logicalmodel", "g":"Structures: Logical Models", "n":"MII LM Soziodemographische Daten", "i":"mii-lm-sdd", "t":"StructureDefinition", "u":"StructureDefinition-mii-lm-sdd.html", "r":"StructureDefinition/mii-lm-sdd", "d":"<p>MII LogicalModel Modul Soziodemographische Daten</p>" },
@@ -75,7 +76,8 @@ window.artifactsTableData = {
       { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"MII EXA SDD Schuljahre", "i":"mii-exa-sdd-schuljahre", "t":"Observation", "u":"Observation-mii-exa-sdd-schuljahre.html", "r":"Observation/mii-exa-sdd-schuljahre", "d":"<p>Beispiel: Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde.</p>" },
       { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"MII EXA SDD Schwerbehindertenausweis", "i":"mii-exa-sdd-schwerbehindertenausweis", "t":"Observation", "u":"Observation-mii-exa-sdd-schwerbehindertenausweis.html", "r":"Observation/mii-exa-sdd-schwerbehindertenausweis", "d":"<p>Beispiel: Vorliegen eines befristeten Schwerbehindertenausweises mit Grad der Behinderung, Merkzeichen und Gültigkeitszeitraum.</p>" },
       { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"MII EXA SDD Schwerbehindertenausweis (unbefristet)", "i":"mii-exa-sdd-schwerbehindertenausweis-unbefristet", "t":"Observation", "u":"Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html", "r":"Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet", "d":"<p>Beispiel: Vorliegen eines unbefristeten Schwerbehindertenausweises. Der Gültigkeitszeitraum hat nur einen Beginn; das fehlende Ende kennzeichnet die unbefristete Gültigkeit.</p>" },
-      { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"MII EXA SDD Vertrauensperson", "i":"mii-exa-sdd-vertrauensperson", "t":"Observation", "u":"Observation-mii-exa-sdd-vertrauensperson.html", "r":"Observation/mii-exa-sdd-vertrauensperson", "d":"<p>Beispiel: Mindestens eine Vertrauensperson ist vorhanden.</p>" }
+      { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"MII EXA SDD Vertrauensperson", "i":"mii-exa-sdd-vertrauensperson", "t":"Observation", "u":"Observation-mii-exa-sdd-vertrauensperson.html", "r":"Observation/mii-exa-sdd-vertrauensperson", "d":"<p>Beispiel: Mindestens eine Vertrauensperson ist vorhanden.</p>" },
+      { "p":7, "gid":"-other", "g":"Other", "n":"MII Param SDD Expansion Manifest", "i":"mii-param-soziodemographie-manifest", "t":"Parameters", "u":"Parameters-mii-param-soziodemographie-manifest.html", "r":"Parameters/mii-param-soziodemographie-manifest", "d":"<p>Expansion-parameters manifest of the module. It pins the code system versions (SNOMED CT German Edition 2026-11-15) that the value sets of this IG are expanded and validated against.</p>" }
     ]
   },
   "de": {
@@ -97,6 +99,7 @@ window.artifactsTableData = {
       ,"-term-valueset": "Diese definieren Wertemengen, die von Systemen verwendet werden, die mit dem Implementierungsleitfaden konform sind."
       ,"-term-codesystem": "Diese definieren neue CodeSysteme, die von Systemen verwendet werden, die mit diesem Implementierungsleitfaden konform sind."
       ,"-ex-example": "Dies sind Beispielinstanzen, die zeigen, wie Daten aussehen könnten, die von Systemen produziert und konsumiert werden, die mit diesem Implementierungsleitfaden konform sind."
+      ,"-other": "Dies sind Ressourcen, die in diesem Implementierungsleitfaden verwendet werden, die in keine der anderen Kategorien passen."
     },
     "rows": [
       { "p":1, "gid":"-str-logicalmodel", "g":"Strukturen: Logische Modelle", "n":"MII LM Soziodemographische Daten", "i":"mii-lm-sdd", "t":"StructureDefinition", "u":"StructureDefinition-mii-lm-sdd.html", "r":"StructureDefinition/mii-lm-sdd", "d":"<p>MII LogicalModel Modul Soziodemographische Daten</p>" },
@@ -154,7 +157,8 @@ window.artifactsTableData = {
       { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"MII EXA SDD Schuljahre", "i":"mii-exa-sdd-schuljahre", "t":"Observation", "u":"Observation-mii-exa-sdd-schuljahre.html", "r":"Observation/mii-exa-sdd-schuljahre", "d":"<p>Beispiel: Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde.</p>" },
       { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"MII EXA SDD Schwerbehindertenausweis", "i":"mii-exa-sdd-schwerbehindertenausweis", "t":"Observation", "u":"Observation-mii-exa-sdd-schwerbehindertenausweis.html", "r":"Observation/mii-exa-sdd-schwerbehindertenausweis", "d":"<p>Beispiel: Vorliegen eines befristeten Schwerbehindertenausweises mit Grad der Behinderung, Merkzeichen und Gültigkeitszeitraum.</p>" },
       { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"MII EXA SDD Schwerbehindertenausweis (unbefristet)", "i":"mii-exa-sdd-schwerbehindertenausweis-unbefristet", "t":"Observation", "u":"Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html", "r":"Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet", "d":"<p>Beispiel: Vorliegen eines unbefristeten Schwerbehindertenausweises. Der Gültigkeitszeitraum hat nur einen Beginn; das fehlende Ende kennzeichnet die unbefristete Gültigkeit.</p>" },
-      { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"MII EXA SDD Vertrauensperson", "i":"mii-exa-sdd-vertrauensperson", "t":"Observation", "u":"Observation-mii-exa-sdd-vertrauensperson.html", "r":"Observation/mii-exa-sdd-vertrauensperson", "d":"<p>Beispiel: Mindestens eine Vertrauensperson ist vorhanden.</p>" }
+      { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"MII EXA SDD Vertrauensperson", "i":"mii-exa-sdd-vertrauensperson", "t":"Observation", "u":"Observation-mii-exa-sdd-vertrauensperson.html", "r":"Observation/mii-exa-sdd-vertrauensperson", "d":"<p>Beispiel: Mindestens eine Vertrauensperson ist vorhanden.</p>" },
+      { "p":7, "gid":"-other", "g":"Sonstige", "n":"MII Param SDD Expansion Manifest", "i":"mii-param-soziodemographie-manifest", "t":"Parameters", "u":"Parameters-mii-param-soziodemographie-manifest.html", "r":"Parameters/mii-param-soziodemographie-manifest", "d":"<p>Expansion-parameters manifest of the module. It pins the code system versions (SNOMED CT German Edition 2026-11-15) that the value sets of this IG are expanded and validated against.</p>" }
     ]
   }
 };

@@ -34,3 +34,12 @@ Die Kodierung der Merkzeichen des Schwerbehindertenausweises orientiert sich an 
 
 Für die Merkmale Schulbildung, Ausbildung, Beschäftigungsstatus und berufliche Stellung sind unterschiedlich detaillierte Erhebungsvarianten vorgesehen. Die Langversionen ermöglichen eine differenziertere Auswertung, während die Minimalversionen eine geringere Dokumentationslast im klinischen Alltag ermöglichen. Eine Minimalangabe darf nicht automatisch in eine spezifische Kategorie der Langversion umgewandelt werden, wenn die erforderliche Information nicht vorliegt.
 
+### Festgelegte Versionen der Code-Systeme
+
+Die ValueSets dieses Moduls werden gegen die folgenden Versionen der Code-Systeme expandiert und validiert (Expansion-Manifest, MII Terminology Version Policy):
+
+* Parameter: system-version
+  * Value: SNOMED CT[DE rel. null 0274]
+* Parameter: system-version
+  * Value: [Artifact Version Policy Codes v3.0.0](http://terminology.hl7.org/7.5.0/CodeSystem-artifact-version-policy-codes.html)
+

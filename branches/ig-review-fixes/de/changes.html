@@ -334,6 +334,7 @@ beschreibt.</p>
   <li>MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).</li>
   <li>MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> mit <code class="language-plaintext highlighter-rouge">valuePeriod</code> statt zwei dateTime-Komponenten; die Codes <code class="language-plaintext highlighter-rouge">gueltig-von</code> und <code class="language-plaintext highlighter-rouge">gueltig-bis</code> wurden durch <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> ersetzt. Fehlt <code class="language-plaintext highlighter-rouge">end</code>, ist der Ausweis unbefristet.</li>
   <li>MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater sind jetzt direkt an ISO 3166-1 alpha-2 gebunden (http://hl7.org/fhir/ValueSet/iso3166-1-2, extensible), wie das Geburtsland im Person-Modul. Fehlende Angaben werden mit <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> angegeben; Staaten, die nicht mehr bestehen, können mit ISO 3166-3 kodiert werden.</li>
+  <li>SNOMED CT ist jetzt über das neue Expansion-Manifest <code class="language-plaintext highlighter-rouge">input/resources/Parameters-expansion-manifest.json</code> auf die German Edition 2026-11-15 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>) festgelegt, wie in Meta 2027.0.0 und den anderen Modulen (MII Terminology Version Policy, Zeile <code class="language-plaintext highlighter-rouge">v2027.*</code>). Bisher hat das Modul keine SNOMED-CT-Version festgelegt.</li>
   <li>CodeSystem Erhebungsmethode: Die Codes <code class="language-plaintext highlighter-rouge">fremdeinschätzung</code> und <code class="language-plaintext highlighter-rouge">medizinischeeinschätzung</code> werden jetzt ohne Umlaute als <code class="language-plaintext highlighter-rouge">fremdeinschaetzung</code> und <code class="language-plaintext highlighter-rouge">medizinischeeinschaetzung</code> geschrieben; der Code <code class="language-plaintext highlighter-rouge">selbstauskunft</code> heißt passend zu seinem Anzeigetext jetzt <code class="language-plaintext highlighter-rouge">selbstangabe</code>. Die Anzeigetexte sind unverändert.</li>
   <li><code class="language-plaintext highlighter-rouge">Observation.code</code> wurde in folgenden Profilen geändert:
     <ul>
@@ -487,7 +488,7 @@ beschreibt.</p>
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-15 16:01:00 +0000">
+  <span title="2026-12-15 16:07:00 +0000">
     2026-12-15
   </span>
 

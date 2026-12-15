@@ -3,25 +3,25 @@
 ## Pages
 
 * [Home](index.md)
-* [Datasets and Descriptions](datasets-and-descriptions.md)
 * [Examples](examples.md)
-* [](validate.md)
 * [Downloads](downloads.md)
-* [Translation Information](translationinfo.md)
-* [Code Systems](codesystems.md)
 * [Guidance for Implementers](implementer-guidance.md)
-* [Guidance for Researchers](researcher-guidance.md)
-* [Value Sets](valuesets.md)
 * [Terminology](terminology.md)
-* [Artifacts Summary](artifacts.md)
-* [Versioning](version-history.md)
 * [UML Diagrams](uml-diagrams.md)
-* [Profiles](profiles.md)
 * [Guidance](guidance.md)
-* [Changelog](changes.md)
-* [Logical Model](logical-models.md)
-* [Security and Privacy](security-and-privacy.md)
 * [Capability Statements](capability-statements.md)
+* [Security and Privacy](security-and-privacy.md)
+* [Code Systems](codesystems.md)
+* [Datasets and Descriptions](datasets-and-descriptions.md)
+* [Translation Information](translationinfo.md)
+* [Value Sets](valuesets.md)
+* [Profiles](profiles.md)
+* [Artifacts Summary](artifacts.md)
+* [Changelog](changes.md)
+* [](validate.md)
+* [Logical Model](logical-models.md)
+* [Versioning](version-history.md)
+* [Guidance for Researchers](researcher-guidance.md)
 
 ## Resources
 
@@ -79,6 +79,10 @@
 ### ImplementationGuides
 
 * [MII Implementation Guide Soziodemographische Daten](ImplementationGuide-mii-ig-soziodemographie.md)
+
+### Parameters
+
+* [mii-param-soziodemographie-manifest](Parameters-mii-param-soziodemographie-manifest.md)
 
 ### Examples
 
