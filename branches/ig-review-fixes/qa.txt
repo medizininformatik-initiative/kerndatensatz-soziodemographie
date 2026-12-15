@@ -1,9 +1,9 @@
 MII_IG_Soziodemographie : Validation Results
 =========================================
 
-err = 1, warn = 114, info = 278, broken links = 0
+err = 1, warn = 112, info = 278, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Tue Dec 15 16:20:17 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
+Generated Tue Dec 15 16:29:22 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
  Build Errors : 0 / 2 / 0
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-ausbildung : 0 / 4 / 19
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-lang : 0 / 4 / 19
@@ -373,7 +373,6 @@ WARNING: Observation/mii-exa-sdd-haushaltsgroesse: Observation: Best Practice Re
 INFORMATION: Observation/mii-exa-sdd-monatliches-einkommen: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: Observation/mii-exa-sdd-monatliches-einkommen: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: Observation/mii-exa-sdd-monatliches-einkommen: Observation: Best Practice Recommendation: In general, all observations should have a performer
-WARNING: Observation/mii-exa-sdd-monatliches-einkommen: Observation.value.ofType(CodeableConcept): The LOINC code 98161-3 is for a quantitative result (scale Qn), so the value should be a Quantity (or a Range, Ratio or SampledData), not a CodeableConcept
 
 
 == fsh-generated/resources/Observation-mii-exa-sdd-partnerschaft.json ==
@@ -512,7 +511,6 @@ INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-lebenssituati
 WARNING: StructureDefinition/mii-pr-sdd-monatliches-einkommen: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: StructureDefinition/mii-pr-sdd-monatliches-einkommen: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-sdd-monatliches-einkommen: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
-WARNING: StructureDefinition/mii-pr-sdd-monatliches-einkommen: StructureDefinition: The profile fixes the LOINC code 98161-3, which is for a quantitative result (scale Qn), but only allows a value that is a CodeableConcept, not a Quantity (or a Range, Ratio or SampledData)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-monatliches-einkommen could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 

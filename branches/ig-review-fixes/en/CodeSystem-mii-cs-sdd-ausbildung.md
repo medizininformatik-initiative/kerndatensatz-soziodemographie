@@ -28,7 +28,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SDD Ausbildung",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T16:17:44+00:00",
+  "date" : "2026-12-15T16:27:15+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

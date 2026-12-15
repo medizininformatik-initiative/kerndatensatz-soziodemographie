@@ -430,6 +430,7 @@ versioning scheme described on the <a href="version-history.html">Versioning</a>
   <li>Descriptions sharpened: Schuljahre now counts only years at a general education school; Partnerschaft refers to a partner from the same household; Vertrauensperson asks whether a trusted person exists; Beschäftigungsstatus and Berufliche Stellung are clearly separated; Berufliche Stellung and Beschäftigungsstatus explain the long and minimal version and their sources.</li>
   <li>All CodeSystems of the module are declared as German (<code class="language-plaintext highlighter-rouge">language = de</code>) and have English designations for every code.</li>
   <li>Title of the logical model: MII LM Soziodemographische Daten.</li>
+  <li>MII PR SDD Monatliches Einkommen: comment on <code class="language-plaintext highlighter-rouge">valueCodeableConcept</code> explaining why the income band is coded although LOINC 98161-3 has a quantitative scale; the corresponding validator warnings are suppressed with this justification.</li>
   <li>Logical model: the element paths now start with <code class="language-plaintext highlighter-rouge">SoziodemographischeDaten</code> instead of <code class="language-plaintext highlighter-rouge">mii-lm-sdd</code> (set via <code class="language-plaintext highlighter-rouge">type</code>), so that they meet the FHIR naming rule eld-20; id and canonical URL are unchanged.</li>
   <li>Logical model: <code class="language-plaintext highlighter-rouge">lebenssituation.haushaltsgroesse</code> now has the data type Quantity instead of CodeableConcept, matching the profile MII PR SDD Haushaltsgroesse.</li>
   <li>Logical model: <code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.schulbildung</code> now has two sub-elements, <code class="language-plaintext highlighter-rouge">schulabschluss</code> (CodeableConcept, long version) and <code class="language-plaintext highlighter-rouge">schuljahre</code> (Quantity, minimal version), so that both versions can be given independently of each other, as in the profiles.</li>
@@ -507,7 +508,7 @@ versioning scheme described on the <a href="version-history.html">Versioning</a>
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-15 16:17:00 +0000">
+  <span title="2026-12-15 16:27:00 +0000">
     2026-12-15
   </span>
 

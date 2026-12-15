@@ -30,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-monatl
   "name" : "MII_PR_SDD_Monatliches_Einkommen",
   "title" : "MII PR SDD Monatliches Einkommen",
   "status" : "draft",
-  "date" : "2026-12-15T16:17:44+00:00",
+  "date" : "2026-12-15T16:27:15+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -126,6 +126,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-monatl
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
+      "comment" : "Das monatliche Nettoeinkommen des Haushalts wird als Einkommensklasse erfasst (Demographische Standards 2024, zusammengefasste Kategorien), nicht als Betrag. Der LOINC-Code 98161-3 ist als quantitativ (Skala Qn) eingestuft; er wird dennoch verwendet, weil er das Merkmal am genauesten beschreibt (monatlich, netto, Haushalt) und es keinen LOINC-Code mit ordinaler Skala dafür gibt.",
       "type" : [{
         "code" : "CodeableConcept"
       }],
