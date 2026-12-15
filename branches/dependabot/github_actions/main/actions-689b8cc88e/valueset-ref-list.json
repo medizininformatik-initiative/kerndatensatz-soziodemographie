@@ -9,8 +9,8 @@
     "systems" : ["urn:iso:std:iso:3166"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-sdd-geburtsland-mutter.html" : "MII PR SDD Geburtsland Mutter",
-    "StructureDefinition-mii-pr-sdd-geburtsland-vater.html" : "MII PR SDD Geburtsland Vater"
+    "StructureDefinition-mii-pr-sdd-geburtsland-vater.html" : "MII PR SDD Geburtsland Vater",
+    "StructureDefinition-mii-pr-sdd-geburtsland-mutter.html" : "MII PR SDD Geburtsland Mutter"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0136",

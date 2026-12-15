@@ -144,7 +144,7 @@
 
 
 
-  <img src="../assets/images/deu.svg" alt="Germany flag" title="Germany" height="16"/>
+  Germany
 
 
             </span>
@@ -348,6 +348,7 @@ versioning scheme described on the <a href="version-history.html">Versioning</a>
   <li>MII PR SDD Schwerbehindertenausweis: the period of validity is now one component <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> with <code class="language-plaintext highlighter-rouge">valuePeriod</code> instead of two dateTime components; the codes <code class="language-plaintext highlighter-rouge">gueltig-von</code> and <code class="language-plaintext highlighter-rouge">gueltig-bis</code> were replaced by <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code>. A missing <code class="language-plaintext highlighter-rouge">end</code> means unlimited validity.</li>
   <li>MII PR SDD Geburtsland Mutter and MII PR SDD Geburtsland Vater are now bound directly to ISO 3166-1 alpha-2 (http://hl7.org/fhir/ValueSet/iso3166-1-2, extensible), like the country of birth in the Person module. Missing information is given with <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>; countries that no longer exist can be coded with ISO 3166-3.</li>
   <li>SNOMED CT is now pinned to the German Edition 2026-11-15 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>) through the new expansion-parameters manifest <code class="language-plaintext highlighter-rouge">input/resources/Parameters-expansion-manifest.json</code>, as in Meta 2027.0.0 and the other modules (MII Terminology Version Policy, line <code class="language-plaintext highlighter-rouge">v2027.*</code>). Before, the module pinned no SNOMED CT version.</li>
+  <li>Dependency on Meta (<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code>) raised from 2027.0.0-ballot to 2027.0.0.</li>
   <li>CodeSystem Erhebungsmethode: the codes <code class="language-plaintext highlighter-rouge">fremdeinschätzung</code> and <code class="language-plaintext highlighter-rouge">medizinischeeinschätzung</code> are now written without umlauts as <code class="language-plaintext highlighter-rouge">fremdeinschaetzung</code> and <code class="language-plaintext highlighter-rouge">medizinischeeinschaetzung</code>; the code <code class="language-plaintext highlighter-rouge">selbstauskunft</code> was renamed to <code class="language-plaintext highlighter-rouge">selbstangabe</code> to match its display. The displays are unchanged.</li>
   <li><code class="language-plaintext highlighter-rouge">Observation.code</code> changed in the following profiles:
     <ul>
@@ -506,7 +507,7 @@ versioning scheme described on the <a href="version-history.html">Versioning</a>
           IG &copy; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-15 17:35:00 +0000">
+  <span title="2026-12-15 18:20:00 +0000">
     2026-12-15
   </span>
 
