@@ -75,6 +75,7 @@ Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des M
 * Beschreibungen geschärft: Schuljahre zählt nur noch Jahre an einer allgemeinbildenden Schule; Partnerschaft bezieht sich auf eine Person aus dem eigenen Haushalt; Vertrauensperson fragt nach dem Vorhandensein einer Vertrauensperson; Beschäftigungsstatus und Berufliche Stellung sind klar voneinander abgegrenzt; Berufliche Stellung und Beschäftigungsstatus erklären Lang- und Minimalversion und deren Quellen.
 * Alle CodeSystems des Moduls sind als deutschsprachig ausgewiesen (`language = de`) und haben für jeden Code eine englische Designation.
 * Titel des logischen Modells: MII LM Soziodemographische Daten.
+* Logisches Modell: Die Elementpfade beginnen jetzt mit `SoziodemographischeDaten` statt mit `mii-lm-sdd` (über `type` gesetzt), damit sie die FHIR-Namensregel eld-20 erfüllen; Id und kanonische URL sind unverändert.
 * Logisches Modell: `lebenssituation.haushaltsgroesse` hat jetzt den Datentyp Quantity statt CodeableConcept, passend zum Profil MII PR SDD Haushaltsgroesse.
 * Logisches Modell: `soziooekonomischeFaktoren.schulbildung` hat jetzt zwei Unterelemente, `schulabschluss` (CodeableConcept, Langversion) und `schuljahre` (Quantity, Minimalversion), sodass beide Versionen wie in den Profilen unabhängig voneinander angegeben werden können.
 

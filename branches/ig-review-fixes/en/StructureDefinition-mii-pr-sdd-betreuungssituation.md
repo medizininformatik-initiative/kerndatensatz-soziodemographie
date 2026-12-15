@@ -30,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-betreu
   "name" : "MII_PR_SDD_Betreuungssituation",
   "title" : "MII PR SDD Betreuungssituation",
   "status" : "draft",
-  "date" : "2026-12-15T16:07:35+00:00",
+  "date" : "2026-12-15T16:17:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -413,6 +413,7 @@ beschreibt.</p>
   <li>Beschreibungen geschärft: Schuljahre zählt nur noch Jahre an einer allgemeinbildenden Schule; Partnerschaft bezieht sich auf eine Person aus dem eigenen Haushalt; Vertrauensperson fragt nach dem Vorhandensein einer Vertrauensperson; Beschäftigungsstatus und Berufliche Stellung sind klar voneinander abgegrenzt; Berufliche Stellung und Beschäftigungsstatus erklären Lang- und Minimalversion und deren Quellen.</li>
   <li>Alle CodeSystems des Moduls sind als deutschsprachig ausgewiesen (<code class="language-plaintext highlighter-rouge">language = de</code>) und haben für jeden Code eine englische Designation.</li>
   <li>Titel des logischen Modells: MII LM Soziodemographische Daten.</li>
+  <li>Logisches Modell: Die Elementpfade beginnen jetzt mit <code class="language-plaintext highlighter-rouge">SoziodemographischeDaten</code> statt mit <code class="language-plaintext highlighter-rouge">mii-lm-sdd</code> (über <code class="language-plaintext highlighter-rouge">type</code> gesetzt), damit sie die FHIR-Namensregel eld-20 erfüllen; Id und kanonische URL sind unverändert.</li>
   <li>Logisches Modell: <code class="language-plaintext highlighter-rouge">lebenssituation.haushaltsgroesse</code> hat jetzt den Datentyp Quantity statt CodeableConcept, passend zum Profil MII PR SDD Haushaltsgroesse.</li>
   <li>Logisches Modell: <code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.schulbildung</code> hat jetzt zwei Unterelemente, <code class="language-plaintext highlighter-rouge">schulabschluss</code> (CodeableConcept, Langversion) und <code class="language-plaintext highlighter-rouge">schuljahre</code> (Quantity, Minimalversion), sodass beide Versionen wie in den Profilen unabhängig voneinander angegeben werden können.</li>
 </ul>
@@ -488,7 +489,7 @@ beschreibt.</p>
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-15 16:07:00 +0000">
+  <span title="2026-12-15 16:17:00 +0000">
     2026-12-15
   </span>
 
