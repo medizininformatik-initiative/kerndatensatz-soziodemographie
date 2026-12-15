@@ -15,6 +15,11 @@ Description: "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code 
 Severity: #error
 Expression: "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation' and code = 'E').exists() implies value.ofType(CodeableConcept).text.exists()"
 
+Invariant: hhg-1
+Description: "Die Haushaltsgröße ist eine ganze Zahl von mindestens 1, da die befragte Person selbst zum Haushalt zählt."
+Severity: #error
+Expression: "value.ofType(Quantity).value.all($this >= 1 and $this = $this.floor())"
+
 Invariant: dar-1
 Description: "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides."
 Severity: #error

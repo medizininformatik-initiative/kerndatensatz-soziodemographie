@@ -17,5 +17,6 @@ Description: "Beispiel: Vorliegen eines unbefristeten Schwerbehindertenausweises
 * component[gradDerBehinderung].valueQuantity.value = 80
 * component[gradDerBehinderung].valueQuantity.unit = "%"
 * component[gradDerBehinderung].valueQuantity.system = $UCUM
+* component[gradDerBehinderung].valueQuantity.code = #%
 * component[gueltigkeitszeitraum].code = mii-cs-sdd-schwerbehindertenausweis#gueltigkeitszeitraum "Gültigkeitszeitraum"
 * component[gueltigkeitszeitraum].valuePeriod.start = "2019-03-01"

@@ -25,6 +25,9 @@ beschreibt.
 * MII PR SDD Soziooekonomische Faktoren ist jetzt wie MII PR SDD Lebenssituation ein abstraktes Basisprofil; beide Beschreibungen erklären ihren Zweck.
 * MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater erben jetzt wie die Profile der Lebenssituation und der Sozioökonomischen Faktoren von einem abstrakten Basisprofil, dem neuen MII PR SDD Erweiterte Herkunft: `valueCodeableConcept` ist jetzt Must Support und 0..1, statt eines Werts kann `dataAbsentReason` angegeben werden (Invariante dar-1), und `component` sowie `hasMember` sind nicht mehr zulässig.
 * MII PR SDD Haushaltsgroesse: zusätzliche SNOMED-CT-Kodierung 224525003 |Number in household|; `valueQuantity` hat den festen UCUM-Code `1`.
+* MII PR SDD Haushaltsgroesse: neue Invariante hhg-1 – die Haushaltsgröße ist eine ganze Zahl von mindestens 1, da die befragte Person selbst zum Haushalt zählt.
+* MII PR SDD Schwerbehindertenausweis: Der Grad der Behinderung (`gradDerBehinderung`) hat jetzt den festen UCUM-Code `%`; `system` und `code` sind verpflichtend.
+* MII PR SDD Schuljahre: `valueQuantity` hat jetzt den festen UCUM-Code `a` (Jahr); `system` und `code` sind verpflichtend.
 * Beschreibungen geschärft: Schuljahre zählt nur noch Jahre an einer allgemeinbildenden Schule; Partnerschaft bezieht sich auf eine Person aus dem eigenen Haushalt; Vertrauensperson fragt nach dem Vorhandensein einer Vertrauensperson; Beschäftigungsstatus und Berufliche Stellung sind klar voneinander abgegrenzt; Berufliche Stellung und Beschäftigungsstatus erklären Lang- und Minimalversion und deren Quellen.
 * Alle CodeSystems des Moduls sind als deutschsprachig ausgewiesen (`language = de`) und haben für jeden Code eine englische Designation.
 * Titel des logischen Modells: MII LM Soziodemographische Daten.

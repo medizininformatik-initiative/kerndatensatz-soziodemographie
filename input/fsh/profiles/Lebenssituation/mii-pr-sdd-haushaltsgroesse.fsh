@@ -22,6 +22,7 @@ Description: "Anzahl der Personen, die ständig im Haushalt der Person leben."
 * value[x] only Quantity
 * valueQuantity 0..1 MS
 * obeys dar-1
+* obeys hhg-1
 * valueQuantity ^short = "Anzahl der Personen im Haushalt"
 
 * valueQuantity.system 1..1 MS

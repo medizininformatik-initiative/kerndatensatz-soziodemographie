@@ -38,7 +38,10 @@ Description: "Vorliegen eines Schwerbehindertenausweises des Patienten"
 * component[gradDerBehinderung].value[x] only Quantity
 * component[gradDerBehinderung].valueQuantity 1..1 MS
 * component[gradDerBehinderung].valueQuantity ^short = "Grad der Behinderung"
+* component[gradDerBehinderung].valueQuantity.system 1..1 MS
 * component[gradDerBehinderung].valueQuantity.system = $UCUM
+* component[gradDerBehinderung].valueQuantity.code 1..1 MS
+* component[gradDerBehinderung].valueQuantity.code = #%
 * component[gradDerBehinderung].valueQuantity.unit = "%"
 * component[merkzeichen].code = mii-cs-sdd-schwerbehindertenausweis#merkzeichen
 * component[merkzeichen].value[x] only CodeableConcept

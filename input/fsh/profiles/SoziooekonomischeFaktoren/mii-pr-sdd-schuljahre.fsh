@@ -17,3 +17,8 @@ Description: "Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule
 * obeys dar-1
 * valueQuantity ^short = "Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde"
 * valueQuantity ^comment = "Erhebungsfrage: \"Wie viele Jahre haben Sie eine allgemeinbildende Schule besucht?\" Nicht mitgezählt werden Berufsschule, Hochschulstudium und Promotion."
+
+* valueQuantity.system 1..1 MS
+* valueQuantity.system = $UCUM
+* valueQuantity.code 1..1 MS
+* valueQuantity.code = #a
