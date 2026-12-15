@@ -17,6 +17,7 @@ Description: "Beispiel: Vorliegen eines befristeten Schwerbehindertenausweises m
 * component[gradDerBehinderung].valueQuantity.value = 50
 * component[gradDerBehinderung].valueQuantity.unit = "%"
 * component[gradDerBehinderung].valueQuantity.system = $UCUM
+* component[gradDerBehinderung].valueQuantity.code = #%
 * component[merkzeichen].code = mii-cs-sdd-schwerbehindertenausweis#merkzeichen "Merkzeichen"
 * component[merkzeichen].valueCodeableConcept = mii-cs-sdd-merkzeichen#G "G – erhebliche Gehbehinderung"
 * component[gueltigkeitszeitraum].code = mii-cs-sdd-schwerbehindertenausweis#gueltigkeitszeitraum "Gültigkeitszeitraum"

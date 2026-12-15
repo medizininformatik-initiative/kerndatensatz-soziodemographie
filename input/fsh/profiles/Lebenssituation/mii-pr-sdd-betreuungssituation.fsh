@@ -5,6 +5,7 @@ Title: "MII PR SDD Betreuungssituation"
 Description: "Aktuelle Betreuungssituation"
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert SnomedLicense
 * ^status = #draft
 
 * code 1..1 MS
@@ -17,7 +18,7 @@ Description: "Aktuelle Betreuungssituation"
 * valueCodeableConcept from mii-vs-sdd-betreuungssituation (required)
 
 * valueCodeableConcept.text MS
-* valueCodeableConcept.text ^short = "Freitext bei Code E (Anmerkung)"
+* valueCodeableConcept.text ^short = "Freitext bei Code E (sonstige Betreuung)"
 
 * obeys bts-1
 

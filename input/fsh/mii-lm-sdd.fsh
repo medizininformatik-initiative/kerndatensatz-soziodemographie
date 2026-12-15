@@ -5,6 +5,8 @@ Title: "MII LM Soziodemographische Daten"
 Description: "MII LogicalModel Modul Soziodemographische Daten"
 * insert Publisher
 * insert PR_CS_VS_Version
+// Typ ohne Bindestrich, damit die Elementpfade eld-20 erfüllen (SoziodemographischeDaten.* statt mii-lm-sdd.*); Id und URL bleiben unverändert
+* ^type = "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/SoziodemographischeDaten"
 // * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/LogicalModel/Soziodemographie"
 
 * erhebungsId 1..1 Identifier "Erhebungs-ID"
@@ -22,7 +24,9 @@ Description: "MII LogicalModel Modul Soziodemographische Daten"
 * intensivmedizin.gewicht 0..1 Quantity "Gewicht"
 
 * soziooekonomischeFaktoren 0..1 BackboneElement "Sozioökonomische Faktoren"
-* soziooekonomischeFaktoren.schulbildung 0..1 CodeableConcept "Schulbildung"
+* soziooekonomischeFaktoren.schulbildung 0..1 BackboneElement "Schulbildung"
+* soziooekonomischeFaktoren.schulbildung.schulabschluss 0..1 CodeableConcept "Schulabschluss (Langversion)"
+* soziooekonomischeFaktoren.schulbildung.schuljahre 0..1 Quantity "Schuljahre (Minimalversion)"
 * soziooekonomischeFaktoren.ausbildung 0..1 CodeableConcept "Ausbildung"
 * soziooekonomischeFaktoren.beschaeftigungsstatus 0..1 CodeableConcept "Beschäftigungsstatus"
 * soziooekonomischeFaktoren.beruflicheStellung 0..1 CodeableConcept "Berufliche Stellung"
@@ -35,7 +39,7 @@ Description: "MII LogicalModel Modul Soziodemographische Daten"
 * lebenssituation 0..1 BackboneElement "Lebenssituation"
 * lebenssituation.partnerschaft 0..1 CodeableConcept "Partnerschaft"
 * lebenssituation.vertrauensperson 0..1 CodeableConcept "Vertrauensperson"
-* lebenssituation.haushaltsgroesse 0..1 CodeableConcept "Haushaltsgröße"
+* lebenssituation.haushaltsgroesse 0..1 Quantity "Haushaltsgröße"
 * lebenssituation.betreuungssituation 0..1 CodeableConcept "Betreuungssituation"
 
 * lebenssituation.schwerbehindertenausweis 0..1 BackboneElement "Schwerbehindertenausweis"

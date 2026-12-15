@@ -11,9 +11,24 @@ Severity: #error
 Expression: "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang' and code = 'L').exists() implies value.ofType(CodeableConcept).text.exists()"
 
 Invariant: bts-1
-Description: "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code E (\"Anmerkung\") verwendet wird."
+Description: "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code E (\"Sonstige Betreuung, und zwar\") verwendet wird."
 Severity: #error
 Expression: "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation' and code = 'E').exists() implies value.ofType(CodeableConcept).text.exists()"
+
+Invariant: aus-1
+Description: "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code H (\"anderer beruflicher Abschluss, und zwar\") verwendet wird."
+Severity: #error
+Expression: "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung' and code = 'H').exists() implies value.ofType(CodeableConcept).text.exists()"
+
+Invariant: sab-1
+Description: "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code I (\"anderer Schulabschluss, und zwar\") verwendet wird."
+Severity: #error
+Expression: "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss' and code = 'I').exists() implies value.ofType(CodeableConcept).text.exists()"
+
+Invariant: hhg-1
+Description: "Die Haushaltsgröße ist eine ganze Zahl von mindestens 1, da die befragte Person selbst zum Haushalt zählt."
+Severity: #error
+Expression: "value.ofType(Quantity).value.all($this >= 1 and $this = $this.floor())"
 
 Invariant: dar-1
 Description: "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides."

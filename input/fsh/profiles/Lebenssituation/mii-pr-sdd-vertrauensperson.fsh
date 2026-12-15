@@ -5,6 +5,7 @@ Title: "MII PR SDD Vertrauensperson"
 Description: "Angabe, ob mindestens eine Vertrauensperson vorhanden ist (ja/nein), d. h. eine Person, der die Person uneingeschränkt vertrauen und mit der sie persönliche Dinge besprechen kann"
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert SnomedLicense
 * ^status = #draft
 
 * code 1..1 MS

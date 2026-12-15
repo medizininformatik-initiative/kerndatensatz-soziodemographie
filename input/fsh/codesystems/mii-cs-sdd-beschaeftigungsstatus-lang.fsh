@@ -15,7 +15,7 @@ Description: "Code System für Beschäftigungsstatus (Langversion). Antwortkateg
 * #A ^designation[=].value = "attending a general education school, studying, vocational training, or retraining"
 * #B "freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr"
 * #B ^designation[+].language = #en
-* #B ^designation[=].value = "in voluntary military service, in the Federal Volunteer Service (also social, ecological or cultural year)"
+* #B ^designation[=].value = "voluntary military service, Federal Volunteer Service, voluntary social or ecological year"
 * #C "Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit"
 * #C ^designation[+].language = #en
 * #C ^designation[=].value = "fully released from work due to caregiving, maternity leave, or parental leave without part-time work"
@@ -25,9 +25,9 @@ Description: "Code System für Beschäftigungsstatus (Langversion). Antwortkateg
 * #E "teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob"
 * #E ^designation[+].language = #en
 * #E ^designation[=].value = "part-time employment, including midi-jobs, but not mini-jobs"
-* #F "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)"
+* #F "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. Minijob, Ein-Euro-Job, Saisonarbeit)"
 * #F ^designation[+].language = #en
-* #F ^designation[=].value = "in marginal, occasional, short-term, or irregular employment (e.g., €538 job, mini-job, one-euro job, seasonal work)"
+* #F ^designation[=].value = "in marginal, occasional, short-term, or irregular employment (e.g., mini-job, one-euro job, seasonal work)"
 * #G "Rentner:in, Pensionär:in"
 * #G ^designation[+].language = #en
 * #G ^designation[=].value = "retired"
@@ -39,7 +39,7 @@ Description: "Code System für Beschäftigungsstatus (Langversion). Antwortkateg
 * #I ^designation[=].value = "permanently unfit to work"
 * #J "langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)"
 * #J ^designation[+].language = #en
-* #J ^designation[=].value = "illness, accident"
+* #J ^designation[=].value = "on long-term sick leave (e.g., on sick leave for more than 6 weeks, interruption of employment due to illness, receiving sickness benefit, or similar)"
 * #K "Hausfrau/Hausmann"
 * #K ^designation[+].language = #en
 * #K ^designation[=].value = "housewife/househusband"

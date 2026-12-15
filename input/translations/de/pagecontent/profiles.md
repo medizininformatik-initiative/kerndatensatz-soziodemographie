@@ -6,8 +6,9 @@ Für diesen Implementierungsleitfaden wurden die folgenden Profile definiert.
 
 **Herkunft**
 
+* [MII PR SDD Erweiterte Herkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.html) - Abstraktes Basisprofil: legt die Vorgaben, die für alle folgenden Profile der erweiterten Herkunft gelten (Kategorien, Patientenbezug, Erhebungszeitpunkt, dataAbsentReason), einmal zentral fest. Es wird nicht direkt instanziiert; Instanzen entsprechen immer einem der abgeleiteten Profile.
 * [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.html) - Geburtsland der Mutter
-* [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.html) - Geburtsland des Vaters des Patienten
+* [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.html) - Geburtsland des Vaters
 
 **Lebenssituation**
 

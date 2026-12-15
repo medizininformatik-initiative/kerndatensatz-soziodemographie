@@ -15,3 +15,4 @@ Description: "Durchschnittliches monatliches Nettoeinkommen des Haushalts"
 * valueCodeableConcept 0..1 MS
 * obeys dar-1
 * valueCodeableConcept from mii-vs-sdd-monatliches-einkommen  (required)
+* valueCodeableConcept ^comment = "Das monatliche Nettoeinkommen des Haushalts wird als Einkommensklasse erfasst (Demographische Standards 2024, zusammengefasste Kategorien), nicht als Betrag. Der LOINC-Code 98161-3 ist als quantitativ (Skala Qn) eingestuft; er wird dennoch verwendet, weil er das Merkmal am genauesten beschreibt (monatlich, netto, Haushalt) und es keinen LOINC-Code mit ordinaler Skala dafür gibt."

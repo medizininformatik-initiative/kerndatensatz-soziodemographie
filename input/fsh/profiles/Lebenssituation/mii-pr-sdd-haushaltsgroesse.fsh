@@ -5,6 +5,7 @@ Title: "MII PR SDD Haushaltsgroesse"
 Description: "Anzahl der Personen, die ständig im Haushalt der Person leben."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert SnomedLicense
 * ^status = #draft
 
 * code 1..1 MS
@@ -22,9 +23,12 @@ Description: "Anzahl der Personen, die ständig im Haushalt der Person leben."
 * value[x] only Quantity
 * valueQuantity 0..1 MS
 * obeys dar-1
+* obeys hhg-1
 * valueQuantity ^short = "Anzahl der Personen im Haushalt"
 
 * valueQuantity.system 1..1 MS
 * valueQuantity.system = $UCUM
 * valueQuantity.code 1..1 MS
 * valueQuantity.code = #1
+
+* component 0..0

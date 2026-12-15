@@ -5,6 +5,7 @@ Title: "MII PR SDD Partnerschaft"
 Description: "Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt. Erhebungsfrage gemäß den Demographischen Standards 2024: \"Leben Sie zurzeit mit einer Person aus Ihrem Haushalt in einer Partnerschaft?\" (ja/nein)"
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert SnomedLicense
 * ^status = #draft
 
 * code 1..1 MS

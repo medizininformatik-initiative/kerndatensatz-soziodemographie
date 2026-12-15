@@ -32,4 +32,4 @@ Description: "Abstraktes Basisprofil für die Merkmale der Lebenssituation. Es l
 
 * dataAbsentReason MS
 * hasMember 0..0
-// component hier NICHT auf 0..0 – Haushaltsgröße braucht es
+// component hier NICHT auf 0..0 – Schwerbehindertenausweis braucht es; die übrigen Profile setzen component 0..0 selbst

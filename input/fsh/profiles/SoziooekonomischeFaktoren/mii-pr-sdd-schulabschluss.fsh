@@ -5,6 +5,7 @@ Title: "MII PR SDD Schulabschluss"
 Description: "Höchster erreichter allgemeinbildender Schulabschluss"
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert SnomedLicense
 * ^status = #draft
 
 * code 1..1 MS
@@ -18,3 +19,5 @@ Description: "Höchster erreichter allgemeinbildender Schulabschluss"
 
 * valueCodeableConcept.text MS
 * valueCodeableConcept.text ^short = "Freitext bei Code I (anderer Schulabschluss)"
+
+* obeys sab-1

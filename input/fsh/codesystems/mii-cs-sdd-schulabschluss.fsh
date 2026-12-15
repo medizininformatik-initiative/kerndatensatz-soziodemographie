@@ -31,7 +31,7 @@ Description: "Code System für Schulabschluss"
 * #G "Fachhochschulreife"
 * #G ^designation[+].language = #en
 * #G ^designation[=].value = "entrance qualification for universities of applied sciences"
-* #H "Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre"
+* #H "Abitur, Allgemeine/Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre"
 * #H ^designation[+].language = #en
 * #H ^designation[=].value = "higher education entrance qualification (general or subject-restricted)"
 * #I "anderer Schulabschluss, und zwar"
