@@ -57,6 +57,7 @@ beschreibt.
 * Einheit im Beispiel Schuljahre (`a`).
 * Beschäftigungsstatus (Langversion) Code F: Die veraltete Betragsangabe „538-Euro-Job“ wurde aus der Bezeichnung entfernt; „Minijob“ deckt die geringfügige Beschäftigung unabhängig von der jeweils geltenden Verdienstgrenze ab.
 * SNOMED-CT-Copyright-Hinweis (`copyright`) in allen Profilen ergänzt, die SNOMED-CT-Codes verwenden: Datenerhebung, Betreuungssituation, Haushaltsgroesse, Partnerschaft, Vertrauensperson und Schulabschluss.
+* Monatliches Einkommen: Die oberste Kategorie heißt jetzt „5.000 € und mehr“ statt „Über 5.000 €“; ein Einkommen von genau 5.000 € fiel bisher in keine Kategorie.
 * Englische Designations, die nicht zur deutschen Bezeichnung passten: Beschäftigungsstatus (Langversion) Codes B und J und Berufliche Stellung (Langversion) Codes C und D.
 
 #### Version 2027.0.0-ballot

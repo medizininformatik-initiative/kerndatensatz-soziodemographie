@@ -31,6 +31,6 @@ Description: "Code System für monatliches Einkommen"
 * #4000-5000 "4.000 € - unter 5.000 €"
 * #4000-5000 ^designation[+].language = #en
 * #4000-5000 ^designation[=].value = "4,000 € to less than 5,000 €"
-* #5000 "Über 5.000 €"
+* #5000 "5.000 € und mehr"
 * #5000 ^designation[+].language = #en
-* #5000 ^designation[=].value = "more than 5,000 €"
+* #5000 ^designation[=].value = "5,000 € or more"
