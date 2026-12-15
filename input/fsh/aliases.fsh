@@ -2,6 +2,7 @@
 // FHIR Core
 Alias: $observation-category = http://terminology.hl7.org/CodeSystem/observation-category
 // Code Systems
+// SNOMED CT: the version (German Edition 2026-11-15) is pinned in input/resources/Parameters-expansion-manifest.json, not here
 Alias: $SCT = http://snomed.info/sct
 Alias: $LNC = http://loinc.org
 Alias: $v2-0532 = http://terminology.hl7.org/CodeSystem/v2-0532 // codes actually used by $V2_YesNo_VS (http://terminology.hl7.org/ValueSet/v2-0136), despite the matching name

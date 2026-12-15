@@ -27,3 +27,9 @@ The coding of the code (Merkzeichen) on the severe disability pass (Schwerbehind
 | Merkzeichen | § 2–3 Schwerbehindertenausweisverordnung |
 
 For the characteristics education, vocational qualification, employment status, and occupational position, collection variants of differing levels of detail are provided. The long versions allow for a more differentiated evaluation, while the minimal versions allow for a lower documentation burden in everyday clinical practice. A minimal-version entry must not automatically be converted into a specific category of the long version if the information required to do so is not available.
+
+### Pinned code system versions
+
+The value sets of this module are expanded and validated against the following code system versions (expansion-parameters manifest, MII Terminology Version Policy):
+
+{% include expansion-params.xhtml %}

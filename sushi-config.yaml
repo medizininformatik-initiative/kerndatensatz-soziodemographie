@@ -23,6 +23,20 @@ publisher:
   # language's pages, so it must not pin one language's site.
   url: https://www.netzwerk-universitaetsmedizin.de
 
+# The expansion-parameters manifest pins the code system versions (SNOMED CT
+# German Edition 2026-11-15 for the v2027.* line, MII Terminology Version
+# Policy). Keep this extension, path-expansion-params / pin-manifest below and
+# input/resources/Parameters-expansion-manifest.json in step.
+extension:
+  - url: http://hl7.org/fhir/StructureDefinition/cqf-expansionParameters
+    valueReference:
+      reference: Parameters/mii-param-soziodemographie-manifest
+
+resources:
+  Parameters/mii-param-soziodemographie-manifest:
+    name: MII Param SDD Expansion Manifest
+    description: Expansion-parameters manifest of the module. It pins the code system versions (SNOMED CT German Edition 2026-11-15) that the value sets of this IG are expanded and validated against.
+
 # The dependencies property corresponds to IG.dependsOn. The key is the
 # package id and the value is the version (or dev/current). For advanced
 # use cases, the value can be an object with keys for id, uri, and version.
@@ -131,6 +145,8 @@ parameters:
   excludexml: false
   excludejson: false
   excludettl: true
+  path-expansion-params: '../../input/resources/Parameters-expansion-manifest.json'
+  pin-manifest: 'mii-param-soziodemographie-manifest'
 
 #
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮

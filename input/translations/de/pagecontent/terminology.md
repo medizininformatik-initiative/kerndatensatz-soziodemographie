@@ -28,3 +28,9 @@ Die Kodierung der Merkzeichen des Schwerbehindertenausweises orientiert sich an 
 | Merkzeichen | § 2–3 Schwerbehindertenausweisverordnung |
 
 Für die Merkmale Schulbildung, Ausbildung, Beschäftigungsstatus und berufliche Stellung sind unterschiedlich detaillierte Erhebungsvarianten vorgesehen. Die Langversionen ermöglichen eine differenziertere Auswertung, während die Minimalversionen eine geringere Dokumentationslast im klinischen Alltag ermöglichen. Eine Minimalangabe darf nicht automatisch in eine spezifische Kategorie der Langversion umgewandelt werden, wenn die erforderliche Information nicht vorliegt.
+
+### Festgelegte Versionen der Code-Systeme
+
+Die ValueSets dieses Moduls werden gegen die folgenden Versionen der Code-Systeme expandiert und validiert (Expansion-Manifest, MII Terminology Version Policy):
+
+{% include expansion-params.xhtml %}
