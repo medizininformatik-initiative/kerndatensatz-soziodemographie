@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-sdd.csv), 
   "name" : "MII_LM_SDD",
   "title" : "MII LM Soziodemographische Daten",
   "status" : "draft",
-  "date" : "2026-12-15T17:30:17+00:00",
+  "date" : "2026-12-15T17:51:28+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -3,7 +3,7 @@ MII_IG_Soziodemographie : Validation Results
 
 err = 0, warn = 112, info = 285, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Tue Dec 15 17:32:32 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
+Generated Tue Dec 15 17:54:05 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
  Build Errors : 0 / 2 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-ausbildung : 0 / 4 / 19
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-lang : 0 / 4 / 19
@@ -16,7 +16,7 @@ Generated Tue Dec 15 17:32:32 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-monatliches-einkommen : 0 / 4 / 19
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-schulabschluss : 0 / 4 / 21
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-schwerbehindertenausweis : 0 / 4 / 9
- /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ImplementationGuide-mii-ig-soziodemographie : 0 / 3 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ImplementationGuide-mii-ig-soziodemographie : 0 / 2 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-ausbildung : 0 / 2 / 3
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-berufliche-stellung : 0 / 2 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-beschaeftigungsstatus : 0 / 2 / 4
@@ -62,7 +62,7 @@ Generated Tue Dec 15 17:32:32 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-merkzeichen : 0 / 3 / 1
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-monatliches-einkommen : 0 / 3 / 1
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-schulabschluss : 0 / 3 / 1
- /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/input/resources/Parameters-expansion-manifest : 0 / 0 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/input/resources/Parameters-expansion-manifest : 0 / 1 / 1
 </table>
 
 == n/a ==
@@ -322,7 +322,6 @@ WARNING: Resource: The resource CodeSystem/mii-cs-sdd-schwerbehindertenausweis s
 INFORMATION: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
 INFORMATION: Resource: The resource ImplementationGuide/mii-ig-soziodemographie could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
@@ -637,5 +636,6 @@ WARNING: Resource: The resource ValueSet/mii-vs-sdd-schulabschluss should have a
 
 
 == input/resources/Parameters-expansion-manifest.json ==
+WARNING: Parameters/mii-param-soziodemographie-manifest: Parameters.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0-ballot', found versions: 2.0.0 (from hl7.fhir.uv.crmi#2.0.0), 3.0.0-ballot (from hl7.fhir.uv.crmi#3.0.0-ballot). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters' to 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters|3.0.0-ballot'
 
 

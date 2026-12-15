@@ -28,7 +28,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS SDD Berufliche Stellung (Langversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T17:30:17+00:00",
+  "date" : "2026-12-15T17:51:28+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
