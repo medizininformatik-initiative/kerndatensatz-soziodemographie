@@ -5,6 +5,8 @@ Title: "MII LM Soziodemographische Daten"
 Description: "MII LogicalModel Modul Soziodemographische Daten"
 * insert Publisher
 * insert PR_CS_VS_Version
+// Typ ohne Bindestrich, damit die Elementpfade eld-20 erfüllen (SoziodemographischeDaten.* statt mii-lm-sdd.*); Id und URL bleiben unverändert
+* ^type = "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/SoziodemographischeDaten"
 // * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/LogicalModel/Soziodemographie"
 
 * erhebungsId 1..1 Identifier "Erhebungs-ID"
