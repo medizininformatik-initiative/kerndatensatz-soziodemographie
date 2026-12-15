@@ -39,7 +39,7 @@ Zu beachten ist, dass das logische Modell ausschließlich darauf abzielt, die Da
 | Partnerschaft | Code | Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt | Quelle: Demographische Standards 20241 ja2 nein |
 | Vertrauensperson | Code | Angabe, ob mindestens eine Vertrauensperson vorhanden ist (ja/nein), d. h. eine Person, der die Person uneingeschränkt vertrauen und mit der sie persönliche Dinge besprechen kann | Quelle: AG KDS-Modul Soziodemographische Daten1 ja2 nein |
 | Haushaltsgröße | positiveInt | Anzahl der Personen, die ständig im Haushalt der Person leben |  |
-| Betreuungssituation | Code | Aktuelle Betreuungssituation | Quelle: AG KDS-Modul Soziodemographische DatenA Keine BetreuungB Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)C Zeitweise Betreuung (z. B. ambulante Pflege)D Dauerhafte Betreuung (z. B. Pflegeheim)E Anmerkung ____________ |
+| Betreuungssituation | Code | Aktuelle Betreuungssituation | Quelle: AG KDS-Modul Soziodemographische DatenA Keine BetreuungB Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)C Zeitweise Betreuung (z. B. ambulante Pflege)D Dauerhafte Betreuung (z. B. Pflegeheim)E Sonstige Betreuung, und zwar ____________ |
 | _Schwerbehindertenausweis |  | Vorliegen und Informationen des Schwerbehindertenausweises |  |
 | Vorliegen Schwerbehindertenausweis | Code | Vorliegen eines Schwerbehindertenausweises | Quelle: AG KDS-Modul Soziodemographische Daten1 ja2 nein |
 | Grad der Behinderung | unsignedInt | Amtlich festgestellter Grad der Behinderung in Prozent |  |

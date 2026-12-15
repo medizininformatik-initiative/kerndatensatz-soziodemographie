@@ -28,7 +28,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SDD Betreuungssituation",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T16:31:19+00:00",
+  "date" : "2026-12-15T16:35:58+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -95,10 +95,10 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "code" : "E",
-    "display" : "Anmerkung",
+    "display" : "Sonstige Betreuung, und zwar",
     "designation" : [{
       "language" : "en",
-      "value" : "Comment"
+      "value" : "Other care, namely"
     }]
   }]
 }

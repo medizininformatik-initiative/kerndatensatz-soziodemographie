@@ -30,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-betreu
   "name" : "MII_PR_SDD_Betreuungssituation",
   "title" : "MII PR SDD Betreuungssituation",
   "status" : "draft",
-  "date" : "2026-12-15T16:31:19+00:00",
+  "date" : "2026-12-15T16:35:58+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -111,7 +111,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-betreu
       {
         "key" : "bts-1",
         "severity" : "error",
-        "human" : "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code E (\"Anmerkung\") verwendet wird.",
+        "human" : "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code E (\"Sonstige Betreuung, und zwar\") verwendet wird.",
         "expression" : "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation' and code = 'E').exists() implies value.ofType(CodeableConcept).text.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation"
       }]
@@ -146,7 +146,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-betreu
     {
       "id" : "Observation.value[x].text",
       "path" : "Observation.value[x].text",
-      "short" : "Freitext bei Code E (Anmerkung)",
+      "short" : "Freitext bei Code E (sonstige Betreuung)",
       "mustSupport" : true
     },
     {
