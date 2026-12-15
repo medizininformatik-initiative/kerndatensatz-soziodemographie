@@ -1,6 +1,14 @@
 {
   "resourceType": "ImplementationGuide",
   "id": "mii-ig-soziodemographie",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/cqf-expansionParameters",
+      "valueReference": {
+        "reference": "Parameters/mii-param-soziodemographie-manifest"
+      }
+    }
+  ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ImplementationGuide/mii-ig-soziodemographie",
   "version": "2027.0.0-ballot",
   "name": "MII_IG_Soziodemographie",
@@ -109,18 +117,10 @@
       },
       {
         "reference": {
-          "reference": "CodeSystem/mii-cs-sdd-laendercodes-sonder"
-        },
-        "name": "MII CS SDD Laendercodes Sonder",
-        "description": "Sonderkonzepte für Ländercodes, die nicht in ISO 3166-1 alpha-2 enthalten sind: staatenlos und ungeklärte Staatsangehörigkeit.",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
           "reference": "CodeSystem/mii-cs-sdd-merkzeichen"
         },
         "name": "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
-        "description": "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+        "description": "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
         "exampleBoolean": false
       },
       {
@@ -293,6 +293,14 @@
       },
       {
         "reference": {
+          "reference": "Parameters/mii-param-soziodemographie-manifest"
+        },
+        "description": "Expansion-parameters manifest of the module. It pins the code system versions (SNOMED CT German Edition 2026-11-15) that the value sets of this IG are expanded and validated against.",
+        "exampleBoolean": false,
+        "name": "MII Param SDD Expansion Manifest"
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/mii-pr-sdd-ausbildung"
         },
         "name": "MII PR SDD Ausbildung",
@@ -333,6 +341,14 @@
       },
       {
         "reference": {
+          "reference": "StructureDefinition/mii-pr-sdd-erweiterte-herkunft"
+        },
+        "name": "MII PR SDD Erweiterte Herkunft",
+        "description": "Abstraktes Basisprofil für die Merkmale der erweiterten Herkunft. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubter Datentyp für value[x] sowie dataAbsentReason. Die Profile Geburtsland Mutter und Geburtsland Vater erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/mii-pr-sdd-geburtsland-mutter"
         },
         "name": "MII PR SDD Geburtsland Mutter",
@@ -344,7 +360,7 @@
           "reference": "StructureDefinition/mii-pr-sdd-geburtsland-vater"
         },
         "name": "MII PR SDD Geburtsland Vater",
-        "description": "Geburtsland des Vaters des Patienten",
+        "description": "Geburtsland des Vaters",
         "exampleBoolean": false
       },
       {
@@ -473,14 +489,6 @@
         },
         "name": "MII VS SDD Erhebungsmethode",
         "description": "Value Set für Erhebungsmethode",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ValueSet/mii-vs-sdd-laendercodes"
-        },
-        "name": "MII VS SDD Laendercodes",
-        "description": "ISO 3166-1 alpha-2 zzgl. Sonderkonzepte für staatenlos und ungeklärt.",
         "exampleBoolean": false
       },
       {
@@ -652,6 +660,14 @@
       {
         "code": "excludettl",
         "value": "true"
+      },
+      {
+        "code": "path-expansion-params",
+        "value": "../../input/resources/Parameters-expansion-manifest.json"
+      },
+      {
+        "code": "pin-manifest",
+        "value": "mii-param-soziodemographie-manifest"
       }
     ]
   }

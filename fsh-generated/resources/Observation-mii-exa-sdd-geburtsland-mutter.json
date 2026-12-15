@@ -42,8 +42,7 @@
     "coding": [
       {
         "code": "TR",
-        "system": "urn:iso:std:iso:3166",
-        "display": "Turkey"
+        "system": "urn:iso:std:iso:3166"
       }
     ]
   }

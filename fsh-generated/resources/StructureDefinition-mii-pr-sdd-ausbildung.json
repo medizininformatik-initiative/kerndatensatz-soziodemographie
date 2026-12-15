@@ -36,6 +36,13 @@
             "human": "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
             "expression": "value.exists() xor dataAbsentReason.exists()",
             "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung"
+          },
+          {
+            "key": "aus-1",
+            "severity": "error",
+            "human": "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code H (\"anderer beruflicher Abschluss, und zwar\") verwendet wird.",
+            "expression": "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung' and code = 'H').exists() implies value.ofType(CodeableConcept).text.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung"
           }
         ]
       },

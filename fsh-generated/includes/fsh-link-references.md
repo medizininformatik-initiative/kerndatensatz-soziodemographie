@@ -5,7 +5,6 @@
 [MII_CS_SDD_Beschaeftigungsstatus_Minimal]: CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.html
 [MII_CS_SDD_Betreuungssituation]: CodeSystem-mii-cs-sdd-betreuungssituation.html
 [MII_CS_SDD_Erhebungsmethode]: CodeSystem-mii-cs-sdd-erhebungsmethode.html
-[MII_CS_SDD_Laendercodes_Sonder]: CodeSystem-mii-cs-sdd-laendercodes-sonder.html
 [MII_CS_Merkzeichen]: CodeSystem-mii-cs-sdd-merkzeichen.html
 [MII_CS_SDD_Monatliches_Einkommen]: CodeSystem-mii-cs-sdd-monatliches-einkommen.html
 [MII_CS_SDD_Schulabschluss]: CodeSystem-mii-cs-sdd-schulabschluss.html
@@ -28,11 +27,13 @@
 [mii-exa-sdd-schwerbehindertenausweis-unbefristet]: Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.html
 [mii-exa-sdd-vertrauensperson]: Observation-mii-exa-sdd-vertrauensperson.html
 [MII_LM_SDD]: StructureDefinition-mii-lm-sdd.html
+[mii-param-soziodemographie-manifest]: Parameters-mii-param-soziodemographie-manifest.html
 [MII_PR_SDD_Ausbildung]: StructureDefinition-mii-pr-sdd-ausbildung.html
 [MII_PR_SDD_Berufliche_Stellung]: StructureDefinition-mii-pr-sdd-berufliche-stellung.html
 [MII_PR_SDD_Beschaeftigungsstatus]: StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html
 [MII_PR_SDD_Betreuungssituation]: StructureDefinition-mii-pr-sdd-betreuungssituation.html
 [MII_PR_SDD_Datenerhebung]: StructureDefinition-mii-pr-sdd-datenerhebung.html
+[MII_PR_SDD_ErweiterteHerkunft]: StructureDefinition-mii-pr-sdd-erweiterte-herkunft.html
 [MII_PR_SDD_Geburtsland_Mutter]: StructureDefinition-mii-pr-sdd-geburtsland-mutter.html
 [MII_PR_SDD_Geburtsland_Vater]: StructureDefinition-mii-pr-sdd-geburtsland-vater.html
 [MII_PR_SDD_Haushaltsgroesse]: StructureDefinition-mii-pr-sdd-haushaltsgroesse.html
@@ -51,7 +52,6 @@
 [MII_VS_SDD_Beschaeftigungsstatus_Minimal]: ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.html
 [MII_VS_SDD_Betreuungssituation]: ValueSet-mii-vs-sdd-betreuungssituation.html
 [MII_VS_SDD_Erhebungsmethode]: ValueSet-mii-vs-sdd-erhebungsmethode.html
-[MII_VS_SDD_Laendercodes]: ValueSet-mii-vs-sdd-laendercodes.html
 [MII_VS_SDD_Merkzeichen]: ValueSet-mii-vs-sdd-merkzeichen.html
 [MII_VS_SDD_Monatliches_Einkommen]: ValueSet-mii-vs-sdd-monatliches-einkommen.html
 [MII_VS_SDD_Schulabschluss]: ValueSet-mii-vs-sdd-schulabschluss.html

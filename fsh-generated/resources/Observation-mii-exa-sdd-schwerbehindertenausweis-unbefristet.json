@@ -38,6 +38,7 @@
       "valueQuantity": {
         "unit": "%",
         "system": "http://unitsofmeasure.org",
+        "code": "%",
         "value": 80
       },
       "code": {

@@ -34,9 +34,9 @@
     "text": "Anzahl Schuljahre"
   },
   "valueQuantity": {
-    "value": 12,
-    "code": "a",
     "system": "http://unitsofmeasure.org",
+    "code": "a",
+    "value": 12,
     "unit": "Jahre"
   },
   "status": "final",

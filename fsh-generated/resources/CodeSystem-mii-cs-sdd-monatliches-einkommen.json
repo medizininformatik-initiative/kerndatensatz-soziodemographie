@@ -80,11 +80,11 @@
     },
     {
       "code": "5000",
-      "display": "Über 5.000 €",
+      "display": "5.000 € und mehr",
       "designation": [
         {
           "language": "en",
-          "value": "more than 5,000 €"
+          "value": "5,000 € or more"
         }
       ]
     }

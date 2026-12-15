@@ -50,11 +50,11 @@
     },
     {
       "code": "E",
-      "display": "Anmerkung",
+      "display": "Sonstige Betreuung, und zwar",
       "designation": [
         {
           "language": "en",
-          "value": "Comment"
+          "value": "Other care, namely"
         }
       ]
     }

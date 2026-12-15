@@ -127,6 +127,11 @@
         "id": "Observation.hasMember",
         "path": "Observation.hasMember",
         "max": "0"
+      },
+      {
+        "id": "Observation.component",
+        "path": "Observation.component",
+        "max": "0"
       }
     ]
   }

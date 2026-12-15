@@ -24,7 +24,7 @@
       "designation": [
         {
           "language": "en",
-          "value": "in voluntary military service, in the Federal Volunteer Service (also social, ecological or cultural year)"
+          "value": "voluntary military service, Federal Volunteer Service, voluntary social or ecological year"
         }
       ]
     },
@@ -60,11 +60,11 @@
     },
     {
       "code": "F",
-      "display": "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)",
+      "display": "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. Minijob, Ein-Euro-Job, Saisonarbeit)",
       "designation": [
         {
           "language": "en",
-          "value": "in marginal, occasional, short-term, or irregular employment (e.g., €538 job, mini-job, one-euro job, seasonal work)"
+          "value": "in marginal, occasional, short-term, or irregular employment (e.g., mini-job, one-euro job, seasonal work)"
         }
       ]
     },
@@ -104,7 +104,7 @@
       "designation": [
         {
           "language": "en",
-          "value": "illness, accident"
+          "value": "on long-term sick leave (e.g., on sick leave for more than 6 weeks, interruption of employment due to illness, receiving sickness benefit, or similar)"
         }
       ]
     },

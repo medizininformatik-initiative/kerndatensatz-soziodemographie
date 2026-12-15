@@ -22,64 +22,22 @@
   "kind": "resource",
   "abstract": false,
   "type": "Observation",
-  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Observation",
+  "baseDefinition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-erweiterte-herkunft",
   "derivation": "constraint",
   "differential": {
     "element": [
       {
-        "id": "Observation.meta.profile",
-        "path": "Observation.meta.profile",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.status",
-        "path": "Observation.status",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.category",
-        "path": "Observation.category",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "pattern",
-              "path": "$this"
-            }
-          ],
-          "rules": "open"
-        },
-        "min": 2,
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.category:social-history",
-        "path": "Observation.category",
-        "sliceName": "social-history",
-        "min": 1,
-        "max": "1",
-        "patternCodeableConcept": {
-          "coding": [
-            {
-              "code": "social-history",
-              "system": "http://terminology.hl7.org/CodeSystem/observation-category"
-            }
-          ]
-        }
-      },
-      {
-        "id": "Observation.category:survey",
-        "path": "Observation.category",
-        "sliceName": "survey",
-        "min": 1,
-        "max": "1",
-        "patternCodeableConcept": {
-          "coding": [
-            {
-              "code": "survey",
-              "system": "http://terminology.hl7.org/CodeSystem/observation-category"
-            }
-          ]
-        }
+        "id": "Observation",
+        "path": "Observation",
+        "constraint": [
+          {
+            "key": "dar-1",
+            "severity": "error",
+            "human": "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+            "expression": "value.exists() xor dataAbsentReason.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter"
+          }
+        ]
       },
       {
         "id": "Observation.code",
@@ -97,42 +55,13 @@
         "mustSupport": true
       },
       {
-        "id": "Observation.subject",
-        "path": "Observation.subject",
-        "min": 1,
-        "type": [
-          {
-            "code": "Reference",
-            "targetProfile": [
-              "http://hl7.org/fhir/StructureDefinition/Patient"
-            ]
-          }
-        ],
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.effective[x]",
-        "path": "Observation.effective[x]",
-        "min": 1,
-        "type": [
-          {
-            "code": "dateTime"
-          }
-        ],
-        "mustSupport": true
-      },
-      {
         "id": "Observation.value[x]",
         "path": "Observation.value[x]",
-        "comment": "Das Geburtsland wird mit ISO 3166-1 alpha-2 (zzgl. Sonderkonzepten für staatenlos und ungeklärt) kodiert. Die am LOINC-Code hinterlegte Antwortliste (LL1067-9, normativ) wird nicht verwendet.",
-        "type": [
-          {
-            "code": "CodeableConcept"
-          }
-        ],
+        "comment": "Das Geburtsland wird mit ISO 3166-1 alpha-2 kodiert, wie das Geburtsland der Person im Person-Modul. Ist das Geburtsland nicht bekannt oder wurde die Angabe verweigert, wird statt eines Werts dataAbsentReason angegeben. Für Staaten, die nicht mehr bestehen (z. B. Sowjetunion, Jugoslawien, DDR), können über die extensible-Bindung Codes aus ISO 3166-3 verwendet werden (System urn:iso:std:iso:3166:-3, z. B. SUHH, YUCS, DDDE). Die am LOINC-Code hinterlegte Antwortliste (LL1067-9, normativ) wird nicht verwendet.",
+        "mustSupport": true,
         "binding": {
           "strength": "extensible",
-          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-laendercodes"
+          "valueSet": "http://hl7.org/fhir/ValueSet/iso3166-1-2"
         }
       }
     ]

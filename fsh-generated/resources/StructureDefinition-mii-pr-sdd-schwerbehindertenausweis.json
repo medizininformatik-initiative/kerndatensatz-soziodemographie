@@ -130,7 +130,16 @@
       {
         "id": "Observation.component:gradDerBehinderung.value[x].system",
         "path": "Observation.component.value[x].system",
-        "patternUri": "http://unitsofmeasure.org"
+        "min": 1,
+        "patternUri": "http://unitsofmeasure.org",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:gradDerBehinderung.value[x].code",
+        "path": "Observation.component.value[x].code",
+        "min": 1,
+        "patternCode": "%",
+        "mustSupport": true
       },
       {
         "id": "Observation.component:merkzeichen",

@@ -5,7 +5,7 @@
   "name": "MII_CS_Merkzeichen",
   "id": "mii-cs-sdd-merkzeichen",
   "title": "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
-  "description": "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+  "description": "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen",
   "concept": [
     {
@@ -97,6 +97,26 @@
           "value": "1. Kl. – first class (rail)"
         }
       ]
+    },
+    {
+      "code": "VB",
+      "display": "VB – Versorgungsberechtigt",
+      "designation": [
+        {
+          "language": "en",
+          "value": "VB – entitled to benefits under the social compensation law"
+        }
+      ]
+    },
+    {
+      "code": "EB",
+      "display": "EB – Entschädigungsberechtigt",
+      "designation": [
+        {
+          "language": "en",
+          "value": "EB – entitled to compensation under the Federal Compensation Act (BEG)"
+        }
+      ]
     }
   ],
   "meta": {
@@ -119,5 +139,5 @@
     }
   ],
   "version": "2027.0.0-ballot",
-  "count": 9
+  "count": 11
 }
