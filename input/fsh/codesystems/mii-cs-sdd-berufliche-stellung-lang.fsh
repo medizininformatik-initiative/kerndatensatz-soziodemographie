@@ -18,10 +18,10 @@ Description: "Code System für Berufliche Stellung (Langversion). Antwortkategor
 * #B ^designation[=].value = "academic in a freelance profession (doctor, lawyer, tax advisor, etc.)"
 * #C "Selbstständig im Handel, im Gastgewerbe, im Handwerk, in der Industrie, in der Dienstleistung, auch Ich-AG oder Mitglied einer Produktionsgenossenschaft des Handwerks (PGH) in der DDR"
 * #C ^designation[+].language = #en
-* #C ^designation[=].value = "self-employed in retail, hospitality, skilled trades, industry, or services, also self-employed in a one-person company"
+* #C ^designation[=].value = "self-employed in retail, hospitality, skilled trades, industry, or services, also self-employed in a one-person company (Ich-AG) or member of a craft production cooperative (PGH) in the GDR"
 * #D "Beamter/Beamtin, Richter:in, Berufssoldat:in"
 * #D ^designation[+].language = #en
-* #D ^designation[=].value = "public official (not including candidates), judge"
+* #D ^designation[=].value = "public official, judge, career soldier"
 * #E "Angestellte:r (Angestellte sind Beschäftigte mit überwiegend geistiger Arbeit/Bürotätigkeiten)"
 * #E ^designation[+].language = #en
 * #E ^designation[=].value = "salary earner (employees who predominantly perform intellectual/office work)"

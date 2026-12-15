@@ -52,6 +52,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 * Data types on the page Datasets and Descriptions (unsignedInt/positiveInt instead of Integer) and further table entries.
 * Typos, translations and page titles in both language versions.
 * Unit of the Schuljahre example (`a`).
+* English designations that did not match the German display: Beschäftigungsstatus (long version) codes B and J and Berufliche Stellung (long version) codes C and D.
 
 #### Version 2027.0.0-ballot
 

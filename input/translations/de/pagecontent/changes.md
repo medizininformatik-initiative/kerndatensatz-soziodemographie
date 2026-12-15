@@ -53,6 +53,7 @@ beschreibt.
 * Datentypen auf der Seite Datensätze und Beschreibungen (unsignedInt/positiveInt statt Integer) und weitere Tabelleneinträge.
 * Tippfehler, Übersetzungen und Seitentitel in beiden Sprachversionen.
 * Einheit im Beispiel Schuljahre (`a`).
+* Englische Designations, die nicht zur deutschen Bezeichnung passten: Beschäftigungsstatus (Langversion) Codes B und J und Berufliche Stellung (Langversion) Codes C und D.
 
 #### Version 2027.0.0-ballot
 **Datum:** 14.09.2026
