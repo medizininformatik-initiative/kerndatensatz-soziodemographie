@@ -707,7 +707,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "CodeSystem/mii-cs-sdd-merkzeichen"
       },
       "name" : "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
-      "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+      "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
       "exampleBoolean" : false
     },
     {

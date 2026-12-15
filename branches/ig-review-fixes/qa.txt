@@ -1,10 +1,10 @@
 MII_IG_Soziodemographie : Validation Results
 =========================================
 
-err = 1, warn = 112, info = 278, broken links = 0
+err = 1, warn = 112, info = 286, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Tue Dec 15 16:29:22 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
- Build Errors : 0 / 2 / 0
+Generated Tue Dec 15 16:33:47 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
+ Build Errors : 0 / 2 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-ausbildung : 0 / 4 / 19
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-lang : 0 / 4 / 19
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-minimal : 0 / 4 / 11
@@ -12,7 +12,7 @@ Generated Tue Dec 15 16:29:22 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal : 0 / 4 / 17
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-betreuungssituation : 0 / 4 / 13
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-erhebungsmethode : 0 / 4 / 9
- /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-merkzeichen : 0 / 4 / 21
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-merkzeichen : 0 / 4 / 25
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-monatliches-einkommen : 0 / 4 / 19
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-schulabschluss : 0 / 4 / 21
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-schwerbehindertenausweis : 0 / 4 / 9
@@ -68,6 +68,10 @@ Generated Tue Dec 15 16:29:22 UTC 2026. FHIR version 4.0.1 for de.medizininforma
 == n/a ==
 WARNING: ImplementationGuide: The IG's repository has 7 scripts or programs in sub-folders: scripts/copy-localized-table-backgrounds.sh, scripts/fix-cloud-redirects.mjs, scripts/fix-ig-registry-entry.mjs, scripts/fix-publication-history-links.mjs, scripts/install-history-template.mjs, scripts/merge-publication-webroot.mjs, scripts/verify-preview-preservation.mjs. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
 WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.soziodemographie
+INFORMATION: de/changes.html: No conformance term found in the text:  2 Abs. 2 SchwbAwV, die das Informationsmodell mit dem Verweis auf 
+INFORMATION: de/codesystems.html: No conformance term found in the text:  3 SchwbAwV sowie VB und EB nach 
+INFORMATION: en/changes.html: No conformance term found in the text:  2 Abs. 2 SchwbAwV, which the information model includes by referring to 
+INFORMATION: en/codesystems.html: No conformance term found in the text:  3 SchwbAwV sowie VB und EB nach 
 
 
 == fsh-generated/resources/CodeSystem-mii-cs-sdd-ausbildung.json ==
@@ -243,6 +247,10 @@ INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[7].designatio
 INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[7].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[8].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[8].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[9].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[9].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[10].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[10].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: Resource: The resource CodeSystem/mii-cs-sdd-merkzeichen should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 

@@ -28,7 +28,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T16:27:15+00:00",
+  "date" : "2026-12-15T16:31:19+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -50,7 +50,7 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+  "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -60,7 +60,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 9,
+  "count" : 11,
   "concept" : [{
     "code" : "G",
     "display" : "G – erhebliche Gehbehinderung",
@@ -131,6 +131,22 @@ This Code system is referenced in the definition of the following value sets:
     "designation" : [{
       "language" : "en",
       "value" : "1. Kl. – first class (rail)"
+    }]
+  },
+  {
+    "code" : "VB",
+    "display" : "VB – Versorgungsberechtigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "VB – entitled to benefits under the social compensation law"
+    }]
+  },
+  {
+    "code" : "EB",
+    "display" : "EB – Entschädigungsberechtigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "EB – entitled to compensation under the Federal Compensation Act (BEG)"
     }]
   }]
 }

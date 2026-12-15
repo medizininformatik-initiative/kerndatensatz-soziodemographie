@@ -80,6 +80,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 
 #### Added
 
+* CodeSystem Merkzeichen: codes VB (Versorgungsberechtigt) and EB (Entschädigungsberechtigt) under § 2 Abs. 2 SchwbAwV, which the information model includes by referring to §§ 2–3 SchwbAwV.
 * Examples MII EXA SDD Partnerschaft (keine Angabe) with `dataAbsentReason` and MII EXA SDD Schwerbehindertenausweis (unbefristet).
 * Pages Code Systems and Value Sets in the Artifacts menu.
 * English UML diagram; the UML diagrams are now maintained as PlantUML sources.

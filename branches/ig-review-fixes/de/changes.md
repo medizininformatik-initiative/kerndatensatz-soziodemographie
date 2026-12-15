@@ -82,6 +82,7 @@ Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des M
 
 #### Hinzugefügt
 
+* CodeSystem Merkzeichen: Codes VB (Versorgungsberechtigt) und EB (Entschädigungsberechtigt) nach § 2 Abs. 2 SchwbAwV, die das Informationsmodell mit dem Verweis auf §§ 2–3 SchwbAwV einschließt.
 * Beispiele MII EXA SDD Partnerschaft (keine Angabe) mit `dataAbsentReason` und MII EXA SDD Schwerbehindertenausweis (unbefristet).
 * Seiten CodeSystems und ValueSets im Menü Artefakte.
 * Englisches UML-Diagramm; die UML-Diagramme werden jetzt als PlantUML-Quellen gepflegt.

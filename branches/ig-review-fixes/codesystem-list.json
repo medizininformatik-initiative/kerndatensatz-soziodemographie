@@ -82,7 +82,7 @@
     "status" : "draft",
     "name" : "MII_CS_Merkzeichen",
     "title" : "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
-    "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+    "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-merkzeichen.html" : "MII VS SDD Merkzeichen"

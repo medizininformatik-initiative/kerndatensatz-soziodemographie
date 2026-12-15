@@ -451,7 +451,7 @@
         <reference value="CodeSystem/mii-cs-sdd-merkzeichen"/>
       </reference>
       <name value="MII CS SDD Merkzeichen (SGB IX / SchwbAwV)"/>
-      <description value="Code System für Merkzeichen (SGB IX / SchwbAwV)"/>
+      <description value="Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

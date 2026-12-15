@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="a7713c0e-8f21-41ca-a557-3d5458115070"/>
+  <id value="76e86a3c-0751-448c-b5c5-0f892db19254"/>
   <meta>
-    <lastUpdated value="2026-12-15T16:27:15.821+00:00"/>
+    <lastUpdated value="2026-12-15T16:31:19.545+00:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -211,7 +211,7 @@
         <title value="MII VS SDD Ausbildung"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -220,8 +220,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1759dbad-9b4d-408e-95b5-65c4293130ac"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:f647468b-7a69-4cc1-b5e0-94170e1aad87"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -493,7 +493,7 @@
         <title value="MII VS SDD Ausbildung"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -502,8 +502,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1759dbad-9b4d-408e-95b5-65c4293130ac"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:f647468b-7a69-4cc1-b5e0-94170e1aad87"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -775,7 +775,7 @@
         <title value="MII VS SDD Ausbildung"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -784,8 +784,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:fc346dd8-027f-4e7e-8afa-7e4842581569"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:2577c861-722c-4889-99a5-09a7333f4e6e"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -1057,7 +1057,7 @@
         <title value="MII VS SDD Berufliche Stellung (Langversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1066,8 +1066,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7fdfba8d-b223-48cf-8129-7e32957d621e"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:b699ae14-898e-4bec-be03-754eb665ef25"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -1339,7 +1339,7 @@
         <title value="MII VS SDD Berufliche Stellung (Langversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1348,8 +1348,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7fdfba8d-b223-48cf-8129-7e32957d621e"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:b699ae14-898e-4bec-be03-754eb665ef25"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -1621,7 +1621,7 @@
         <title value="MII VS SDD Berufliche Stellung (Langversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1630,8 +1630,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:54a17c5f-a992-4133-a457-873331ed5c39"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:e56017e5-2cbe-4c8d-ac89-5d98cb938b8f"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -1823,7 +1823,7 @@
         <title value="MII VS SDD Berufliche Stellung (Minimalversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1832,8 +1832,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d6199724-1a42-417b-b79d-1564d7491d92"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:b575a394-0fb2-4088-87eb-ce84ac6f5cd0"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -2005,7 +2005,7 @@
         <title value="MII VS SDD Berufliche Stellung (Minimalversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2014,8 +2014,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d6199724-1a42-417b-b79d-1564d7491d92"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:b575a394-0fb2-4088-87eb-ce84ac6f5cd0"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -2187,7 +2187,7 @@
         <title value="MII VS SDD Berufliche Stellung (Minimalversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2196,8 +2196,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f73aed7d-0f64-4cae-9473-a403824cd799"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:8af54d46-ff56-4a22-81a5-e186483bbfa9"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -2529,7 +2529,7 @@
         <title value="MII VS SDD Beschaeftigungsstatus (Langversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2538,8 +2538,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5f4ffbac-c2c4-4c29-beec-f0912d5f137a"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:24e41940-32a4-492e-a3c5-1dfc824f7ef3"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="12"/>
           <offset value="0"/>
           <parameter>
@@ -2911,7 +2911,7 @@
         <title value="MII VS SDD Beschaeftigungsstatus (Langversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2920,8 +2920,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5f4ffbac-c2c4-4c29-beec-f0912d5f137a"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:24e41940-32a4-492e-a3c5-1dfc824f7ef3"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="12"/>
           <offset value="0"/>
           <parameter>
@@ -3293,7 +3293,7 @@
         <title value="MII VS SDD Beschaeftigungsstatus (Langversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3302,8 +3302,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bf2cba91-22a6-4e65-83ae-1a97fab9e6fa"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:4dc20cad-71bf-47e5-a515-80149f316bf7"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="12"/>
           <offset value="0"/>
           <parameter>
@@ -3575,7 +3575,7 @@
         <title value="MII VS SDD Beschaeftigungsstatus (Minimalversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3584,8 +3584,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:38b961e5-b96f-4571-9a16-1d69f18c872f"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:e84fea6f-1680-4cd5-9ae6-05eb4b74133d"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -3832,7 +3832,7 @@
         <title value="MII VS SDD Beschaeftigungsstatus (Minimalversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3841,8 +3841,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:38b961e5-b96f-4571-9a16-1d69f18c872f"/>
-          <timestamp value="2026-12-15T16:28:55+00:00"/>
+          <identifier value="urn:uuid:e84fea6f-1680-4cd5-9ae6-05eb4b74133d"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -4089,7 +4089,7 @@
         <title value="MII VS SDD Beschaeftigungsstatus (Minimalversion)"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4098,8 +4098,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8bcf023c-09c8-4162-89f6-bc72e2241367"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:f1375999-9c39-450b-ac35-3807d8e81219"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -4306,7 +4306,7 @@
         <title value="MII VS SDD Betreuungssituation"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4315,8 +4315,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9333c9a2-6f9e-4966-90d8-da3a0673238d"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:d3fb9ba3-31ba-4420-9267-69aa593ceb6f"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -4513,7 +4513,7 @@
         <title value="MII VS SDD Betreuungssituation"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4522,8 +4522,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9333c9a2-6f9e-4966-90d8-da3a0673238d"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:d3fb9ba3-31ba-4420-9267-69aa593ceb6f"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -4720,7 +4720,7 @@
         <title value="MII VS SDD Betreuungssituation"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4729,8 +4729,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:df3db622-ba0a-4eed-a1e6-1a3a93cbe1b7"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:688c4145-771e-4caf-b210-2d01199e2466"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -4887,7 +4887,7 @@
         <title value="MII VS SDD Erhebungsmethode"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4896,8 +4896,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1d07933c-904c-4357-ac58-c7278011ce14"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:1cf82fb9-8d60-4ec1-af61-3b3030d341ad"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -5044,7 +5044,7 @@
         <title value="MII VS SDD Erhebungsmethode"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5053,8 +5053,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1d07933c-904c-4357-ac58-c7278011ce14"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:1cf82fb9-8d60-4ec1-af61-3b3030d341ad"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -5201,7 +5201,7 @@
         <title value="MII VS SDD Erhebungsmethode"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5210,8 +5210,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f5f33087-a00a-435b-9ec3-474f42cb62e2"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:bdec34a2-7b74-4527-a42d-969a66b027c3"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -5270,7 +5270,7 @@
                 <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen|2027.0.0-ballot" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button>
               </span>
             </p>
-            <p>This value set contains 9 concepts</p>
+            <p>This value set contains 11 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -5469,6 +5469,46 @@
                   </span>
                 </td>
               </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen-VB"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-sdd-merkzeichen.html#mii-cs-sdd-merkzeichen-VB">VB</a>
+                </td>
+                <td>VB – entitled to benefits under the social compensation law</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;, &quot;version&quot;: &quot;2027.0.0-ballot&quot;, &quot;code&quot;: &quot;VB&quot;, &quot;display&quot;: &quot;VB – entitled to benefits under the social compensation law&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;/&gt;&lt;version value=&quot;2027.0.0-ballot&quot;/&gt;&lt;code value=&quot;VB&quot;/&gt;&lt;display value=&quot;VB – entitled to benefits under the social compensation law&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen-EB"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-sdd-merkzeichen.html#mii-cs-sdd-merkzeichen-EB">EB</a>
+                </td>
+                <td>EB – entitled to compensation under the Federal Compensation Act (BEG)</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;, &quot;version&quot;: &quot;2027.0.0-ballot&quot;, &quot;code&quot;: &quot;EB&quot;, &quot;display&quot;: &quot;EB – entitled to compensation under the Federal Compensation Act (BEG)&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;/&gt;&lt;version value=&quot;2027.0.0-ballot&quot;/&gt;&lt;code value=&quot;EB&quot;/&gt;&lt;display value=&quot;EB – entitled to compensation under the Federal Compensation Act (BEG)&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
             </table>
           </div>
         </text>
@@ -5478,7 +5518,7 @@
         <title value="MII VS SDD Merkzeichen"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5487,9 +5527,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7408c266-7295-4e93-a8c8-7857a08e1914"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
-          <total value="9"/>
+          <identifier value="urn:uuid:887a839b-69cf-40a6-8434-f8fb21a26ca0"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
+          <total value="11"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -5556,6 +5596,16 @@
             <code value="1Kl"/>
             <display value="1. Kl. – first class (rail)"/>
           </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"/>
+            <code value="VB"/>
+            <display value="VB – entitled to benefits under the social compensation law"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"/>
+            <code value="EB"/>
+            <display value="EB – entitled to compensation under the Federal Compensation Act (BEG)"/>
+          </contains>
         </expansion>
       </ValueSet>
     </resource>
@@ -5577,7 +5627,7 @@
                 <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen|2027.0.0-ballot" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button>
               </span>
             </p>
-            <p>This value set contains 9 concepts</p>
+            <p>This value set contains 11 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -5776,6 +5826,46 @@
                   </span>
                 </td>
               </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen-VB"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-sdd-merkzeichen.html#mii-cs-sdd-merkzeichen-VB">VB</a>
+                </td>
+                <td>VB – entitled to benefits under the social compensation law</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;, &quot;version&quot;: &quot;2027.0.0-ballot&quot;, &quot;code&quot;: &quot;VB&quot;, &quot;display&quot;: &quot;VB – entitled to benefits under the social compensation law&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;/&gt;&lt;version value=&quot;2027.0.0-ballot&quot;/&gt;&lt;code value=&quot;VB&quot;/&gt;&lt;display value=&quot;VB – entitled to benefits under the social compensation law&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen-EB"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-sdd-merkzeichen.html#mii-cs-sdd-merkzeichen-EB">EB</a>
+                </td>
+                <td>EB – entitled to compensation under the Federal Compensation Act (BEG)</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;, &quot;version&quot;: &quot;2027.0.0-ballot&quot;, &quot;code&quot;: &quot;EB&quot;, &quot;display&quot;: &quot;EB – entitled to compensation under the Federal Compensation Act (BEG)&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;/&gt;&lt;version value=&quot;2027.0.0-ballot&quot;/&gt;&lt;code value=&quot;EB&quot;/&gt;&lt;display value=&quot;EB – entitled to compensation under the Federal Compensation Act (BEG)&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
             </table>
           </div>
         </text>
@@ -5785,7 +5875,7 @@
         <title value="MII VS SDD Merkzeichen"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5794,9 +5884,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7408c266-7295-4e93-a8c8-7857a08e1914"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
-          <total value="9"/>
+          <identifier value="urn:uuid:887a839b-69cf-40a6-8434-f8fb21a26ca0"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
+          <total value="11"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -5863,6 +5953,16 @@
             <code value="1Kl"/>
             <display value="1. Kl. – first class (rail)"/>
           </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"/>
+            <code value="VB"/>
+            <display value="VB – entitled to benefits under the social compensation law"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"/>
+            <code value="EB"/>
+            <display value="EB – entitled to compensation under the Federal Compensation Act (BEG)"/>
+          </contains>
         </expansion>
       </ValueSet>
     </resource>
@@ -5884,7 +5984,7 @@
                 <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen|2027.0.0-ballot" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button>
               </span>
             </p>
-            <p>This value set contains 9 concepts</p>
+            <p>This value set contains 11 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -6083,6 +6183,46 @@
                   </span>
                 </td>
               </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen-VB"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-sdd-merkzeichen.html#mii-cs-sdd-merkzeichen-VB">VB</a>
+                </td>
+                <td>VB – Versorgungsberechtigt</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;, &quot;version&quot;: &quot;2027.0.0-ballot&quot;, &quot;code&quot;: &quot;VB&quot;, &quot;display&quot;: &quot;VB – Versorgungsberechtigt&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;/&gt;&lt;version value=&quot;2027.0.0-ballot&quot;/&gt;&lt;code value=&quot;VB&quot;/&gt;&lt;display value=&quot;VB – Versorgungsberechtigt&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen-EB"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-sdd-merkzeichen.html#mii-cs-sdd-merkzeichen-EB">EB</a>
+                </td>
+                <td>EB – Entschädigungsberechtigt</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;, &quot;version&quot;: &quot;2027.0.0-ballot&quot;, &quot;code&quot;: &quot;EB&quot;, &quot;display&quot;: &quot;EB – Entschädigungsberechtigt&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen&quot;/&gt;&lt;version value=&quot;2027.0.0-ballot&quot;/&gt;&lt;code value=&quot;EB&quot;/&gt;&lt;display value=&quot;EB – Entschädigungsberechtigt&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                  </span>
+                </td>
+              </tr>
             </table>
           </div>
         </text>
@@ -6092,7 +6232,7 @@
         <title value="MII VS SDD Merkzeichen"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6101,9 +6241,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:297303fd-b30c-4684-a430-2a8ed4e60197"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
-          <total value="9"/>
+          <identifier value="urn:uuid:614749fc-7f53-452a-a97c-c761a9a774f3"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
+          <total value="11"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -6169,6 +6309,16 @@
             <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"/>
             <code value="1Kl"/>
             <display value="1. Kl. – 1. Klasse (Bahn)"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"/>
+            <code value="VB"/>
+            <display value="VB – Versorgungsberechtigt"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"/>
+            <code value="EB"/>
+            <display value="EB – Entschädigungsberechtigt"/>
           </contains>
         </expansion>
       </ValueSet>
@@ -6379,7 +6529,7 @@
         <title value="MII VS SDD Monatliches Einkommen"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6388,8 +6538,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:62468631-20ac-44cd-8309-538c679e98d1"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:2a91af07-145c-456d-9bf8-3144b5685ce3"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -6661,7 +6811,7 @@
         <title value="MII VS SDD Monatliches Einkommen"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6670,8 +6820,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:62468631-20ac-44cd-8309-538c679e98d1"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:2a91af07-145c-456d-9bf8-3144b5685ce3"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -6943,7 +7093,7 @@
         <title value="MII VS SDD Monatliches Einkommen"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6952,8 +7102,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:83ce8c08-f043-4a34-a014-25c57d5ad509"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:2da15dfb-2e4f-42e3-a7c5-7252d866969b"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -7245,7 +7395,7 @@
         <title value="MII VS SDD Schulabschluss"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7254,8 +7404,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6b1cede0-21b8-4943-8888-44eaaea38c81"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:23840933-e536-444b-ae08-83d4ba841af3"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -7552,7 +7702,7 @@
         <title value="MII VS SDD Schulabschluss"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7561,8 +7711,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6b1cede0-21b8-4943-8888-44eaaea38c81"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:23840933-e536-444b-ae08-83d4ba841af3"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -7859,7 +8009,7 @@
         <title value="MII VS SDD Schulabschluss"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-12-15T16:27:15+00:00"/>
+        <date value="2026-12-15T16:31:19+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7868,8 +8018,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c9282708-e588-4c0a-bde8-98cdb0755532"/>
-          <timestamp value="2026-12-15T16:28:56+00:00"/>
+          <identifier value="urn:uuid:cd85f38c-eeb0-45c4-9ee8-42ac9bfe7c74"/>
+          <timestamp value="2026-12-15T16:33:18+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
