@@ -29,3 +29,5 @@ Description: "Anzahl der Personen, die ständig im Haushalt der Person leben."
 * valueQuantity.system = $UCUM
 * valueQuantity.code 1..1 MS
 * valueQuantity.code = #1
+
+* component 0..0

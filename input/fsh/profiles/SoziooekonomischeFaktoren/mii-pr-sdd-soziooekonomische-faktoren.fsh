@@ -31,4 +31,5 @@ Description: "Abstraktes Basisprofil für die sozioökonomischen Faktoren. Es le
 * value[x] only CodeableConcept or Quantity
 
 * dataAbsentReason MS
+* component 0..0
 * hasMember 0..0
