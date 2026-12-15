@@ -35,6 +35,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 * Descriptions sharpened: Schuljahre now counts only years at a general education school; Partnerschaft refers to a partner from the same household; Vertrauensperson asks whether a trusted person exists; Beschäftigungsstatus and Berufliche Stellung are clearly separated; Berufliche Stellung and Beschäftigungsstatus explain the long and minimal version and their sources.
 * All CodeSystems of the module are declared as German (`language = de`) and have English designations for every code.
 * Title of the logical model: MII LM Soziodemographische Daten.
+* CodeSystem Betreuungssituation: code E is now "Sonstige Betreuung, und zwar" (other care, namely) instead of "Anmerkung" (comment), so that it is a category of its own like "anderer Abschluss, und zwar" in Ausbildung and Schulabschluss; the free text is still required by invariant bts-1.
 * MII PR SDD Monatliches Einkommen: comment on `valueCodeableConcept` explaining why the income band is coded although LOINC 98161-3 has a quantitative scale; the corresponding validator warnings are suppressed with this justification.
 * Logical model: the element paths now start with `SoziodemographischeDaten` instead of `mii-lm-sdd` (set via `type`), so that they meet the FHIR naming rule eld-20; id and canonical URL are unchanged.
 * Logical model: `lebenssituation.haushaltsgroesse` now has the data type Quantity instead of CodeableConcept, matching the profile MII PR SDD Haushaltsgroesse.

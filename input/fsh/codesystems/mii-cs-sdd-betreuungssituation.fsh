@@ -22,6 +22,6 @@ Description: "Code System für Betreuungssituation"
 * #D "Dauerhafte Betreuung (z. B. Pflegeheim)"
 * #D ^designation[+].language = #en
 * #D ^designation[=].value = "Permanent care (e.g. nursing home)"
-* #E "Anmerkung"
+* #E "Sonstige Betreuung, und zwar"
 * #E ^designation[+].language = #en
-* #E ^designation[=].value = "Comment"
+* #E ^designation[=].value = "Other care, namely"

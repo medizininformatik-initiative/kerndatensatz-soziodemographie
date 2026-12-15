@@ -18,7 +18,7 @@ Description: "Aktuelle Betreuungssituation"
 * valueCodeableConcept from mii-vs-sdd-betreuungssituation (required)
 
 * valueCodeableConcept.text MS
-* valueCodeableConcept.text ^short = "Freitext bei Code E (Anmerkung)"
+* valueCodeableConcept.text ^short = "Freitext bei Code E (sonstige Betreuung)"
 
 * obeys bts-1
 
