@@ -18,3 +18,5 @@ Description: "Höchster erreichter allgemeinbildender Schulabschluss"
 
 * valueCodeableConcept.text MS
 * valueCodeableConcept.text ^short = "Freitext bei Code I (anderer Schulabschluss)"
+
+* obeys sab-1

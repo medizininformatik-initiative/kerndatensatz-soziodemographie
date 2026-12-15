@@ -27,6 +27,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 * MII PR SDD Haushaltsgroesse: new invariant hhg-1 – the household size is a whole number of at least 1, as the respondent is part of the household.
 * MII PR SDD Schwerbehindertenausweis: the degree of disability (`gradDerBehinderung`) now has the fixed UCUM code `%`; `system` and `code` are required.
 * MII PR SDD Schuljahre: `valueQuantity` now has the fixed UCUM code `a` (year); `system` and `code` are required.
+* MII PR SDD Ausbildung and MII PR SDD Schulabschluss: new invariants aus-1 and sab-1 – free text (`valueCodeableConcept.text`) is required when code H ("anderer beruflicher Abschluss, und zwar") or code I ("anderer Schulabschluss, und zwar") is used, as already for Beschäftigungsstatus (bs-1) and Betreuungssituation (bts-1).
 * Descriptions sharpened: Schuljahre now counts only years at a general education school; Partnerschaft refers to a partner from the same household; Vertrauensperson asks whether a trusted person exists; Beschäftigungsstatus and Berufliche Stellung are clearly separated; Berufliche Stellung and Beschäftigungsstatus explain the long and minimal version and their sources.
 * All CodeSystems of the module are declared as German (`language = de`) and have English designations for every code.
 * Title of the logical model: MII LM Soziodemographische Daten.

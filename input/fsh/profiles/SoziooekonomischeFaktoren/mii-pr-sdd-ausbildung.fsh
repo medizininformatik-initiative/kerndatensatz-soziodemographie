@@ -18,3 +18,5 @@ Description: "Höchster beruflicher Ausbildungsabschluss"
 
 * valueCodeableConcept.text MS
 * valueCodeableConcept.text ^short = "Freitext bei Code H (anderer beruflicher Abschluss)"
+
+* obeys aus-1
