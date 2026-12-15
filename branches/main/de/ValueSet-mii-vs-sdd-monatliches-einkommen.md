@@ -33,7 +33,7 @@
   "title" : "MII VS SDD Monatliches Einkommen",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T17:51:28+00:00",
+  "date" : "2026-12-15T18:33:12+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
