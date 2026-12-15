@@ -1,9 +1,5 @@
 # MII EXA SDD Geburtsland Vater - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Geburtsland Vater**
-
 ## Beispiel Observation: MII EXA SDD Geburtsland Vater
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md)
+Profil: [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsla
 
 **code**: Geburtsland des Vaters
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 

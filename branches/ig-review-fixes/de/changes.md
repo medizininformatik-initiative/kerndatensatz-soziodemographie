@@ -1,8 +1,5 @@
 # Änderungshistorie - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Änderungshistorie**
-
 ## Änderungshistorie
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -11,16 +8,18 @@ Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des M
 
 -------
 
-#### Unveröffentlicht
+### Unveröffentlicht
 
 Änderungen aufgrund der Ballot-Kommentare zur Version 2027.0.0-ballot. Die Struktur des Informationsmodells (logisches Modell) ist unverändert.
 
-##### Geändert
+#### Geändert
 
-* **Nicht abwärtskompatibel:** Die Codes der CodeSystems Ausbildung, Berufliche Stellung (Lang- und Minimalversion), Beschäftigungsstatus (Lang- und Minimalversion), Betreuungssituation und Schulabschluss sind jetzt Buchstaben (A, B, C …) statt Ziffern; die Antwortkategorien selbst sind unverändert. Die Invarianten, die sich auf diese Codes beziehen, wurden angepasst.
-* **Nicht abwärtskompatibel:** MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).
-* **Nicht abwärtskompatibel:** MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente `gueltigkeitszeitraum` mit `valuePeriod` statt zwei dateTime-Komponenten; die Codes `gueltig-von` und `gueltig-bis` wurden durch `gueltigkeitszeitraum` ersetzt. Fehlt `end`, ist der Ausweis unbefristet.
-* **Nicht abwärtskompatibel:** `Observation.code` wurde in folgenden Profilen geändert: 
+* Die Codes der CodeSystems Ausbildung, Berufliche Stellung (Lang- und Minimalversion), Beschäftigungsstatus (Lang- und Minimalversion), Betreuungssituation und Schulabschluss sind jetzt Buchstaben (A, B, C …) statt Ziffern; die Antwortkategorien selbst sind unverändert. Die Invarianten, die sich auf diese Codes beziehen, wurden angepasst.
+* MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).
+* MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente `gueltigkeitszeitraum` mit `valuePeriod` statt zwei dateTime-Komponenten; die Codes `gueltig-von` und `gueltig-bis` wurden durch `gueltigkeitszeitraum` ersetzt. Fehlt `end`, ist der Ausweis unbefristet.
+* MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater sind jetzt direkt an ISO 3166-1 alpha-2 gebunden (http://hl7.org/fhir/ValueSet/iso3166-1-2, extensible), wie das Geburtsland im Person-Modul. Fehlende Angaben werden mit `dataAbsentReason` angegeben; Staaten, die nicht mehr bestehen, können mit ISO 3166-3 kodiert werden.
+* CodeSystem Erhebungsmethode: Die Codes `fremdeinschätzung` und `medizinischeeinschätzung` werden jetzt ohne Umlaute als `fremdeinschaetzung` und `medizinischeeinschaetzung` geschrieben; der Code `selbstauskunft` heißt passend zu seinem Anzeigetext jetzt `selbstangabe`. Die Anzeigetexte sind unverändert.
+* `Observation.code` wurde in folgenden Profilen geändert: 
 *  
 
 | | |
@@ -67,11 +66,18 @@ Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des M
 | MII PR SDD Haushaltsgroesse: zusätzliche SNOMED-CT-Kodierung 224525003 | Number in household | ;`valueQuantity`hat den festen UCUM-Code`1`. |
 
  
+* MII PR SDD Haushaltsgroesse: neue Invariante hhg-1 – die Haushaltsgröße ist eine ganze Zahl von mindestens 1, da die befragte Person selbst zum Haushalt zählt.
+* MII PR SDD Schwerbehindertenausweis: Der Grad der Behinderung (`gradDerBehinderung`) hat jetzt den festen UCUM-Code `%`; `system` und `code` sind verpflichtend.
+* MII PR SDD Schuljahre: `valueQuantity` hat jetzt den festen UCUM-Code `a` (Jahr); `system` und `code` sind verpflichtend.
+* `component` ist in MII PR SDD Haushaltsgroesse und in allen Profilen der Sozioökonomischen Faktoren nicht mehr zulässig (festgelegt im abstrakten Basisprofil MII PR SDD Soziooekonomische Faktoren). Innerhalb der Lebenssituation verwendet nur MII PR SDD Schwerbehindertenausweis Komponenten.
+* MII PR SDD Ausbildung und MII PR SDD Schulabschluss: neue Invarianten aus-1 und sab-1 – Freitext (`valueCodeableConcept.text`) ist verpflichtend, wenn Code H („anderer beruflicher Abschluss, und zwar“) bzw. Code I („anderer Schulabschluss, und zwar“) verwendet wird, wie bereits bei Beschäftigungsstatus (bs-1) und Betreuungssituation (bts-1).
 * Beschreibungen geschärft: Schuljahre zählt nur noch Jahre an einer allgemeinbildenden Schule; Partnerschaft bezieht sich auf eine Person aus dem eigenen Haushalt; Vertrauensperson fragt nach dem Vorhandensein einer Vertrauensperson; Beschäftigungsstatus und Berufliche Stellung sind klar voneinander abgegrenzt; Berufliche Stellung und Beschäftigungsstatus erklären Lang- und Minimalversion und deren Quellen.
 * Alle CodeSystems des Moduls sind als deutschsprachig ausgewiesen (`language = de`) und haben für jeden Code eine englische Designation.
 * Titel des logischen Modells: MII LM Soziodemographische Daten.
+* Logisches Modell: `lebenssituation.haushaltsgroesse` hat jetzt den Datentyp Quantity statt CodeableConcept, passend zum Profil MII PR SDD Haushaltsgroesse.
+* Logisches Modell: `soziooekonomischeFaktoren.schulbildung` hat jetzt zwei Unterelemente, `schulabschluss` (CodeableConcept, Langversion) und `schuljahre` (Quantity, Minimalversion), sodass beide Versionen wie in den Profilen unabhängig voneinander angegeben werden können.
 
-##### Hinzugefügt
+#### Hinzugefügt
 
 * Beispiele MII EXA SDD Partnerschaft (keine Angabe) mit `dataAbsentReason` und MII EXA SDD Schwerbehindertenausweis (unbefristet).
 * Seiten CodeSystems und ValueSets im Menü Artefakte.
@@ -81,25 +87,30 @@ Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des M
 * Kommentar in Geburtsland Mutter/Vater, dass die LOINC-Antwortlisten nicht verwendet werden.
 * Kurzbeschreibungen für alle `hasMember`-Slices in MII PR SDD Datenerhebung.
 
-##### Entfernt
+#### Entfernt
 
+* ValueSet MII VS SDD Laendercodes und CodeSystem MII CS SDD Laendercodes Sonder (staatenlos, ungeklärte Staatsangehörigkeit): Sie wurden nur für Geburtsland Mutter/Vater verwendet, wo diese Konzepte nicht zutreffen.
 * Beispiel zum jetzt abstrakten Profil MII PR SDD Soziooekonomische Faktoren.
 
-##### Korrigiert
+#### Korrigiert
 
 * Datentypen auf der Seite Datensätze und Beschreibungen (unsignedInt/positiveInt statt Integer) und weitere Tabelleneinträge.
 * Tippfehler, Übersetzungen und Seitentitel in beiden Sprachversionen.
 * Einheit im Beispiel Schuljahre (`a`).
+* Beschäftigungsstatus (Langversion) Code F: Die veraltete Betragsangabe „538-Euro-Job“ wurde aus der Bezeichnung entfernt; „Minijob“ deckt die geringfügige Beschäftigung unabhängig von der jeweils geltenden Verdienstgrenze ab.
+* SNOMED-CT-Copyright-Hinweis (`copyright`) in allen Profilen ergänzt, die SNOMED-CT-Codes verwenden: Datenerhebung, Betreuungssituation, Haushaltsgroesse, Partnerschaft, Vertrauensperson und Schulabschluss.
+* Monatliches Einkommen: Die oberste Kategorie heißt jetzt „5.000 € und mehr“ statt „Über 5.000 €“; ein Einkommen von genau 5.000 € fiel bisher in keine Kategorie.
+* Englische Designations, die nicht zur deutschen Bezeichnung passten: Beschäftigungsstatus (Langversion) Codes B und J und Berufliche Stellung (Langversion) Codes C und D.
 
-#### Version 2027.0.0-ballot
+### Version 2027.0.0-ballot
 
 **Datum:** 14.09.2026
 
-#### Version 2027.0.0-ballot.rc1
+### Version 2027.0.0-ballot.rc1
 
 **Datum:** 31.08.2026
 
-##### Hinzugefügt
+#### Hinzugefügt
 
 * Erstveröffentlichung des Moduls Soziodemographische Daten.
 

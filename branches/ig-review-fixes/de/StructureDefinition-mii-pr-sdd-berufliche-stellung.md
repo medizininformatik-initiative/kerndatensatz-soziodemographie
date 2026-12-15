@@ -1,23 +1,11 @@
 # MII PR SDD Berufliche Stellung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Berufliche Stellung**
-
 ## Ressourcenprofil: MII PR SDD Berufliche Stellung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-12-11 | *Maschinenlesbarer Name*:MII_PR_SDD_Berufliche_Stellung |
-
- 
-Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben. 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profile: [Observation/mii-exa-sdd-berufliche-stellung](Observation-mii-exa-sdd-berufliche-stellung.md)
+* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profil: [Observation/mii-exa-sdd-berufliche-stellung](Observation-mii-exa-sdd-berufliche-stellung.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-berufliche-stellung.json)
 
@@ -47,17 +35,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
-** Summary **
-
-Mandatory: 1 element(3 nested mandatory elements)
- Must-Support: 8 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.value[x].coding (Closed)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -80,17 +57,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
-** Summary **
-
-Mandatory: 1 element(3 nested mandatory elements)
- Must-Support: 8 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.value[x].coding (Closed)
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-berufliche-stellung.csv), [Excel](../StructureDefinition-mii-pr-sdd-berufliche-stellung.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-berufliche-stellung.sch) 
@@ -108,7 +74,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-b
   "name" : "MII_PR_SDD_Berufliche_Stellung",
   "title" : "MII PR SDD Berufliche Stellung",
   "status" : "draft",
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

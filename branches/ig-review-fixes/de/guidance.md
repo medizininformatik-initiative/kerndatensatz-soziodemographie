@@ -1,8 +1,5 @@
 # Anleitung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Anleitung**
-
 ## Anleitung
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -103,8 +100,8 @@ Die [Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md) fasst die e
 | Lebenssituation | `lebenssituation.haushaltsgroesse` | Haushaltsgröße | [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md) | `haushaltsgroesse` |
 | Lebenssituation | `lebenssituation.betreuungssituation` | Betreuungssituation | [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md) | `betreuungssituation` |
 | Lebenssituation | `lebenssituation.schwerbehindertenausweis` | Schwerbehindertenausweis | [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md) | `schwerbehindertenausweis` |
-| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.schulbildung` | Schulbildung (Langversion) | [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md) | `schulabschluss` |
-| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.schulbildung` | Schulbildung (Minimalversion) | [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md) | `schuljahre` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.schulbildung.schulabschluss` | Schulbildung (Langversion) | [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md) | `schulabschluss` |
+| Sozioökonomische Faktoren | `soziooekonomischeFaktoren.schulbildung.schuljahre` | Schulbildung (Minimalversion) | [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md) | `schuljahre` |
 | Sozioökonomische Faktoren | `soziooekonomischeFaktoren.ausbildung` | Ausbildung | [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md) | `ausbildung` |
 | Sozioökonomische Faktoren | `soziooekonomischeFaktoren.beschaeftigungsstatus` | Beschäftigungsstatus | [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md) | `beschaeftigungsstatus` |
 | Sozioökonomische Faktoren | `soziooekonomischeFaktoren.beruflicheStellung` | Berufliche Stellung | [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md) | `beruflichestellung` |

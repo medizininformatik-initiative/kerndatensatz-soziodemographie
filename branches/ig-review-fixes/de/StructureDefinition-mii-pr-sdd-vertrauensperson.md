@@ -1,23 +1,11 @@
 # MII PR SDD Vertrauensperson - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Vertrauensperson**
-
 ## Ressourcenprofil: MII PR SDD Vertrauensperson 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-vertrauensperson | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-12-11 | *Maschinenlesbarer Name*:MII_PR_SDD_Vertrauensperson |
-
- 
-Angabe, ob mindestens eine Vertrauensperson vorhanden ist (ja/nein), d. h. eine Person, der die Person uneingeschränkt vertrauen und mit der sie persönliche Dinge besprechen kann 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profile: [Observation/mii-exa-sdd-vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.md)
+* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profil: [Observation/mii-exa-sdd-vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-vertrauensperson.json)
 
@@ -47,12 +35,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 3 elements
- Prohibited: 1 element
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -75,12 +57,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 3 elements
- Prohibited: 1 element
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-vertrauensperson.csv), [Excel](../StructureDefinition-mii-pr-sdd-vertrauensperson.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-vertrauensperson.sch) 
@@ -98,7 +74,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-v
   "name" : "MII_PR_SDD_Vertrauensperson",
   "title" : "MII PR SDD Vertrauensperson",
   "status" : "draft",
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -128,6 +104,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-v
       "display" : "Germany"
     }]
   }],
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

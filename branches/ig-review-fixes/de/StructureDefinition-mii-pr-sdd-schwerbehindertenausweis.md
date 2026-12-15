@@ -1,23 +1,11 @@
 # MII PR SDD Schwerbehindertenausweis - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Schwerbehindertenausweis**
-
 ## Ressourcenprofil: MII PR SDD Schwerbehindertenausweis 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-12-11 | *Maschinenlesbarer Name*:MII_PR_SDD_Schwerbehindertenausweis |
-
- 
-Vorliegen eines Schwerbehindertenausweises des Patienten 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profile: [Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.md) and [Observation/mii-exa-sdd-schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md)
+* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profil: [Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.md) and [Observation/mii-exa-sdd-schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.json)
 
@@ -47,17 +35,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
 
-** Summary **
-
-Mandatory: 1 element(2 nested mandatory elements)
- Must-Support: 10 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.component (Closed)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -80,17 +57,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
 
-** Summary **
-
-Mandatory: 1 element(2 nested mandatory elements)
- Must-Support: 10 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.component (Closed)
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.csv), [Excel](../StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.sch) 
@@ -108,7 +74,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
   "name" : "MII_PR_SDD_Schwerbehindertenausweis",
   "title" : "MII PR SDD Schwerbehindertenausweis",
   "status" : "draft",
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -269,7 +235,16 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
     {
       "id" : "Observation.component:gradDerBehinderung.value[x].system",
       "path" : "Observation.component.value[x].system",
-      "patternUri" : "http://unitsofmeasure.org"
+      "min" : 1,
+      "patternUri" : "http://unitsofmeasure.org",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:gradDerBehinderung.value[x].code",
+      "path" : "Observation.component.value[x].code",
+      "min" : 1,
+      "patternCode" : "%",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:merkzeichen",

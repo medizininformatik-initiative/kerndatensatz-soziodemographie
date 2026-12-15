@@ -1,18 +1,6 @@
 # MII CS SDD Monatliches Einkommen - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS SDD Monatliches Einkommen**
-
 ## CodeSystem: MII CS SDD Monatliches Einkommen 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen | *Version*:2027.0.0-ballot |
-| Draft as of 2026-12-11 | *Computable Name*:MII_CS_SDD_Monatliches_Einkommen |
-
- 
-Code System für monatliches Einkommen 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -40,7 +28,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SDD Monatliches Einkommen",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -131,10 +119,10 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "code" : "5000",
-    "display" : "Über 5.000 €",
+    "display" : "5.000 € und mehr",
     "designation" : [{
       "language" : "en",
-      "value" : "more than 5,000 €"
+      "value" : "5,000 € or more"
     }]
   }]
 }

@@ -1,8 +1,5 @@
 # Examples - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Examples**
-
 ## Examples
 
 This Implementation Guide includes example instances for all profiles. The example titles and the descriptions stored in the example instances are in German (see [Translation Information](translationinfo.md)).

@@ -1,8 +1,5 @@
 # CodeSystems - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **CodeSystems**
-
 ## CodeSystems
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -16,7 +13,6 @@ Für diesen Implementierungsleitfaden wurden die folgenden CodeSystems definiert
 * [MII CS SDD Beschaeftigungsstatus (Minimalversion)](CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.md) - Code System für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.
 * [MII CS SDD Betreuungssituation](CodeSystem-mii-cs-sdd-betreuungssituation.md) - Code System für Betreuungssituation
 * [MII CS SDD Erhebungsmethode](CodeSystem-mii-cs-sdd-erhebungsmethode.md) - Code System für Erhebungsmethode
-* [MII CS SDD Laendercodes Sonder](CodeSystem-mii-cs-sdd-laendercodes-sonder.md) - Sonderkonzepte für Ländercodes, die nicht in ISO 3166-1 alpha-2 enthalten sind: staatenlos und ungeklärte Staatsangehörigkeit.
 * [MII CS SDD Merkzeichen (SGB IX / SchwbAwV)](CodeSystem-mii-cs-sdd-merkzeichen.md) - Code System für Merkzeichen (SGB IX / SchwbAwV)
 * [MII CS SDD Monatliches Einkommen](CodeSystem-mii-cs-sdd-monatliches-einkommen.md) - Code System für monatliches Einkommen
 * [MII CS SDD Schulabschluss](CodeSystem-mii-cs-sdd-schulabschluss.md) - Code System für Schulabschluss

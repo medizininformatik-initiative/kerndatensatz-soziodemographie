@@ -1,9 +1,5 @@
 # MII EXA SDD Schulabschluss - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Schulabschluss**
-
 ## Beispiel Observation: MII EXA SDD Schulabschluss
 
 -------
@@ -14,7 +10,7 @@
 
 Language: de
 
-Profile: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md)
+Profil: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md)
 
 **status**: Final
 
@@ -22,7 +18,7 @@ Profile: [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschlu
 
 **code**: Höchster allgemeinbildender Schulabschluss
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 

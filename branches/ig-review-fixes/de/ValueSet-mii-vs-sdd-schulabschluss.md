@@ -1,18 +1,6 @@
 # MII VS SDD Schulabschluss - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS SDD Schulabschluss**
-
 ## ValueSet: MII VS SDD Schulabschluss 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-schulabschluss | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-12-11 | *Maschinenlesbarer Name*:MII_VS_SDD_Schulabschluss |
-
- 
-Value Set für Schulabschluss 
 
  **References** 
 
@@ -45,7 +33,7 @@ Value Set für Schulabschluss
   "title" : "MII VS SDD Schulabschluss",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

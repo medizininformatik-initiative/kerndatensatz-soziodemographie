@@ -48,13 +48,6 @@
   "name" : "MII_CS_SDD_Erhebungsmethode"
 },
 {
-  "id" : "mii-cs-sdd-laendercodes-sonder",
-  "type" : "CodeSystem",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder",
-  "version" : "2027.0.0-ballot",
-  "name" : "MII_CS_SDD_Laendercodes_Sonder"
-},
-{
   "id" : "mii-cs-sdd-merkzeichen",
   "type" : "CodeSystem",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen",
@@ -263,13 +256,6 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-erhebungsmethode",
   "version" : "2027.0.0-ballot",
   "name" : "MII_VS_SDD_Erhebungsmethode"
-},
-{
-  "id" : "mii-vs-sdd-laendercodes",
-  "type" : "ValueSet",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-laendercodes",
-  "version" : "2027.0.0-ballot",
-  "name" : "MII_VS_SDD_Laendercodes"
 },
 {
   "id" : "mii-vs-sdd-merkzeichen",

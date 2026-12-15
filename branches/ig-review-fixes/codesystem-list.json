@@ -77,17 +77,6 @@
     "ValueSet-mii-vs-sdd-erhebungsmethode.html" : "MII VS SDD Erhebungsmethode"
   },
   {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder",
-    "version" : "2027.0.0-ballot",
-    "status" : "draft",
-    "name" : "MII_CS_SDD_Laendercodes_Sonder",
-    "title" : "MII CS SDD Laendercodes Sonder",
-    "description" : "Sonderkonzepte für Ländercodes, die nicht in ISO 3166-1 alpha-2 enthalten sind: staatenlos und ungeklärte Staatsangehörigkeit.",
-    "uses" : {
-    },
-    "ValueSet-mii-vs-sdd-laendercodes.html" : "MII VS SDD Laendercodes"
-  },
-  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen",
     "version" : "2027.0.0-ballot",
     "status" : "draft",

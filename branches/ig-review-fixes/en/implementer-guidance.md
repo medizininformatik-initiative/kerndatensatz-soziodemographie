@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 ### Context in the overall project / relationships to other modules

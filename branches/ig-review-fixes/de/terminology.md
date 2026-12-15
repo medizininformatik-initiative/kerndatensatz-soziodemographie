@@ -1,15 +1,12 @@
 # Terminologie - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Terminologie**
-
 ## Terminologie
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Die Kodierungen des Moduls basieren überwiegend auf den Demographischen Standards 2024 von GESIS. Einzelne Kodierungen wurden für die Anwendung im klinischen Alltag vereinfacht; weitere Kodierungen wurden durch die Arbeitsgruppe für das Modul Soziodemographische Daten entwickelt.
 
-Die Länderangaben zu Geburtsland und Staatsangehörigkeit sollen mit ISO 3166-1 Alpha-2 abgebildet werden. Die Erstsprache soll mit ISO 639 kodiert werden.
+Die Länderangaben zu Geburtsland und Staatsangehörigkeit sollen mit ISO 3166-1 Alpha-2 abgebildet werden. Für das Geburtsland von Mutter und Vater können Staaten, die nicht mehr bestehen (z. B. Sowjetunion, Jugoslawien, DDR), mit ISO 3166-3 kodiert werden; ist das Geburtsland nicht bekannt, wird `dataAbsentReason` angegeben. Die Erstsprache soll mit ISO 639 kodiert werden.
 
 Die Kodierung der Merkzeichen des Schwerbehindertenausweises orientiert sich an den einschlägigen Regelungen der Schwerbehindertenausweisverordnung.
 

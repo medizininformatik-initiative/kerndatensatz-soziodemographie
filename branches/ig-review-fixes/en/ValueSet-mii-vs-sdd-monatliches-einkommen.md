@@ -1,18 +1,6 @@
 # MII VS SDD Monatliches Einkommen - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS SDD Monatliches Einkommen**
-
 ## ValueSet: MII VS SDD Monatliches Einkommen 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-monatliches-einkommen | *Version*:2027.0.0-ballot |
-| Draft as of 2026-12-11 | *Computable Name*:MII_VS_SDD_Monatliches_Einkommen |
-
- 
-Value Set für monatliches Einkommen 
 
  **References** 
 
@@ -45,7 +33,7 @@ Value Set für monatliches Einkommen
   "title" : "MII VS SDD Monatliches Einkommen",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

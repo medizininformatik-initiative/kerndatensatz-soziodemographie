@@ -1,9 +1,5 @@
 # MII EXA SDD Schwerbehindertenausweis (unbefristet) - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA SDD Schwerbehindertenausweis (unbefristet)**
-
 ## Example Observation: MII EXA SDD Schwerbehindertenausweis (unbefristet)
 
 -------
@@ -22,13 +18,13 @@ Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sc
 
 **code**: Schwerbehindertenausweis
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
 **value**: Yes
 
-> **component****code**: Grad der Behinderung**value**: 80 %
+> **component****code**: Grad der Behinderung**value**: 80 % (Details: UCUM code% = '%')
 
 > **component****code**: Gültigkeitszeitraum**value**: 2019-03-01 --> (ongoing)
 
@@ -86,7 +82,8 @@ Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sc
     "valueQuantity" : {
       "value" : 80,
       "unit" : "%",
-      "system" : "http://unitsofmeasure.org"
+      "system" : "http://unitsofmeasure.org",
+      "code" : "%"
     }
   },
   {

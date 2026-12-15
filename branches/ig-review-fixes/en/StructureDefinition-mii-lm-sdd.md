@@ -1,18 +1,6 @@
 # MII LM Soziodemographische Daten - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Soziodemographische Daten**
-
 ## Logical Model: MII LM Soziodemographische Daten 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-lm-sdd | *Version*:2027.0.0-ballot |
-| Draft as of 2026-12-11 | *Computable Name*:MII_LM_SDD |
-
- 
-MII LogicalModel Modul Soziodemographische Daten 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -41,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-sdd.csv), 
   "name" : "MII_LM_SDD",
   "title" : "MII LM Soziodemographische Daten",
   "status" : "draft",
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -229,7 +217,29 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-sdd.csv), 
       "min" : 0,
       "max" : "1",
       "type" : [{
+        "code" : "BackboneElement"
+      }]
+    },
+    {
+      "id" : "mii-lm-sdd.soziooekonomischeFaktoren.schulbildung.schulabschluss",
+      "path" : "mii-lm-sdd.soziooekonomischeFaktoren.schulbildung.schulabschluss",
+      "short" : "Schulabschluss (Langversion)",
+      "definition" : "Schulabschluss (Langversion)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
         "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-sdd.soziooekonomischeFaktoren.schulbildung.schuljahre",
+      "path" : "mii-lm-sdd.soziooekonomischeFaktoren.schulbildung.schuljahre",
+      "short" : "Schuljahre (Minimalversion)",
+      "definition" : "Schuljahre (Minimalversion)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
       }]
     },
     {
@@ -350,7 +360,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-sdd.csv), 
       "min" : 0,
       "max" : "1",
       "type" : [{
-        "code" : "CodeableConcept"
+        "code" : "Quantity"
       }]
     },
     {

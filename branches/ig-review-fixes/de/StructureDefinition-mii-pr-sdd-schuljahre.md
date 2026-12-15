@@ -1,23 +1,11 @@
 # MII PR SDD Schuljahre - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Schuljahre**
-
 ## Ressourcenprofil: MII PR SDD Schuljahre 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-12-11 | *Maschinenlesbarer Name*:MII_PR_SDD_Schuljahre |
-
- 
-Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profile: [Observation/mii-exa-sdd-schuljahre](Observation-mii-exa-sdd-schuljahre.md)
+* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profil: [Observation/mii-exa-sdd-schuljahre](Observation-mii-exa-sdd-schuljahre.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-schuljahre.json)
 
@@ -45,11 +33,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 3 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -70,11 +53,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 3 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-schuljahre.csv), [Excel](../StructureDefinition-mii-pr-sdd-schuljahre.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-schuljahre.sch) 
@@ -92,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
   "name" : "MII_PR_SDD_Schuljahre",
   "title" : "MII PR SDD Schuljahre",
   "status" : "draft",
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -193,6 +171,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
       "type" : [{
         "code" : "Quantity"
       }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x].system",
+      "path" : "Observation.value[x].system",
+      "min" : 1,
+      "patternUri" : "http://unitsofmeasure.org",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x].code",
+      "path" : "Observation.value[x].code",
+      "min" : 1,
+      "patternCode" : "a",
       "mustSupport" : true
     }]
   }

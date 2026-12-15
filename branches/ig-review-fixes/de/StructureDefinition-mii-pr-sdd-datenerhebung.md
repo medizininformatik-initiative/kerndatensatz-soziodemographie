@@ -1,22 +1,10 @@
 # MII PR SDD Datenerhebung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Datenerhebung**
-
 ## Ressourcenprofil: MII PR SDD Datenerhebung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-12-11 | *Maschinenlesbarer Name*:MII_PR_SDD_Datenerhebung |
-
- 
-Datenerhebung für SDD 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-sdd-datenerhebung](Observation-mii-exa-sdd-datenerhebung.md)
+* Examples for this Profil: [Observation/mii-exa-sdd-datenerhebung](Observation-mii-exa-sdd-datenerhebung.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-datenerhebung.json)
 
@@ -44,38 +32,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 7 elements(4 nested mandatory elements)
- Must-Support: 26 elements
- Prohibited: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR SDD Geburtsland Mutter (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter)](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md)
-* [MII PR SDD Geburtsland Vater (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-vater)](StructureDefinition-mii-pr-sdd-geburtsland-vater.md)
-* [MII PR SDD Partnerschaft (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft)](StructureDefinition-mii-pr-sdd-partnerschaft.md)
-* [MII PR SDD Vertrauensperson (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-vertrauensperson)](StructureDefinition-mii-pr-sdd-vertrauensperson.md)
-* [MII PR SDD Haushaltsgroesse (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse)](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md)
-* [MII PR SDD Betreuungssituation (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation)](StructureDefinition-mii-pr-sdd-betreuungssituation.md)
-* [MII PR SDD Schwerbehindertenausweis (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis)](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md)
-* [MII PR SDD Ausbildung (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung)](StructureDefinition-mii-pr-sdd-ausbildung.md)
-* [MII PR SDD Beschäftigungsstatus (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus)](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md)
-* [MII PR SDD Monatliches Einkommen (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen)](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md)
-* [MII PR SDD Berufliche Stellung (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung)](StructureDefinition-mii-pr-sdd-berufliche-stellung.md)
-* [MII PR SDD Schulabschluss (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schulabschluss)](StructureDefinition-mii-pr-sdd-schulabschluss.md)
-* [MII PR SDD Schuljahre (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre)](StructureDefinition-mii-pr-sdd-schuljahre.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.hasMember
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -96,38 +52,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 7 elements(4 nested mandatory elements)
- Must-Support: 26 elements
- Prohibited: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR SDD Geburtsland Mutter (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter)](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md)
-* [MII PR SDD Geburtsland Vater (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-vater)](StructureDefinition-mii-pr-sdd-geburtsland-vater.md)
-* [MII PR SDD Partnerschaft (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft)](StructureDefinition-mii-pr-sdd-partnerschaft.md)
-* [MII PR SDD Vertrauensperson (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-vertrauensperson)](StructureDefinition-mii-pr-sdd-vertrauensperson.md)
-* [MII PR SDD Haushaltsgroesse (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse)](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md)
-* [MII PR SDD Betreuungssituation (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation)](StructureDefinition-mii-pr-sdd-betreuungssituation.md)
-* [MII PR SDD Schwerbehindertenausweis (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis)](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md)
-* [MII PR SDD Ausbildung (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung)](StructureDefinition-mii-pr-sdd-ausbildung.md)
-* [MII PR SDD Beschäftigungsstatus (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus)](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md)
-* [MII PR SDD Monatliches Einkommen (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen)](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md)
-* [MII PR SDD Berufliche Stellung (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung)](StructureDefinition-mii-pr-sdd-berufliche-stellung.md)
-* [MII PR SDD Schulabschluss (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schulabschluss)](StructureDefinition-mii-pr-sdd-schulabschluss.md)
-* [MII PR SDD Schuljahre (https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre)](StructureDefinition-mii-pr-sdd-schuljahre.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.hasMember
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-datenerhebung.csv), [Excel](../StructureDefinition-mii-pr-sdd-datenerhebung.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-datenerhebung.sch) 
@@ -145,7 +69,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-d
   "name" : "MII_PR_SDD_Datenerhebung",
   "title" : "MII PR SDD Datenerhebung",
   "status" : "draft",
-  "date" : "2026-12-11T16:08:38+00:00",
+  "date" : "2026-12-15T16:01:04+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -175,6 +99,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-d
       "display" : "Germany"
     }]
   }],
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

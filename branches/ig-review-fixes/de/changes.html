@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"11"}
     h3,h4,h5,h6{--heading-prefix:"11"}</style>
@@ -139,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Soziodemographische Daten</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ci-build
 
 
 
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -237,13 +239,13 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
@@ -258,7 +260,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Änderungshistorie</b></li>
@@ -288,6 +290,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
+
+
 
 
 
@@ -297,16 +307,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#unveröffentlicht" id="markdown-toc-unveröffentlicht">Unveröffentlicht</a></li>
+  <li><a href="#version-202700-ballot" id="markdown-toc-version-202700-ballot">Version 2027.0.0-ballot</a></li>
+  <li><a href="#version-202700-ballotrc1" id="markdown-toc-version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</a></li>
+</ul>
+
 </div>
-
-<div class="ig-highlight ig-highlight-grey">
-
-  <p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
-
-</div>
-
 <p>Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des
 Moduls Soziodemographische Daten fest, die neueste Version zuerst. Sie folgt
 <a href="https://keepachangelog.com/de/1.1.0/">Keep a Changelog</a> und dem
@@ -315,17 +323,19 @@ beschreibt.</p>
 
 <hr />
 
-<h4 id="unveröffentlicht">Unveröffentlicht</h4>
+<h3 id="unveröffentlicht">Unveröffentlicht</h3>
 
 <p>Änderungen aufgrund der Ballot-Kommentare zur Version 2027.0.0-ballot. Die Struktur des Informationsmodells (logisches Modell) ist unverändert.</p>
 
-<h5 id="geändert">Geändert</h5>
+<h4 id="geändert">Geändert</h4>
 
 <ul>
-  <li><strong>Nicht abwärtskompatibel:</strong> Die Codes der CodeSystems Ausbildung, Berufliche Stellung (Lang- und Minimalversion), Beschäftigungsstatus (Lang- und Minimalversion), Betreuungssituation und Schulabschluss sind jetzt Buchstaben (A, B, C …) statt Ziffern; die Antwortkategorien selbst sind unverändert. Die Invarianten, die sich auf diese Codes beziehen, wurden angepasst.</li>
-  <li><strong>Nicht abwärtskompatibel:</strong> MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).</li>
-  <li><strong>Nicht abwärtskompatibel:</strong> MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> mit <code class="language-plaintext highlighter-rouge">valuePeriod</code> statt zwei dateTime-Komponenten; die Codes <code class="language-plaintext highlighter-rouge">gueltig-von</code> und <code class="language-plaintext highlighter-rouge">gueltig-bis</code> wurden durch <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> ersetzt. Fehlt <code class="language-plaintext highlighter-rouge">end</code>, ist der Ausweis unbefristet.</li>
-  <li><strong>Nicht abwärtskompatibel:</strong> <code class="language-plaintext highlighter-rouge">Observation.code</code> wurde in folgenden Profilen geändert:
+  <li>Die Codes der CodeSystems Ausbildung, Berufliche Stellung (Lang- und Minimalversion), Beschäftigungsstatus (Lang- und Minimalversion), Betreuungssituation und Schulabschluss sind jetzt Buchstaben (A, B, C …) statt Ziffern; die Antwortkategorien selbst sind unverändert. Die Invarianten, die sich auf diese Codes beziehen, wurden angepasst.</li>
+  <li>MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).</li>
+  <li>MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> mit <code class="language-plaintext highlighter-rouge">valuePeriod</code> statt zwei dateTime-Komponenten; die Codes <code class="language-plaintext highlighter-rouge">gueltig-von</code> und <code class="language-plaintext highlighter-rouge">gueltig-bis</code> wurden durch <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> ersetzt. Fehlt <code class="language-plaintext highlighter-rouge">end</code>, ist der Ausweis unbefristet.</li>
+  <li>MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater sind jetzt direkt an ISO 3166-1 alpha-2 gebunden (http://hl7.org/fhir/ValueSet/iso3166-1-2, extensible), wie das Geburtsland im Person-Modul. Fehlende Angaben werden mit <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> angegeben; Staaten, die nicht mehr bestehen, können mit ISO 3166-3 kodiert werden.</li>
+  <li>CodeSystem Erhebungsmethode: Die Codes <code class="language-plaintext highlighter-rouge">fremdeinschätzung</code> und <code class="language-plaintext highlighter-rouge">medizinischeeinschätzung</code> werden jetzt ohne Umlaute als <code class="language-plaintext highlighter-rouge">fremdeinschaetzung</code> und <code class="language-plaintext highlighter-rouge">medizinischeeinschaetzung</code> geschrieben; der Code <code class="language-plaintext highlighter-rouge">selbstauskunft</code> heißt passend zu seinem Anzeigetext jetzt <code class="language-plaintext highlighter-rouge">selbstangabe</code>. Die Anzeigetexte sind unverändert.</li>
+  <li><code class="language-plaintext highlighter-rouge">Observation.code</code> wurde in folgenden Profilen geändert:
     <ul>
       <li>
         <table>
@@ -394,12 +404,19 @@ beschreibt.</p>
       </tbody>
     </table>
   </li>
+  <li>MII PR SDD Haushaltsgroesse: neue Invariante hhg-1 – die Haushaltsgröße ist eine ganze Zahl von mindestens 1, da die befragte Person selbst zum Haushalt zählt.</li>
+  <li>MII PR SDD Schwerbehindertenausweis: Der Grad der Behinderung (<code class="language-plaintext highlighter-rouge">gradDerBehinderung</code>) hat jetzt den festen UCUM-Code <code class="language-plaintext highlighter-rouge">%</code>; <code class="language-plaintext highlighter-rouge">system</code> und <code class="language-plaintext highlighter-rouge">code</code> sind verpflichtend.</li>
+  <li>MII PR SDD Schuljahre: <code class="language-plaintext highlighter-rouge">valueQuantity</code> hat jetzt den festen UCUM-Code <code class="language-plaintext highlighter-rouge">a</code> (Jahr); <code class="language-plaintext highlighter-rouge">system</code> und <code class="language-plaintext highlighter-rouge">code</code> sind verpflichtend.</li>
+  <li><code class="language-plaintext highlighter-rouge">component</code> ist in MII PR SDD Haushaltsgroesse und in allen Profilen der Sozioökonomischen Faktoren nicht mehr zulässig (festgelegt im abstrakten Basisprofil MII PR SDD Soziooekonomische Faktoren). Innerhalb der Lebenssituation verwendet nur MII PR SDD Schwerbehindertenausweis Komponenten.</li>
+  <li>MII PR SDD Ausbildung und MII PR SDD Schulabschluss: neue Invarianten aus-1 und sab-1 – Freitext (<code class="language-plaintext highlighter-rouge">valueCodeableConcept.text</code>) ist verpflichtend, wenn Code H („anderer beruflicher Abschluss, und zwar“) bzw. Code I („anderer Schulabschluss, und zwar“) verwendet wird, wie bereits bei Beschäftigungsstatus (bs-1) und Betreuungssituation (bts-1).</li>
   <li>Beschreibungen geschärft: Schuljahre zählt nur noch Jahre an einer allgemeinbildenden Schule; Partnerschaft bezieht sich auf eine Person aus dem eigenen Haushalt; Vertrauensperson fragt nach dem Vorhandensein einer Vertrauensperson; Beschäftigungsstatus und Berufliche Stellung sind klar voneinander abgegrenzt; Berufliche Stellung und Beschäftigungsstatus erklären Lang- und Minimalversion und deren Quellen.</li>
   <li>Alle CodeSystems des Moduls sind als deutschsprachig ausgewiesen (<code class="language-plaintext highlighter-rouge">language = de</code>) und haben für jeden Code eine englische Designation.</li>
   <li>Titel des logischen Modells: MII LM Soziodemographische Daten.</li>
+  <li>Logisches Modell: <code class="language-plaintext highlighter-rouge">lebenssituation.haushaltsgroesse</code> hat jetzt den Datentyp Quantity statt CodeableConcept, passend zum Profil MII PR SDD Haushaltsgroesse.</li>
+  <li>Logisches Modell: <code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.schulbildung</code> hat jetzt zwei Unterelemente, <code class="language-plaintext highlighter-rouge">schulabschluss</code> (CodeableConcept, Langversion) und <code class="language-plaintext highlighter-rouge">schuljahre</code> (Quantity, Minimalversion), sodass beide Versionen wie in den Profilen unabhängig voneinander angegeben werden können.</li>
 </ul>
 
-<h5 id="hinzugefügt">Hinzugefügt</h5>
+<h4 id="hinzugefügt">Hinzugefügt</h4>
 
 <ul>
   <li>Beispiele MII EXA SDD Partnerschaft (keine Angabe) mit <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> und MII EXA SDD Schwerbehindertenausweis (unbefristet).</li>
@@ -411,27 +428,32 @@ beschreibt.</p>
   <li>Kurzbeschreibungen für alle <code class="language-plaintext highlighter-rouge">hasMember</code>-Slices in MII PR SDD Datenerhebung.</li>
 </ul>
 
-<h5 id="entfernt">Entfernt</h5>
+<h4 id="entfernt">Entfernt</h4>
 
 <ul>
+  <li>ValueSet MII VS SDD Laendercodes und CodeSystem MII CS SDD Laendercodes Sonder (staatenlos, ungeklärte Staatsangehörigkeit): Sie wurden nur für Geburtsland Mutter/Vater verwendet, wo diese Konzepte nicht zutreffen.</li>
   <li>Beispiel zum jetzt abstrakten Profil MII PR SDD Soziooekonomische Faktoren.</li>
 </ul>
 
-<h5 id="korrigiert">Korrigiert</h5>
+<h4 id="korrigiert">Korrigiert</h4>
 
 <ul>
   <li>Datentypen auf der Seite Datensätze und Beschreibungen (unsignedInt/positiveInt statt Integer) und weitere Tabelleneinträge.</li>
   <li>Tippfehler, Übersetzungen und Seitentitel in beiden Sprachversionen.</li>
   <li>Einheit im Beispiel Schuljahre (<code class="language-plaintext highlighter-rouge">a</code>).</li>
+  <li>Beschäftigungsstatus (Langversion) Code F: Die veraltete Betragsangabe „538-Euro-Job“ wurde aus der Bezeichnung entfernt; „Minijob“ deckt die geringfügige Beschäftigung unabhängig von der jeweils geltenden Verdienstgrenze ab.</li>
+  <li>SNOMED-CT-Copyright-Hinweis (<code class="language-plaintext highlighter-rouge">copyright</code>) in allen Profilen ergänzt, die SNOMED-CT-Codes verwenden: Datenerhebung, Betreuungssituation, Haushaltsgroesse, Partnerschaft, Vertrauensperson und Schulabschluss.</li>
+  <li>Monatliches Einkommen: Die oberste Kategorie heißt jetzt „5.000 € und mehr“ statt „Über 5.000 €“; ein Einkommen von genau 5.000 € fiel bisher in keine Kategorie.</li>
+  <li>Englische Designations, die nicht zur deutschen Bezeichnung passten: Beschäftigungsstatus (Langversion) Codes B und J und Berufliche Stellung (Langversion) Codes C und D.</li>
 </ul>
 
-<h4 id="version-202700-ballot">Version 2027.0.0-ballot</h4>
+<h3 id="version-202700-ballot">Version 2027.0.0-ballot</h3>
 <p><strong>Datum:</strong> 14.09.2026</p>
 
-<h4 id="version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</h4>
+<h3 id="version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</h3>
 <p><strong>Datum:</strong> 31.08.2026</p>
 
-<h5 id="hinzugefügt-1">Hinzugefügt</h5>
+<h4 id="hinzugefügt-1">Hinzugefügt</h4>
 
 <ul>
   <li>Erstveröffentlichung des Moduls Soziodemographische Daten.</li>
@@ -451,9 +473,11 @@ beschreibt.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -462,7 +486,11 @@ beschreibt.</p>
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Fri, Dec 11, 2026 16:08+0000">2026-12-11</span>
+          Erstellt 
+  <span title="2026-12-15 16:01:00 +0000">
+    2026-12-15
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -472,9 +500,8 @@ beschreibt.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -496,7 +523,9 @@ beschreibt.</p>
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

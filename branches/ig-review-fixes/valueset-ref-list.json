@@ -9,7 +9,8 @@
     "systems" : ["urn:iso:std:iso:3166"],
     "uses" : {
     },
-    "ValueSet-mii-vs-sdd-laendercodes.html" : "MII VS SDD Laendercodes"
+    "StructureDefinition-mii-pr-sdd-geburtsland-mutter.html" : "MII PR SDD Geburtsland Mutter",
+    "StructureDefinition-mii-pr-sdd-geburtsland-vater.html" : "MII PR SDD Geburtsland Vater"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0136",
@@ -23,8 +24,8 @@
     "sources" : ["2.16.840.1.113883.21.72"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html" : "MII PR SDD Schwerbehindertenausweis",
     "StructureDefinition-mii-pr-sdd-vertrauensperson.html" : "MII PR SDD Vertrauensperson",
+    "StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html" : "MII PR SDD Schwerbehindertenausweis",
     "StructureDefinition-mii-pr-sdd-partnerschaft.html" : "MII PR SDD Partnerschaft"
   },
   {
@@ -110,20 +111,6 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-sdd-datenerhebung.html" : "MII PR SDD Datenerhebung"
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-laendercodes",
-    "version" : "2027.0.0-ballot",
-    "status" : "draft",
-    "name" : "MII_VS_SDD_Laendercodes",
-    "title" : "MII VS SDD Laendercodes",
-    "description" : "ISO 3166-1 alpha-2 zzgl. Sonderkonzepte für staatenlos und ungeklärt.",
-    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder",
-    "urn:iso:std:iso:3166"],
-    "uses" : {
-    },
-    "StructureDefinition-mii-pr-sdd-geburtsland-mutter.html" : "MII PR SDD Geburtsland Mutter",
-    "StructureDefinition-mii-pr-sdd-geburtsland-vater.html" : "MII PR SDD Geburtsland Vater"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-merkzeichen",

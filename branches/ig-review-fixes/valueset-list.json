@@ -84,20 +84,6 @@
     "StructureDefinition-mii-pr-sdd-datenerhebung.html" : "MII PR SDD Datenerhebung"
   },
   {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-laendercodes",
-    "version" : "2027.0.0-ballot",
-    "status" : "draft",
-    "name" : "MII_VS_SDD_Laendercodes",
-    "title" : "MII VS SDD Laendercodes",
-    "description" : "ISO 3166-1 alpha-2 zzgl. Sonderkonzepte für staatenlos und ungeklärt.",
-    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder",
-    "urn:iso:std:iso:3166"],
-    "uses" : {
-    },
-    "StructureDefinition-mii-pr-sdd-geburtsland-mutter.html" : "MII PR SDD Geburtsland Mutter",
-    "StructureDefinition-mii-pr-sdd-geburtsland-vater.html" : "MII PR SDD Geburtsland Vater"
-  },
-  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-merkzeichen",
     "version" : "2027.0.0-ballot",
     "status" : "draft",

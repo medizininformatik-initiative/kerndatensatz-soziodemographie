@@ -1,9 +1,5 @@
 # MII EXA SDD Ausbildung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Ausbildung**
-
 ## Beispiel Observation: MII EXA SDD Ausbildung
 
 -------
@@ -14,7 +10,7 @@
 
 Language: de
 
-Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
+Profil: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
 
 **status**: Final
 
@@ -22,7 +18,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
 
 **code**: Höchster beruflicher Ausbildungsabschluss
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
