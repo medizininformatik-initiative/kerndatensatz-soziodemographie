@@ -53,6 +53,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 * Typos, translations and page titles in both language versions.
 * Unit of the Schuljahre example (`a`).
 * Beschäftigungsstatus (long version) code F: the outdated amount "538-Euro-Job" was removed from the display; "Minijob" covers marginal employment regardless of the current earnings limit.
+* SNOMED CT copyright notice (`copyright`) added to all profiles that use SNOMED CT codes: Datenerhebung, Betreuungssituation, Haushaltsgroesse, Partnerschaft, Vertrauensperson and Schulabschluss.
 * English designations that did not match the German display: Beschäftigungsstatus (long version) codes B and J and Berufliche Stellung (long version) codes C and D.
 
 #### Version 2027.0.0-ballot

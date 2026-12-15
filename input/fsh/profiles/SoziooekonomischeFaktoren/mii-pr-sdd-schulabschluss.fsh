@@ -5,6 +5,7 @@ Title: "MII PR SDD Schulabschluss"
 Description: "Höchster erreichter allgemeinbildender Schulabschluss"
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert SnomedLicense
 * ^status = #draft
 
 * code 1..1 MS

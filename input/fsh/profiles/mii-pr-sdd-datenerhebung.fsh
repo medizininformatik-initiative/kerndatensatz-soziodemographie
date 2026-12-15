@@ -5,6 +5,7 @@ Title: "MII PR SDD Datenerhebung"
 Description: "Datenerhebung für SDD"
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert SnomedLicense
 * ^status = #draft
 
 * meta.profile 0..* MS

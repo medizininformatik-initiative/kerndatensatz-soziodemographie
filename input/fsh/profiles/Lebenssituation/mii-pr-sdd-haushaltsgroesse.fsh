@@ -5,6 +5,7 @@ Title: "MII PR SDD Haushaltsgroesse"
 Description: "Anzahl der Personen, die ständig im Haushalt der Person leben."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert SnomedLicense
 * ^status = #draft
 
 * code 1..1 MS
