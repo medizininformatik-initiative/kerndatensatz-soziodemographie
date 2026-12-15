@@ -42,7 +42,7 @@ resources:
 # use cases, the value can be an object with keys for id, uri, and version.
 #
 dependencies:
-    de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
+    de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
     de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot # Person module (MII_PR_Person_Patient) for the example Patient
 #   hl7.fhir.us.core: 3.1.0
 #   hl7.fhir.us.mcode:
