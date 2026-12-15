@@ -9,7 +9,6 @@ Alias: $UCUM =  http://unitsofmeasure.org
 Alias: $mii-cs-sdd-erhebungsmethode = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode
 Alias: $mii-cs-sdd-betreuungssituation = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation
 Alias: $mii-cs-sdd-merkzeichen = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen
-Alias: $mii-cs-sdd-laendercodes-sonder = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder
 Alias: $mii-cs-sdd-monatliches-einkommen = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen
 Alias: $mii-cs-sdd-schulabschluss = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss
 Alias: $mii-cs-sdd-ausbildung = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung

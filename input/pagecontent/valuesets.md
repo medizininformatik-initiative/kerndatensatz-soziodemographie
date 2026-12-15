@@ -7,7 +7,6 @@ The following value sets have been defined for this implementation guide.
 * [MII VS SDD Beschaeftigungsstatus (Minimalversion)](ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.html) - Value Set für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.
 * [MII VS SDD Betreuungssituation](ValueSet-mii-vs-sdd-betreuungssituation.html) - Value Set für Betreuungssituation
 * [MII VS SDD Erhebungsmethode](ValueSet-mii-vs-sdd-erhebungsmethode.html) - Value Set für Erhebungsmethode
-* [MII VS SDD Laendercodes](ValueSet-mii-vs-sdd-laendercodes.html) - ISO 3166-1 alpha-2 zzgl. Sonderkonzepte für staatenlos und ungeklärt.
 * [MII VS SDD Merkzeichen](ValueSet-mii-vs-sdd-merkzeichen.html) - Value Set für Merkzeichen
 * [MII VS SDD Monatliches Einkommen](ValueSet-mii-vs-sdd-monatliches-einkommen.html) - Value Set für monatliches Einkommen
 * [MII VS SDD Schulabschluss](ValueSet-mii-vs-sdd-schulabschluss.html) - Value Set für Schulabschluss

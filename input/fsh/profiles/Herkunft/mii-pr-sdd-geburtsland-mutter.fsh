@@ -16,5 +16,5 @@ Description: "Geburtsland der Mutter"
 * value[x] only CodeableConcept
 * valueCodeableConcept 0..1 MS
 * obeys dar-1
-* valueCodeableConcept from mii-vs-sdd-laendercodes  (extensible)
-* valueCodeableConcept ^comment = "Das Geburtsland wird mit ISO 3166-1 alpha-2 (zzgl. Sonderkonzepten für staatenlos und ungeklärt) kodiert. Die am LOINC-Code hinterlegte Antwortliste (LL1067-9, normativ) wird nicht verwendet."
+* valueCodeableConcept from $iso3166-alpha2 (extensible)
+* valueCodeableConcept ^comment = "Das Geburtsland wird mit ISO 3166-1 alpha-2 kodiert, wie das Geburtsland der Person im Person-Modul. Ist das Geburtsland nicht bekannt oder wurde die Angabe verweigert, wird statt eines Werts dataAbsentReason angegeben. Für Staaten, die nicht mehr bestehen (z. B. Sowjetunion, Jugoslawien, DDR), können über die extensible-Bindung Codes aus ISO 3166-3 verwendet werden (System urn:iso:std:iso:3166:-3, z. B. SUHH, YUCS, DDDE). Die am LOINC-Code hinterlegte Antwortliste (LL1067-9, normativ) wird nicht verwendet."

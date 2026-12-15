@@ -14,6 +14,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 * The codes of the CodeSystems Ausbildung, Berufliche Stellung (long and minimal version), Beschäftigungsstatus (long and minimal version), Betreuungssituation and Schulabschluss are now letters (A, B, C …) instead of digits; the answer categories themselves are unchanged. The invariants referring to these codes were adjusted.
 * MII PR SDD Einkommen was renamed to MII PR SDD Monatliches Einkommen, including id and canonical URL; CodeSystem and ValueSet were renamed accordingly (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).
 * MII PR SDD Schwerbehindertenausweis: the period of validity is now one component `gueltigkeitszeitraum` with `valuePeriod` instead of two dateTime components; the codes `gueltig-von` and `gueltig-bis` were replaced by `gueltigkeitszeitraum`. A missing `end` means unlimited validity.
+* MII PR SDD Geburtsland Mutter and MII PR SDD Geburtsland Vater are now bound directly to ISO 3166-1 alpha-2 (http://hl7.org/fhir/ValueSet/iso3166-1-2, extensible), like the country of birth in the Person module. Missing information is given with `dataAbsentReason`; countries that no longer exist can be coded with ISO 3166-3.
 * CodeSystem Erhebungsmethode: the codes `fremdeinschätzung` and `medizinischeeinschätzung` are now written without umlauts as `fremdeinschaetzung` and `medizinischeeinschaetzung`; the code `selbstauskunft` was renamed to `selbstangabe` to match its display. The displays are unchanged.
 * `Observation.code` changed in the following profiles:
   * Schulabschluss: SNOMED CT 276031006 → 105421008 |Educational achievement|
@@ -48,6 +49,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 
 ##### Removed
 
+* ValueSet MII VS SDD Laendercodes and CodeSystem MII CS SDD Laendercodes Sonder (stateless, undetermined nationality): they were only used for Geburtsland Mutter/Vater, where these concepts do not apply.
 * Example of the now abstract profile MII PR SDD Soziooekonomische Faktoren.
 
 ##### Fixed

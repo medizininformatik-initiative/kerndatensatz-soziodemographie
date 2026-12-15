@@ -1,6 +1,6 @@
 The codings of the module are predominantly based on the GESIS Demographic Standards 2024. Individual codings were simplified for use in everyday clinical practice; further codings were developed by the working group for the Sociodemographic Data module.
 
-Country information for country of birth and citizenship is to be represented using ISO 3166-1 Alpha-2. First language is to be coded using ISO 639.
+Country information for country of birth and citizenship is to be represented using ISO 3166-1 Alpha-2. For the mother's and father's country of birth, countries that no longer exist (e.g. Soviet Union, Yugoslavia, GDR) can be coded with ISO 3166-3; if the country of birth is not known, `dataAbsentReason` is given. First language is to be coded using ISO 639.
 
 The coding of the code (Merkzeichen) on the severe disability pass (Schwerbehindertenausweis) is based on the relevant provisions of the Severe Disability Certificate Ordinance (Schwerbehindertenausweisverordnung).
 

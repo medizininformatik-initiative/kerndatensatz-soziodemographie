@@ -15,6 +15,7 @@ beschreibt.
 * Die Codes der CodeSystems Ausbildung, Berufliche Stellung (Lang- und Minimalversion), Beschäftigungsstatus (Lang- und Minimalversion), Betreuungssituation und Schulabschluss sind jetzt Buchstaben (A, B, C …) statt Ziffern; die Antwortkategorien selbst sind unverändert. Die Invarianten, die sich auf diese Codes beziehen, wurden angepasst.
 * MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).
 * MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente `gueltigkeitszeitraum` mit `valuePeriod` statt zwei dateTime-Komponenten; die Codes `gueltig-von` und `gueltig-bis` wurden durch `gueltigkeitszeitraum` ersetzt. Fehlt `end`, ist der Ausweis unbefristet.
+* MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater sind jetzt direkt an ISO 3166-1 alpha-2 gebunden (http://hl7.org/fhir/ValueSet/iso3166-1-2, extensible), wie das Geburtsland im Person-Modul. Fehlende Angaben werden mit `dataAbsentReason` angegeben; Staaten, die nicht mehr bestehen, können mit ISO 3166-3 kodiert werden.
 * CodeSystem Erhebungsmethode: Die Codes `fremdeinschätzung` und `medizinischeeinschätzung` werden jetzt ohne Umlaute als `fremdeinschaetzung` und `medizinischeeinschaetzung` geschrieben; der Code `selbstauskunft` heißt passend zu seinem Anzeigetext jetzt `selbstangabe`. Die Anzeigetexte sind unverändert.
 * `Observation.code` wurde in folgenden Profilen geändert:
   * Schulabschluss: SNOMED CT 276031006 → 105421008 |Educational achievement|
@@ -49,6 +50,7 @@ beschreibt.
 
 ##### Entfernt
 
+* ValueSet MII VS SDD Laendercodes und CodeSystem MII CS SDD Laendercodes Sonder (staatenlos, ungeklärte Staatsangehörigkeit): Sie wurden nur für Geburtsland Mutter/Vater verwendet, wo diese Konzepte nicht zutreffen.
 * Beispiel zum jetzt abstrakten Profil MII PR SDD Soziooekonomische Faktoren.
 
 ##### Korrigiert
