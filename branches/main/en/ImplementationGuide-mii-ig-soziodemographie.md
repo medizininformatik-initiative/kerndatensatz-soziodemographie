@@ -1,8 +1,5 @@
 # MII ImplementationGuide Resource - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **MII ImplementationGuide Resource**
-
 ## MII ImplementationGuide Resource
 
 This ImplementationGuide resource defines the technical details of this publication, including dependencies and publishing parameters.
@@ -40,7 +37,7 @@ This publication includes IP covered under the following statements.
 
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html): [MII_CS_Merkzeichen](CodeSystem-mii-cs-sdd-merkzeichen.md), [MII_CS_SDD_Ausbildung](CodeSystem-mii-cs-sdd-ausbildung.md)... Show 41 more, [MII_CS_SDD_Berufliche_Stellung_Lang](CodeSystem-mii-cs-sdd-berufliche-stellung-lang.md), [MII_CS_SDD_Berufliche_Stellung_Minimal](CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.md), [MII_CS_SDD_Beschaeftigungsstatus_Lang](CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.md), [MII_CS_SDD_Beschaeftigungsstatus_Minimal](CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.md), [MII_CS_SDD_Betreuungssituation](CodeSystem-mii-cs-sdd-betreuungssituation.md), [MII_CS_SDD_Erhebungsmethode](CodeSystem-mii-cs-sdd-erhebungsmethode.md), [MII_CS_SDD_Laendercodes_Sonder](CodeSystem-mii-cs-sdd-laendercodes-sonder.md), [MII_CS_SDD_Monatliches_Einkommen](CodeSystem-mii-cs-sdd-monatliches-einkommen.md), [MII_CS_SDD_Schulabschluss](CodeSystem-mii-cs-sdd-schulabschluss.md), [MII_CS_SDD_Schwerbehindertenausweis](CodeSystem-mii-cs-sdd-schwerbehindertenausweis.md), [MII_IG_Soziodemographie](index.md), [MII_LM_SDD](StructureDefinition-mii-lm-sdd.md), [MII_PR_SDD_Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md), [MII_PR_SDD_Berufliche_Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md), [MII_PR_SDD_Beschaeftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md), [MII_PR_SDD_Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md), [MII_PR_SDD_Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md), [MII_PR_SDD_Geburtsland_Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md), [MII_PR_SDD_Geburtsland_Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md), [MII_PR_SDD_Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md), [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md), [MII_PR_SDD_Monatliches_Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md), [MII_PR_SDD_Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md), [MII_PR_SDD_Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md), [MII_PR_SDD_Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md), [MII_PR_SDD_Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md), [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md), [MII_PR_SDD_Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md), [MII_VS_SDD_Ausbildung](ValueSet-mii-vs-sdd-ausbildung.md), [MII_VS_SDD_Berufliche_Stellung_Lang](ValueSet-mii-vs-sdd-berufliche-stellung-lang.md), [MII_VS_SDD_Berufliche_Stellung_Minimal](ValueSet-mii-vs-sdd-berufliche-stellung-minimal.md), [MII_VS_SDD_Beschaeftigungsstatus_Lang](ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.md), [MII_VS_SDD_Beschaeftigungsstatus_Minimal](ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.md), [MII_VS_SDD_Betreuungssituation](ValueSet-mii-vs-sdd-betreuungssituation.md), [MII_VS_SDD_Erhebungsmethode](ValueSet-mii-vs-sdd-erhebungsmethode.md), [MII_VS_SDD_Laendercodes](ValueSet-mii-vs-sdd-laendercodes.md), [MII_VS_SDD_Merkzeichen](ValueSet-mii-vs-sdd-merkzeichen.md), [MII_VS_SDD_Monatliches_Einkommen](ValueSet-mii-vs-sdd-monatliches-einkommen.md), [MII_VS_SDD_Schulabschluss](ValueSet-mii-vs-sdd-schulabschluss.md), [Observation/mii-exa-sdd-geburtsland-mutter](Observation-mii-exa-sdd-geburtsland-mutter.md) and [Observation/mii-exa-sdd-geburtsland-vater](Observation-mii-exa-sdd-geburtsland-vater.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html): [MII_CS_Merkzeichen](CodeSystem-mii-cs-sdd-merkzeichen.md), [MII_CS_SDD_Ausbildung](CodeSystem-mii-cs-sdd-ausbildung.md)... Show 40 more, [MII_CS_SDD_Berufliche_Stellung_Lang](CodeSystem-mii-cs-sdd-berufliche-stellung-lang.md), [MII_CS_SDD_Berufliche_Stellung_Minimal](CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.md), [MII_CS_SDD_Beschaeftigungsstatus_Lang](CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.md), [MII_CS_SDD_Beschaeftigungsstatus_Minimal](CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.md), [MII_CS_SDD_Betreuungssituation](CodeSystem-mii-cs-sdd-betreuungssituation.md), [MII_CS_SDD_Erhebungsmethode](CodeSystem-mii-cs-sdd-erhebungsmethode.md), [MII_CS_SDD_Monatliches_Einkommen](CodeSystem-mii-cs-sdd-monatliches-einkommen.md), [MII_CS_SDD_Schulabschluss](CodeSystem-mii-cs-sdd-schulabschluss.md), [MII_CS_SDD_Schwerbehindertenausweis](CodeSystem-mii-cs-sdd-schwerbehindertenausweis.md), [MII_IG_Soziodemographie](index.md), [MII_LM_SDD](StructureDefinition-mii-lm-sdd.md), [MII_PR_SDD_Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md), [MII_PR_SDD_Berufliche_Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md), [MII_PR_SDD_Beschaeftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md), [MII_PR_SDD_Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md), [MII_PR_SDD_Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md), [MII_PR_SDD_ErweiterteHerkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.md), [MII_PR_SDD_Geburtsland_Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md), [MII_PR_SDD_Geburtsland_Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md), [MII_PR_SDD_Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md), [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md), [MII_PR_SDD_Monatliches_Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md), [MII_PR_SDD_Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md), [MII_PR_SDD_Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md), [MII_PR_SDD_Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md), [MII_PR_SDD_Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md), [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md), [MII_PR_SDD_Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md), [MII_VS_SDD_Ausbildung](ValueSet-mii-vs-sdd-ausbildung.md), [MII_VS_SDD_Berufliche_Stellung_Lang](ValueSet-mii-vs-sdd-berufliche-stellung-lang.md), [MII_VS_SDD_Berufliche_Stellung_Minimal](ValueSet-mii-vs-sdd-berufliche-stellung-minimal.md), [MII_VS_SDD_Beschaeftigungsstatus_Lang](ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.md), [MII_VS_SDD_Beschaeftigungsstatus_Minimal](ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.md), [MII_VS_SDD_Betreuungssituation](ValueSet-mii-vs-sdd-betreuungssituation.md), [MII_VS_SDD_Erhebungsmethode](ValueSet-mii-vs-sdd-erhebungsmethode.md), [MII_VS_SDD_Merkzeichen](ValueSet-mii-vs-sdd-merkzeichen.md), [MII_VS_SDD_Monatliches_Einkommen](ValueSet-mii-vs-sdd-monatliches-einkommen.md), [MII_VS_SDD_Schulabschluss](ValueSet-mii-vs-sdd-schulabschluss.md), [Observation/mii-exa-sdd-geburtsland-mutter](Observation-mii-exa-sdd-geburtsland-mutter.md) and [Observation/mii-exa-sdd-geburtsland-vater](Observation-mii-exa-sdd-geburtsland-vater.md)
 
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
@@ -61,7 +58,7 @@ This publication includes IP covered under the following statements.
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
 * [DataAbsentReason](http://terminology.hl7.org/7.5.0/CodeSystem-data-absent-reason.html): [Observation/mii-exa-sdd-partnerschaft-keine-angabe](Observation-mii-exa-sdd-partnerschaft-keine-angabe.md)
-* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [MII_PR_SDD_Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md), [MII_PR_SDD_Berufliche_Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md)... Show 30 more, [MII_PR_SDD_Beschaeftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md), [MII_PR_SDD_Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md), [MII_PR_SDD_Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md), [MII_PR_SDD_Geburtsland_Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md), [MII_PR_SDD_Geburtsland_Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md), [MII_PR_SDD_Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md), [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md), [MII_PR_SDD_Monatliches_Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md), [MII_PR_SDD_Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md), [MII_PR_SDD_Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md), [MII_PR_SDD_Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md), [MII_PR_SDD_Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md), [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md), [MII_PR_SDD_Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md), [Observation/mii-exa-sdd-ausbildung](Observation-mii-exa-sdd-ausbildung.md), [Observation/mii-exa-sdd-berufliche-stellung](Observation-mii-exa-sdd-berufliche-stellung.md), [Observation/mii-exa-sdd-beschaeftigungsstatus](Observation-mii-exa-sdd-beschaeftigungsstatus.md), [Observation/mii-exa-sdd-betreuungssituation](Observation-mii-exa-sdd-betreuungssituation.md), [Observation/mii-exa-sdd-datenerhebung](Observation-mii-exa-sdd-datenerhebung.md), [Observation/mii-exa-sdd-geburtsland-mutter](Observation-mii-exa-sdd-geburtsland-mutter.md), [Observation/mii-exa-sdd-geburtsland-vater](Observation-mii-exa-sdd-geburtsland-vater.md), [Observation/mii-exa-sdd-haushaltsgroesse](Observation-mii-exa-sdd-haushaltsgroesse.md), [Observation/mii-exa-sdd-monatliches-einkommen](Observation-mii-exa-sdd-monatliches-einkommen.md), [Observation/mii-exa-sdd-partnerschaft](Observation-mii-exa-sdd-partnerschaft.md), [Observation/mii-exa-sdd-partnerschaft-keine-angabe](Observation-mii-exa-sdd-partnerschaft-keine-angabe.md), [Observation/mii-exa-sdd-schulabschluss](Observation-mii-exa-sdd-schulabschluss.md), [Observation/mii-exa-sdd-schuljahre](Observation-mii-exa-sdd-schuljahre.md), [Observation/mii-exa-sdd-schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md), [Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.md) and [Observation/mii-exa-sdd-vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [MII_PR_SDD_Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md), [MII_PR_SDD_Berufliche_Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md)... Show 31 more, [MII_PR_SDD_Beschaeftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md), [MII_PR_SDD_Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md), [MII_PR_SDD_Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md), [MII_PR_SDD_ErweiterteHerkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.md), [MII_PR_SDD_Geburtsland_Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md), [MII_PR_SDD_Geburtsland_Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md), [MII_PR_SDD_Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md), [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md), [MII_PR_SDD_Monatliches_Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md), [MII_PR_SDD_Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md), [MII_PR_SDD_Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md), [MII_PR_SDD_Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md), [MII_PR_SDD_Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md), [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md), [MII_PR_SDD_Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md), [Observation/mii-exa-sdd-ausbildung](Observation-mii-exa-sdd-ausbildung.md), [Observation/mii-exa-sdd-berufliche-stellung](Observation-mii-exa-sdd-berufliche-stellung.md), [Observation/mii-exa-sdd-beschaeftigungsstatus](Observation-mii-exa-sdd-beschaeftigungsstatus.md), [Observation/mii-exa-sdd-betreuungssituation](Observation-mii-exa-sdd-betreuungssituation.md), [Observation/mii-exa-sdd-datenerhebung](Observation-mii-exa-sdd-datenerhebung.md), [Observation/mii-exa-sdd-geburtsland-mutter](Observation-mii-exa-sdd-geburtsland-mutter.md), [Observation/mii-exa-sdd-geburtsland-vater](Observation-mii-exa-sdd-geburtsland-vater.md), [Observation/mii-exa-sdd-haushaltsgroesse](Observation-mii-exa-sdd-haushaltsgroesse.md), [Observation/mii-exa-sdd-monatliches-einkommen](Observation-mii-exa-sdd-monatliches-einkommen.md), [Observation/mii-exa-sdd-partnerschaft](Observation-mii-exa-sdd-partnerschaft.md), [Observation/mii-exa-sdd-partnerschaft-keine-angabe](Observation-mii-exa-sdd-partnerschaft-keine-angabe.md), [Observation/mii-exa-sdd-schulabschluss](Observation-mii-exa-sdd-schulabschluss.md), [Observation/mii-exa-sdd-schuljahre](Observation-mii-exa-sdd-schuljahre.md), [Observation/mii-exa-sdd-schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md), [Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.md) and [Observation/mii-exa-sdd-vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.md)
 * [identifierType](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0203.html): [Patient/mii-exa-sdd-patient](Patient-mii-exa-sdd-patient.md)
 * [expandedYes-NoIndicator](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0532.html): [MII_PR_SDD_Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md), [MII_PR_SDD_Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md)... Show 5 more, [MII_PR_SDD_Vertrauensperson](StructureDefinition-mii-pr-sdd-vertrauensperson.md), [Observation/mii-exa-sdd-partnerschaft](Observation-mii-exa-sdd-partnerschaft.md), [Observation/mii-exa-sdd-schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md), [Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet](Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.md) and [Observation/mii-exa-sdd-vertrauensperson](Observation-mii-exa-sdd-vertrauensperson.md)
 
@@ -79,6 +76,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   "resourceType" : "ImplementationGuide",
   "id" : "mii-ig-soziodemographie",
   "language" : "en",
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-expansionParameters",
+    "valueReference" : {
+      "reference" : "Parameters/mii-param-soziodemographie-manifest"
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ImplementationGuide/mii-ig-soziodemographie",
   "version" : "2027.0.0-ballot",
   "name" : "MII_IG_Soziodemographie",
@@ -163,371 +166,14 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2026+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ci-build"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
+      "valueReference" : {
+        "reference" : "Parameters/expansion-parameters"
+      }
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -620,6 +266,28 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
+        "valueCode" : "path-expansion-params"
+      },
+      {
+        "url" : "value",
+        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "pin-manifest"
+      },
+      {
+        "url" : "value",
+        "valueString" : "mii-param-soziodemographie-manifest"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
         "valueCode" : "autoload-resources"
       },
       {
@@ -631,7 +299,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -642,11 +310,33 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -1011,29 +701,13 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-mii-cs-sdd-laendercodes-sonder.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/mii-cs-sdd-laendercodes-sonder"
-      },
-      "name" : "MII CS SDD Laendercodes Sonder",
-      "description" : "Sonderkonzepte für Ländercodes, die nicht in ISO 3166-1 alpha-2 enthalten sind: staatenlos und ungeklärte Staatsangehörigkeit.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-mii-cs-sdd-merkzeichen.html"
       }],
       "reference" : {
         "reference" : "CodeSystem/mii-cs-sdd-merkzeichen"
       },
       "name" : "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
-      "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+      "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
       "exampleBoolean" : false
     },
     {
@@ -1375,6 +1049,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Parameters"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Parameters-mii-param-soziodemographie-manifest.html"
+      }],
+      "reference" : {
+        "reference" : "Parameters/mii-param-soziodemographie-manifest"
+      },
+      "name" : "MII Param SDD Expansion Manifest",
+      "description" : "Expansion-parameters manifest of the module. It pins the code system versions (SNOMED CT German Edition 2026-11-15) that the value sets of this IG are expanded and validated against.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
       },
       {
@@ -1455,6 +1145,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource:abstract"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-sdd-erweiterte-herkunft.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-sdd-erweiterte-herkunft"
+      },
+      "name" : "MII PR SDD Erweiterte Herkunft",
+      "description" : "Abstraktes Basisprofil für die Merkmale der erweiterten Herkunft. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubter Datentyp für value[x] sowie dataAbsentReason. Die Profile Geburtsland Mutter und Geburtsland Vater erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
       },
       {
@@ -1481,7 +1187,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "StructureDefinition/mii-pr-sdd-geburtsland-vater"
       },
       "name" : "MII PR SDD Geburtsland Vater",
-      "description" : "Geburtsland des Vaters des Patienten",
+      "description" : "Geburtsland des Vaters",
       "exampleBoolean" : false
     },
     {
@@ -1747,22 +1453,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-sdd-laendercodes.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-sdd-laendercodes"
-      },
-      "name" : "MII VS SDD Laendercodes",
-      "description" : "ISO 3166-1 alpha-2 zzgl. Sonderkonzepte für staatenlos und ungeklärt.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-mii-vs-sdd-merkzeichen.html"
       }],
       "reference" : {
@@ -1805,10 +1495,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -1826,10 +1512,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -1848,10 +1530,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -1869,10 +1547,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "researcher-guidance.html"
-          }],
           "nameUrl" : "researcher-guidance.html",
           "title" : "Guidance for Researchers",
           "_title" : {
@@ -1891,10 +1565,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -1913,10 +1583,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "datasets-and-descriptions.html"
-          }],
           "nameUrl" : "datasets-and-descriptions.html",
           "title" : "Datasets and Descriptions",
           "_title" : {
@@ -1935,10 +1601,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -1957,10 +1619,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "security-and-privacy.html"
-          }],
           "nameUrl" : "security-and-privacy.html",
           "title" : "Security and Privacy",
           "_title" : {
@@ -1980,10 +1638,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "_title" : {
@@ -2002,10 +1656,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "terminology.html"
-        }],
         "nameUrl" : "terminology.html",
         "title" : "Terminology",
         "_title" : {
@@ -2024,10 +1674,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "codesystems.html"
-        }],
         "nameUrl" : "codesystems.html",
         "title" : "Code Systems",
         "_title" : {
@@ -2046,10 +1692,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "valuesets.html"
-        }],
         "nameUrl" : "valuesets.html",
         "title" : "Value Sets",
         "_title" : {
@@ -2068,10 +1710,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "_title" : {
@@ -2090,10 +1728,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Model",
         "_title" : {
@@ -2112,10 +1746,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "_title" : {
@@ -2134,10 +1764,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "_title" : {
@@ -2156,10 +1782,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "_title" : {
@@ -2178,10 +1800,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "_title" : {
@@ -2200,10 +1818,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-soziodemographie.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-soziodemographie.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -2222,10 +1836,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {
@@ -2298,7 +1908,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

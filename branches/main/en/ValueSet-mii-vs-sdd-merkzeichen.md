@@ -1,18 +1,6 @@
 # MII VS SDD Merkzeichen - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS SDD Merkzeichen**
-
 ## ValueSet: MII VS SDD Merkzeichen 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-merkzeichen | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-30 | *Computable Name*:MII_VS_SDD_Merkzeichen |
-
- 
-Value Set für Merkzeichen 
 
  **References** 
 
@@ -45,7 +33,7 @@ Value Set für Merkzeichen
   "title" : "MII VS SDD Merkzeichen",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

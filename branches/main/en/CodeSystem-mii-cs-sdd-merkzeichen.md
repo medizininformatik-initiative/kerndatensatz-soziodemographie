@@ -1,18 +1,6 @@
 # MII CS SDD Merkzeichen (SGB IX / SchwbAwV) - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS SDD Merkzeichen (SGB IX / SchwbAwV)**
-
 ## CodeSystem: MII CS SDD Merkzeichen (SGB IX / SchwbAwV) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-30 | *Computable Name*:MII_CS_Merkzeichen |
-
- 
-Code System für Merkzeichen (SGB IX / SchwbAwV) 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -40,7 +28,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -62,7 +50,7 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+  "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -72,7 +60,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 9,
+  "count" : 11,
   "concept" : [{
     "code" : "G",
     "display" : "G – erhebliche Gehbehinderung",
@@ -143,6 +131,22 @@ This Code system is referenced in the definition of the following value sets:
     "designation" : [{
       "language" : "en",
       "value" : "1. Kl. – first class (rail)"
+    }]
+  },
+  {
+    "code" : "VB",
+    "display" : "VB – Versorgungsberechtigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "VB – entitled to benefits under the social compensation law"
+    }]
+  },
+  {
+    "code" : "EB",
+    "display" : "EB – Entschädigungsberechtigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "EB – entitled to compensation under the Federal Compensation Act (BEG)"
     }]
   }]
 }

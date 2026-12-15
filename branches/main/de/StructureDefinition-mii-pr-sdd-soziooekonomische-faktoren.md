@@ -1,22 +1,10 @@
 # MII PR SDD Soziooekonomische Faktoren - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Soziooekonomische Faktoren**
-
 ## Ressourcenprofil: MII PR SDD Soziooekonomische Faktoren ( Abstrakt ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_SDD_SoziooekonomischeFaktoren |
-
- 
-Abstraktes Basisprofil für die sozioökonomischen Faktoren. Es legt die Vorgaben, die für alle Merkmale dieses Bereichs gleich sind, einmal zentral fest: Kategorien social-history und survey, Bezug auf den Patienten, Erhebungszeitpunkt, erlaubte Datentypen für value[x] sowie dataAbsentReason. Die Profile Schulabschluss, Schuljahre, Ausbildung, Beschäftigungsstatus, Berufliche Stellung und Einkommen erben davon und ergänzen nur ihren Code und ihren Wertebereich. Instanzen werden nicht gegen dieses Profil, sondern immer gegen eines der abgeleiteten Profile erstellt. 
 
 **Usages:**
 
-* Derived from this Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md), [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md), [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md), [MII PR SDD Monatliches Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md)... Show 2 more, [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md) and [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
+* Derived from this Profil: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md), [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.md), [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md), [MII PR SDD Monatliches Einkommen](StructureDefinition-mii-pr-sdd-monatliches-einkommen.md)... Show 2 more, [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.md) and [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.json)
 
@@ -42,18 +30,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 4 elements
- Must-Support: 6 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -72,18 +48,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 4 elements
- Must-Support: 6 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.csv), [Excel](../StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.sch) 
@@ -101,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
   "name" : "MII_PR_SDD_SoziooekonomischeFaktoren",
   "title" : "MII PR SDD Soziooekonomische Faktoren",
   "status" : "draft",
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -258,6 +222,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
     {
       "id" : "Observation.hasMember",
       "path" : "Observation.hasMember",
+      "max" : "0"
+    },
+    {
+      "id" : "Observation.component",
+      "path" : "Observation.component",
       "max" : "0"
     }]
   }

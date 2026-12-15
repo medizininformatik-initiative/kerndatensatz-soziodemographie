@@ -1,9 +1,5 @@
 # MII EXA SDD Partnerschaft - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Partnerschaft**
-
 ## Beispiel Observation: MII EXA SDD Partnerschaft
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md)
+Profil: [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR SDD Partnerschaft](StructureDefinition-mii-pr-sdd-partnerschaft
 
 **code**: Partnerschaft mit einer Person aus dem eigenen Haushalt
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 

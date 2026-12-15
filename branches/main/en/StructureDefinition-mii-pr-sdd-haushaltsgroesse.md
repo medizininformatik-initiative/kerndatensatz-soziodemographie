@@ -1,18 +1,6 @@
 # MII PR SDD Haushaltsgroesse - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR SDD Haushaltsgroesse**
-
 ## Resource Profile: MII PR SDD Haushaltsgroesse 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-30 | *Computable Name*:MII_PR_SDD_Haushaltsgroesse |
-
- 
-Anzahl der Personen, die ständig im Haushalt der Person leben. 
 
 **Usages:**
 
@@ -23,7 +11,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -42,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-hausha
   "name" : "MII_PR_SDD_Haushaltsgroesse",
   "title" : "MII PR SDD Haushaltsgroesse",
   "status" : "draft",
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -72,6 +60,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-hausha
       "display" : "Germany"
     }]
   }],
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",
@@ -117,6 +106,13 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-hausha
         "severity" : "error",
         "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
         "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse"
+      },
+      {
+        "key" : "hhg-1",
+        "severity" : "error",
+        "human" : "Die Haushaltsgröße ist eine ganze Zahl von mindestens 1, da die befragte Person selbst zum Haushalt zählt.",
+        "expression" : "value.ofType(Quantity).value.all($this >= 1 and $this = $this.floor())",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse"
       }]
     },
@@ -183,6 +179,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-hausha
       "min" : 1,
       "patternCode" : "1",
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component",
+      "path" : "Observation.component",
+      "max" : "0"
     }]
   }
 }

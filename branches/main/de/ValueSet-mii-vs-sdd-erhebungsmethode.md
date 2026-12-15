@@ -1,18 +1,6 @@
 # MII VS SDD Erhebungsmethode - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS SDD Erhebungsmethode**
-
 ## ValueSet: MII VS SDD Erhebungsmethode 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-erhebungsmethode | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_SDD_Erhebungsmethode |
-
- 
-Value Set für Erhebungsmethode 
 
  **References** 
 
@@ -45,7 +33,7 @@ Value Set für Erhebungsmethode
   "title" : "MII VS SDD Erhebungsmethode",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -1,23 +1,11 @@
 # MII PR SDD Schulabschluss - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Schulabschluss**
-
 ## Ressourcenprofil: MII PR SDD Schulabschluss 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schulabschluss | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_SDD_Schulabschluss |
-
- 
-Höchster erreichter allgemeinbildender Schulabschluss 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profile: [Observation/mii-exa-sdd-schulabschluss](Observation-mii-exa-sdd-schulabschluss.md)
+* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profil: [Observation/mii-exa-sdd-schulabschluss](Observation-mii-exa-sdd-schulabschluss.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-schulabschluss.json)
 
@@ -47,11 +35,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 4 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -74,11 +57,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](Structu
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_SoziooekonomischeFaktoren](StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 4 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-schulabschluss.csv), [Excel](../StructureDefinition-mii-pr-sdd-schulabschluss.xlsx), [Schematron](../StructureDefinition-mii-pr-sdd-schulabschluss.sch) 
@@ -96,7 +74,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
   "name" : "MII_PR_SDD_Schulabschluss",
   "title" : "MII PR SDD Schulabschluss",
   "status" : "draft",
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -126,6 +104,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
       "display" : "Germany"
     }]
   }],
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",
@@ -171,6 +150,13 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
         "severity" : "error",
         "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
         "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schulabschluss"
+      },
+      {
+        "key" : "sab-1",
+        "severity" : "error",
+        "human" : "Freitext (valueCodeableConcept.text) ist verpflichtend, wenn Code I (\"anderer Schulabschluss, und zwar\") verwendet wird.",
+        "expression" : "value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss' and code = 'I').exists() implies value.ofType(CodeableConcept).text.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schulabschluss"
       }]
     },

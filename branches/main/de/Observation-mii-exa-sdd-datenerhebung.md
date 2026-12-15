@@ -1,9 +1,5 @@
 # MII EXA SDD Datenerhebung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Datenerhebung**
-
 ## Beispiel Observation: MII EXA SDD Datenerhebung
 
 -------
@@ -14,7 +10,7 @@
 
 Language: de
 
-Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
 
 **identifier**: `https://krankenhaus-example.de/sid/sdd-erhebung`/erhebung-2026-000123
 
@@ -24,7 +20,7 @@ Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung
 
 **code**: Demographic information section
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -32,19 +28,19 @@ Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung
 
 **hasMember**: 
 
-* [Observation Mother birthplace [PhenX]](Observation-mii-exa-sdd-geburtsland-mutter.md)
-* [Observation Father birthplace](Observation-mii-exa-sdd-geburtsland-vater.md)
-* [Observation Lives with partner](Observation-mii-exa-sdd-partnerschaft.md)
-* [Observation Social support status](Observation-mii-exa-sdd-vertrauensperson.md)
-* [Observation Household size [#]](Observation-mii-exa-sdd-haushaltsgroesse.md)
-* [Observation Detail of care and support circumstances and networks](Observation-mii-exa-sdd-betreuungssituation.md)
-* [Observation Disability status](Observation-mii-exa-sdd-schwerbehindertenausweis.md)
-* [Observation Highest level of education](Observation-mii-exa-sdd-ausbildung.md)
-* [Observation Employment status - current](Observation-mii-exa-sdd-beschaeftigungsstatus.md)
-* [Observation Monthly household net income](Observation-mii-exa-sdd-monatliches-einkommen.md)
-* [Observation Compensation and sector employment type](Observation-mii-exa-sdd-berufliche-stellung.md)
-* [Observation Educational achievement](Observation-mii-exa-sdd-schulabschluss.md)
-* [Observation Years of education [#] - Reported](Observation-mii-exa-sdd-schuljahre.md)
+* [Observation Geburtsland der Mutter](Observation-mii-exa-sdd-geburtsland-mutter.md)
+* [Observation Geburtsland des Vaters](Observation-mii-exa-sdd-geburtsland-vater.md)
+* [Observation Partnerschaft mit einer Person aus dem eigenen Haushalt](Observation-mii-exa-sdd-partnerschaft.md)
+* [Observation Vertrauensperson vorhanden](Observation-mii-exa-sdd-vertrauensperson.md)
+* [Observation Haushaltsgröße](Observation-mii-exa-sdd-haushaltsgroesse.md)
+* [Observation Betreuungssituation](Observation-mii-exa-sdd-betreuungssituation.md)
+* [Observation Schwerbehindertenausweis](Observation-mii-exa-sdd-schwerbehindertenausweis.md)
+* [Observation Höchster beruflicher Ausbildungsabschluss](Observation-mii-exa-sdd-ausbildung.md)
+* [Observation Beschäftigungsstatus](Observation-mii-exa-sdd-beschaeftigungsstatus.md)
+* [Observation Monatliches Nettoeinkommen des Haushalts](Observation-mii-exa-sdd-monatliches-einkommen.md)
+* [Observation Berufliche Stellung](Observation-mii-exa-sdd-berufliche-stellung.md)
+* [Observation Höchster allgemeinbildender Schulabschluss](Observation-mii-exa-sdd-schulabschluss.md)
+* [Observation Anzahl Schuljahre](Observation-mii-exa-sdd-schuljahre.md)
 
 
 
@@ -92,7 +88,7 @@ Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung
   "method" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode",
-      "code" : "selbstauskunft",
+      "code" : "selbstangabe",
       "display" : "Selbstangabe"
     }]
   },

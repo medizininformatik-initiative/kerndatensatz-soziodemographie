@@ -1,18 +1,6 @@
 # MII CS SDD Schulabschluss - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS SDD Schulabschluss**
-
 ## CodeSystem: MII CS SDD Schulabschluss 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-30 | *Computable Name*:MII_CS_SDD_Schulabschluss |
-
- 
-Code System für Schulabschluss 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -40,7 +28,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SDD Schulabschluss",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -131,7 +119,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "code" : "H",
-    "display" : "Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre",
+    "display" : "Abitur, Allgemeine/Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre",
     "designation" : [{
       "language" : "en",
       "value" : "higher education entrance qualification (general or subject-restricted)"

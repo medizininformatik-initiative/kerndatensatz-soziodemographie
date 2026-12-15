@@ -1,9 +1,5 @@
 # MII EXA SDD Schwerbehindertenausweis - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Schwerbehindertenausweis**
-
 ## Beispiel Observation: MII EXA SDD Schwerbehindertenausweis
 
 -------
@@ -14,7 +10,7 @@
 
 Language: de
 
-Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md)
+Profil: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.md)
 
 **status**: Final
 
@@ -22,13 +18,13 @@ Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sc
 
 **code**: Schwerbehindertenausweis
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
 **value**: Yes
 
-> **component****code**: Grad der Behinderung**value**: 50 %
+> **component****code**: Grad der Behinderung**value**: 50 % (Details: UCUM code% = '%')
 
 > **component****code**: Merkzeichen**value**: G – erhebliche Gehbehinderung
 
@@ -88,7 +84,8 @@ Profile: [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-sc
     "valueQuantity" : {
       "value" : 50,
       "unit" : "%",
-      "system" : "http://unitsofmeasure.org"
+      "system" : "http://unitsofmeasure.org",
+      "code" : "%"
     }
   },
   {

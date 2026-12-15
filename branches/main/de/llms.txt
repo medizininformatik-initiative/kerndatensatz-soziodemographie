@@ -3,25 +3,25 @@
 ## Pages
 
 * [Startseite](index.md)
-* [Anleitung](guidance.md)
 * [Beispiele](examples.md)
-* [Hinweise zur Übersetzung](translationinfo.md)
-* [Anleitung für Forschende](researcher-guidance.md)
-* [Datensätze und Beschreibungen](datasets-and-descriptions.md)
 * [Downloads](downloads.md)
-* [CodeSystems](codesystems.md)
-* [Artefaktübersicht](artifacts.md)
-* [Logisches Modell](logical-models.md)
-* [](validate.md)
-* [Profile](profiles.md)
-* [Versionierung](version-history.md)
 * [Anleitung für Implementierende](implementer-guidance.md)
-* [UML-Diagramme](uml-diagrams.md)
 * [Terminologie](terminology.md)
-* [Sicherheit und Datenschutz](security-and-privacy.md)
-* [ValueSets](valuesets.md)
-* [Änderungshistorie](changes.md)
+* [UML-Diagramme](uml-diagrams.md)
+* [Anleitung](guidance.md)
 * [CapabilityStatements](capability-statements.md)
+* [Sicherheit und Datenschutz](security-and-privacy.md)
+* [CodeSystems](codesystems.md)
+* [Datensätze und Beschreibungen](datasets-and-descriptions.md)
+* [Hinweise zur Übersetzung](translationinfo.md)
+* [ValueSets](valuesets.md)
+* [Profile](profiles.md)
+* [Artefaktübersicht](artifacts.md)
+* [Änderungshistorie](changes.md)
+* [](validate.md)
+* [Logisches Modell](logical-models.md)
+* [Versionierung](version-history.md)
+* [Anleitung für Forschende](researcher-guidance.md)
 
 ## Resources
 
@@ -34,7 +34,6 @@
 * [MII CS SDD Beschaeftigungsstatus (Minimalversion)](CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.md)
 * [MII CS SDD Betreuungssituation](CodeSystem-mii-cs-sdd-betreuungssituation.md)
 * [MII CS SDD Erhebungsmethode](CodeSystem-mii-cs-sdd-erhebungsmethode.md)
-* [MII CS SDD Laendercodes Sonder](CodeSystem-mii-cs-sdd-laendercodes-sonder.md)
 * [MII CS SDD Merkzeichen (SGB IX / SchwbAwV)](CodeSystem-mii-cs-sdd-merkzeichen.md)
 * [MII CS SDD Monatliches Einkommen](CodeSystem-mii-cs-sdd-monatliches-einkommen.md)
 * [MII CS SDD Schulabschluss](CodeSystem-mii-cs-sdd-schulabschluss.md)
@@ -49,7 +48,6 @@
 * [MII VS SDD Beschaeftigungsstatus (Minimalversion)](ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.md)
 * [MII VS SDD Betreuungssituation](ValueSet-mii-vs-sdd-betreuungssituation.md)
 * [MII VS SDD Erhebungsmethode](ValueSet-mii-vs-sdd-erhebungsmethode.md)
-* [MII VS SDD Laendercodes](ValueSet-mii-vs-sdd-laendercodes.md)
 * [MII VS SDD Merkzeichen](ValueSet-mii-vs-sdd-merkzeichen.md)
 * [MII VS SDD Monatliches Einkommen](ValueSet-mii-vs-sdd-monatliches-einkommen.md)
 * [MII VS SDD Schulabschluss](ValueSet-mii-vs-sdd-schulabschluss.md)
@@ -65,6 +63,7 @@
 * [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md)
 * [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md)
 * [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* [MII PR SDD Erweiterte Herkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.md)
 * [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsland-mutter.md)
 * [MII PR SDD Geburtsland Vater](StructureDefinition-mii-pr-sdd-geburtsland-vater.md)
 * [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.md)
@@ -80,6 +79,10 @@
 ### ImplementationGuides
 
 * [MII Implementation Guide Soziodemographische Daten](ImplementationGuide-mii-ig-soziodemographie.md)
+
+### Parameters
+
+* [mii-param-soziodemographie-manifest](Parameters-mii-param-soziodemographie-manifest.md)
 
 ### Examples
 

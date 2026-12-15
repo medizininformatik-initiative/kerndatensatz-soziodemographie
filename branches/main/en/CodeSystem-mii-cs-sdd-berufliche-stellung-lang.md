@@ -1,18 +1,6 @@
 # MII CS SDD Berufliche Stellung (Langversion) - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS SDD Berufliche Stellung (Langversion)**
-
 ## CodeSystem: MII CS SDD Berufliche Stellung (Langversion) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-lang | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-30 | *Computable Name*:MII_CS_SDD_Berufliche_Stellung_Lang |
-
- 
-Code System für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben. 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -40,7 +28,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SDD Berufliche Stellung (Langversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -94,7 +82,7 @@ This Code system is referenced in the definition of the following value sets:
     "display" : "Selbstständig im Handel, im Gastgewerbe, im Handwerk, in der Industrie, in der Dienstleistung, auch Ich-AG oder Mitglied einer Produktionsgenossenschaft des Handwerks (PGH) in der DDR",
     "designation" : [{
       "language" : "en",
-      "value" : "self-employed in retail, hospitality, skilled trades, industry, or services, also self-employed in a one-person company"
+      "value" : "self-employed in retail, hospitality, skilled trades, industry, or services, also self-employed in a one-person company (Ich-AG) or member of a craft production cooperative (PGH) in the GDR"
     }]
   },
   {
@@ -102,7 +90,7 @@ This Code system is referenced in the definition of the following value sets:
     "display" : "Beamter/Beamtin, Richter:in, Berufssoldat:in",
     "designation" : [{
       "language" : "en",
-      "value" : "public official (not including candidates), judge"
+      "value" : "public official, judge, career soldier"
     }]
   },
   {

@@ -1,18 +1,6 @@
 # MII LM Soziodemographische Daten - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Soziodemographische Daten**
-
 ## Logisches Modell: MII LM Soziodemographische Daten 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-lm-sdd | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_LM_SDD |
-
- 
-MII LogicalModel Modul Soziodemographische Daten 
 
 **Usages:**
 
@@ -24,27 +12,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(5 nested mandatory elements)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -55,10 +32,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(5 nested mandatory elements)
 
  
 
@@ -77,7 +50,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
   "name" : "MII_LM_SDD",
   "title" : "MII LM Soziodemographische Daten",
   "status" : "draft",
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -115,19 +88,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
   }],
   "kind" : "logical",
   "abstract" : false,
-  "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-lm-sdd",
+  "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/SoziodemographischeDaten",
   "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Element",
   "derivation" : "specialization",
   "differential" : {
     "element" : [{
-      "id" : "mii-lm-sdd",
-      "path" : "mii-lm-sdd",
+      "id" : "SoziodemographischeDaten",
+      "path" : "SoziodemographischeDaten",
       "short" : "MII LM Soziodemographische Daten",
       "definition" : "MII LogicalModel Modul Soziodemographische Daten"
     },
     {
-      "id" : "mii-lm-sdd.erhebungsId",
-      "path" : "mii-lm-sdd.erhebungsId",
+      "id" : "SoziodemographischeDaten.erhebungsId",
+      "path" : "SoziodemographischeDaten.erhebungsId",
       "short" : "Erhebungs-ID",
       "definition" : "Erhebungs-ID",
       "min" : 1,
@@ -137,8 +110,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.datum",
-      "path" : "mii-lm-sdd.datum",
+      "id" : "SoziodemographischeDaten.datum",
+      "path" : "SoziodemographischeDaten.datum",
       "short" : "Datum",
       "definition" : "Datum",
       "min" : 1,
@@ -148,8 +121,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.erhebungsmethode",
-      "path" : "mii-lm-sdd.erhebungsmethode",
+      "id" : "SoziodemographischeDaten.erhebungsmethode",
+      "path" : "SoziodemographischeDaten.erhebungsmethode",
       "short" : "Erhebungsmethode",
       "definition" : "Erhebungsmethode",
       "min" : 1,
@@ -159,8 +132,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.person",
-      "path" : "mii-lm-sdd.person",
+      "id" : "SoziodemographischeDaten.person",
+      "path" : "SoziodemographischeDaten.person",
       "short" : "Person",
       "definition" : "Person",
       "min" : 1,
@@ -170,8 +143,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.person.postleitzahl",
-      "path" : "mii-lm-sdd.person.postleitzahl",
+      "id" : "SoziodemographischeDaten.person.postleitzahl",
+      "path" : "SoziodemographischeDaten.person.postleitzahl",
       "short" : "Postleitzahl",
       "definition" : "Postleitzahl",
       "min" : 0,
@@ -181,8 +154,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.person.erstsprache",
-      "path" : "mii-lm-sdd.person.erstsprache",
+      "id" : "SoziodemographischeDaten.person.erstsprache",
+      "path" : "SoziodemographischeDaten.person.erstsprache",
       "short" : "Erstsprache",
       "definition" : "Erstsprache",
       "min" : 0,
@@ -192,8 +165,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.person.geburtsland",
-      "path" : "mii-lm-sdd.person.geburtsland",
+      "id" : "SoziodemographischeDaten.person.geburtsland",
+      "path" : "SoziodemographischeDaten.person.geburtsland",
       "short" : "Geburtsland",
       "definition" : "Geburtsland",
       "min" : 0,
@@ -203,8 +176,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.person.staatsangehoerigkeit",
-      "path" : "mii-lm-sdd.person.staatsangehoerigkeit",
+      "id" : "SoziodemographischeDaten.person.staatsangehoerigkeit",
+      "path" : "SoziodemographischeDaten.person.staatsangehoerigkeit",
       "short" : "Staatsangehörigkeit",
       "definition" : "Staatsangehörigkeit",
       "min" : 0,
@@ -214,8 +187,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.intensivmedizin",
-      "path" : "mii-lm-sdd.intensivmedizin",
+      "id" : "SoziodemographischeDaten.intensivmedizin",
+      "path" : "SoziodemographischeDaten.intensivmedizin",
       "short" : "Intensivmedizin",
       "definition" : "Intensivmedizin",
       "min" : 1,
@@ -225,8 +198,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.intensivmedizin.groesse",
-      "path" : "mii-lm-sdd.intensivmedizin.groesse",
+      "id" : "SoziodemographischeDaten.intensivmedizin.groesse",
+      "path" : "SoziodemographischeDaten.intensivmedizin.groesse",
       "short" : "Größe",
       "definition" : "Größe",
       "min" : 0,
@@ -236,8 +209,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.intensivmedizin.gewicht",
-      "path" : "mii-lm-sdd.intensivmedizin.gewicht",
+      "id" : "SoziodemographischeDaten.intensivmedizin.gewicht",
+      "path" : "SoziodemographischeDaten.intensivmedizin.gewicht",
       "short" : "Gewicht",
       "definition" : "Gewicht",
       "min" : 0,
@@ -247,8 +220,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.soziooekonomischeFaktoren",
-      "path" : "mii-lm-sdd.soziooekonomischeFaktoren",
+      "id" : "SoziodemographischeDaten.soziooekonomischeFaktoren",
+      "path" : "SoziodemographischeDaten.soziooekonomischeFaktoren",
       "short" : "Sozioökonomische Faktoren",
       "definition" : "Sozioökonomische Faktoren",
       "min" : 0,
@@ -258,10 +231,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.soziooekonomischeFaktoren.schulbildung",
-      "path" : "mii-lm-sdd.soziooekonomischeFaktoren.schulbildung",
+      "id" : "SoziodemographischeDaten.soziooekonomischeFaktoren.schulbildung",
+      "path" : "SoziodemographischeDaten.soziooekonomischeFaktoren.schulbildung",
       "short" : "Schulbildung",
       "definition" : "Schulbildung",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "BackboneElement"
+      }]
+    },
+    {
+      "id" : "SoziodemographischeDaten.soziooekonomischeFaktoren.schulbildung.schulabschluss",
+      "path" : "SoziodemographischeDaten.soziooekonomischeFaktoren.schulbildung.schulabschluss",
+      "short" : "Schulabschluss (Langversion)",
+      "definition" : "Schulabschluss (Langversion)",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -269,8 +253,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.soziooekonomischeFaktoren.ausbildung",
-      "path" : "mii-lm-sdd.soziooekonomischeFaktoren.ausbildung",
+      "id" : "SoziodemographischeDaten.soziooekonomischeFaktoren.schulbildung.schuljahre",
+      "path" : "SoziodemographischeDaten.soziooekonomischeFaktoren.schulbildung.schuljahre",
+      "short" : "Schuljahre (Minimalversion)",
+      "definition" : "Schuljahre (Minimalversion)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "SoziodemographischeDaten.soziooekonomischeFaktoren.ausbildung",
+      "path" : "SoziodemographischeDaten.soziooekonomischeFaktoren.ausbildung",
       "short" : "Ausbildung",
       "definition" : "Ausbildung",
       "min" : 0,
@@ -280,8 +275,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.soziooekonomischeFaktoren.beschaeftigungsstatus",
-      "path" : "mii-lm-sdd.soziooekonomischeFaktoren.beschaeftigungsstatus",
+      "id" : "SoziodemographischeDaten.soziooekonomischeFaktoren.beschaeftigungsstatus",
+      "path" : "SoziodemographischeDaten.soziooekonomischeFaktoren.beschaeftigungsstatus",
       "short" : "Beschäftigungsstatus",
       "definition" : "Beschäftigungsstatus",
       "min" : 0,
@@ -291,8 +286,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.soziooekonomischeFaktoren.beruflicheStellung",
-      "path" : "mii-lm-sdd.soziooekonomischeFaktoren.beruflicheStellung",
+      "id" : "SoziodemographischeDaten.soziooekonomischeFaktoren.beruflicheStellung",
+      "path" : "SoziodemographischeDaten.soziooekonomischeFaktoren.beruflicheStellung",
       "short" : "Berufliche Stellung",
       "definition" : "Berufliche Stellung",
       "min" : 0,
@@ -302,8 +297,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.soziooekonomischeFaktoren.einkommen",
-      "path" : "mii-lm-sdd.soziooekonomischeFaktoren.einkommen",
+      "id" : "SoziodemographischeDaten.soziooekonomischeFaktoren.einkommen",
+      "path" : "SoziodemographischeDaten.soziooekonomischeFaktoren.einkommen",
       "short" : "Einkommen",
       "definition" : "Einkommen",
       "min" : 0,
@@ -313,8 +308,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.erweiterteHerkunft",
-      "path" : "mii-lm-sdd.erweiterteHerkunft",
+      "id" : "SoziodemographischeDaten.erweiterteHerkunft",
+      "path" : "SoziodemographischeDaten.erweiterteHerkunft",
       "short" : "Erweiterte Herkunft",
       "definition" : "Erweiterte Herkunft",
       "min" : 0,
@@ -324,8 +319,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.erweiterteHerkunft.geburtslandMutter",
-      "path" : "mii-lm-sdd.erweiterteHerkunft.geburtslandMutter",
+      "id" : "SoziodemographischeDaten.erweiterteHerkunft.geburtslandMutter",
+      "path" : "SoziodemographischeDaten.erweiterteHerkunft.geburtslandMutter",
       "short" : "Geburtsland Mutter",
       "definition" : "Geburtsland Mutter",
       "min" : 0,
@@ -335,8 +330,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.erweiterteHerkunft.geburtslandVater",
-      "path" : "mii-lm-sdd.erweiterteHerkunft.geburtslandVater",
+      "id" : "SoziodemographischeDaten.erweiterteHerkunft.geburtslandVater",
+      "path" : "SoziodemographischeDaten.erweiterteHerkunft.geburtslandVater",
       "short" : "Geburtsland Vater",
       "definition" : "Geburtsland Vater",
       "min" : 0,
@@ -346,8 +341,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation",
-      "path" : "mii-lm-sdd.lebenssituation",
+      "id" : "SoziodemographischeDaten.lebenssituation",
+      "path" : "SoziodemographischeDaten.lebenssituation",
       "short" : "Lebenssituation",
       "definition" : "Lebenssituation",
       "min" : 0,
@@ -357,8 +352,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.partnerschaft",
-      "path" : "mii-lm-sdd.lebenssituation.partnerschaft",
+      "id" : "SoziodemographischeDaten.lebenssituation.partnerschaft",
+      "path" : "SoziodemographischeDaten.lebenssituation.partnerschaft",
       "short" : "Partnerschaft",
       "definition" : "Partnerschaft",
       "min" : 0,
@@ -368,8 +363,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.vertrauensperson",
-      "path" : "mii-lm-sdd.lebenssituation.vertrauensperson",
+      "id" : "SoziodemographischeDaten.lebenssituation.vertrauensperson",
+      "path" : "SoziodemographischeDaten.lebenssituation.vertrauensperson",
       "short" : "Vertrauensperson",
       "definition" : "Vertrauensperson",
       "min" : 0,
@@ -379,19 +374,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.haushaltsgroesse",
-      "path" : "mii-lm-sdd.lebenssituation.haushaltsgroesse",
+      "id" : "SoziodemographischeDaten.lebenssituation.haushaltsgroesse",
+      "path" : "SoziodemographischeDaten.lebenssituation.haushaltsgroesse",
       "short" : "Haushaltsgröße",
       "definition" : "Haushaltsgröße",
       "min" : 0,
       "max" : "1",
       "type" : [{
-        "code" : "CodeableConcept"
+        "code" : "Quantity"
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.betreuungssituation",
-      "path" : "mii-lm-sdd.lebenssituation.betreuungssituation",
+      "id" : "SoziodemographischeDaten.lebenssituation.betreuungssituation",
+      "path" : "SoziodemographischeDaten.lebenssituation.betreuungssituation",
       "short" : "Betreuungssituation",
       "definition" : "Betreuungssituation",
       "min" : 0,
@@ -401,8 +396,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis",
-      "path" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis",
+      "id" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis",
+      "path" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis",
       "short" : "Schwerbehindertenausweis",
       "definition" : "Schwerbehindertenausweis",
       "min" : 0,
@@ -412,8 +407,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.vorliegenSchwerbehindertenausweis",
-      "path" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.vorliegenSchwerbehindertenausweis",
+      "id" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.vorliegenSchwerbehindertenausweis",
+      "path" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.vorliegenSchwerbehindertenausweis",
       "short" : "Vorliegen Schwerbehindertenausweis",
       "definition" : "Vorliegen Schwerbehindertenausweis",
       "min" : 0,
@@ -423,8 +418,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.gradDerBehinderung",
-      "path" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.gradDerBehinderung",
+      "id" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.gradDerBehinderung",
+      "path" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.gradDerBehinderung",
       "short" : "Grad der Behinderung",
       "definition" : "Grad der Behinderung",
       "min" : 0,
@@ -434,8 +429,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.merkzeichen",
-      "path" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.merkzeichen",
+      "id" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.merkzeichen",
+      "path" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.merkzeichen",
       "short" : "Merkzeichen",
       "definition" : "Merkzeichen",
       "min" : 0,
@@ -445,8 +440,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.gueltigkeitszeitraumVon",
-      "path" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.gueltigkeitszeitraumVon",
+      "id" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.gueltigkeitszeitraumVon",
+      "path" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.gueltigkeitszeitraumVon",
       "short" : "Gültigkeitszeitraum von",
       "definition" : "Gültigkeitszeitraum von",
       "min" : 0,
@@ -456,8 +451,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
       }]
     },
     {
-      "id" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.gueltigkeitszeitraumBis",
-      "path" : "mii-lm-sdd.lebenssituation.schwerbehindertenausweis.gueltigkeitszeitraumBis",
+      "id" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.gueltigkeitszeitraumBis",
+      "path" : "SoziodemographischeDaten.lebenssituation.schwerbehindertenausweis.gueltigkeitszeitraumBis",
       "short" : "Gültigkeitszeitraum bis",
       "definition" : "Gültigkeitszeitraum bis",
       "min" : 0,

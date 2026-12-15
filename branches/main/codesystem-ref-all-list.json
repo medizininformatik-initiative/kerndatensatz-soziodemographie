@@ -45,9 +45,9 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
+    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
     "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
-    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
-    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods"
+    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/common-tags",
@@ -199,23 +199,12 @@
     "ValueSet-mii-vs-sdd-erhebungsmethode.html" : "MII VS SDD Erhebungsmethode"
   },
   {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder",
-    "version" : "2027.0.0-ballot",
-    "status" : "draft",
-    "name" : "MII_CS_SDD_Laendercodes_Sonder",
-    "title" : "MII CS SDD Laendercodes Sonder",
-    "description" : "Sonderkonzepte für Ländercodes, die nicht in ISO 3166-1 alpha-2 enthalten sind: staatenlos und ungeklärte Staatsangehörigkeit.",
-    "uses" : {
-    },
-    "ValueSet-mii-vs-sdd-laendercodes.html" : "MII VS SDD Laendercodes"
-  },
-  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen",
     "version" : "2027.0.0-ballot",
     "status" : "draft",
     "name" : "MII_CS_Merkzeichen",
     "title" : "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
-    "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+    "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-merkzeichen.html" : "MII VS SDD Merkzeichen"
@@ -252,5 +241,17 @@
     "uses" : {
     },
     "http://hl7.org/fhir/R4/valueset-languages.html" : "Common Languages"
+  },
+  {
+    "url" : "urn:iso:std:iso:3166",
+    "version" : "1.0.1",
+    "status" : "active",
+    "name" : "ISO3166Part1",
+    "title" : "ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code",
+    "description" : "ISO 3166-1 establishes codes that represent the current names of countries, dependencies, and other areas of particular geopolitical interest, on the basis of country names obtained from the United Nations.",
+    "oids" : ["1.0.3166.1"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-iso3166-1-2.html" : "Iso 3166 Part 1: 2 Letter Codes"
   }]
 }

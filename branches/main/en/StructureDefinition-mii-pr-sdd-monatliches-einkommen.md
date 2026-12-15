@@ -1,18 +1,6 @@
 # MII PR SDD Monatliches Einkommen - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR SDD Monatliches Einkommen**
-
 ## Resource Profile: MII PR SDD Monatliches Einkommen 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-30 | *Computable Name*:MII_PR_SDD_Monatliches_Einkommen |
-
- 
-Durchschnittliches monatliches Nettoeinkommen des Haushalts 
 
 **Usages:**
 
@@ -23,7 +11,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -42,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-monatl
   "name" : "MII_PR_SDD_Monatliches_Einkommen",
   "title" : "MII PR SDD Monatliches Einkommen",
   "status" : "draft",
-  "date" : "2026-11-30T22:46:26+00:00",
+  "date" : "2026-12-15T17:12:59+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -138,6 +126,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-monatl
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
+      "comment" : "Das monatliche Nettoeinkommen des Haushalts wird als Einkommensklasse erfasst (Demographische Standards 2024, zusammengefasste Kategorien), nicht als Betrag. Der LOINC-Code 98161-3 ist als quantitativ (Skala Qn) eingestuft; er wird dennoch verwendet, weil er das Merkmal am genauesten beschreibt (monatlich, netto, Haushalt) und es keinen LOINC-Code mit ordinaler Skala dafür gibt.",
       "type" : [{
         "code" : "CodeableConcept"
       }],
