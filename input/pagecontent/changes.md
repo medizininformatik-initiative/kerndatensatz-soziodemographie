@@ -32,6 +32,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 * Descriptions sharpened: Schuljahre now counts only years at a general education school; Partnerschaft refers to a partner from the same household; Vertrauensperson asks whether a trusted person exists; Beschäftigungsstatus and Berufliche Stellung are clearly separated; Berufliche Stellung and Beschäftigungsstatus explain the long and minimal version and their sources.
 * All CodeSystems of the module are declared as German (`language = de`) and have English designations for every code.
 * Title of the logical model: MII LM Soziodemographische Daten.
+* Logical model: `lebenssituation.haushaltsgroesse` now has the data type Quantity instead of CodeableConcept, matching the profile MII PR SDD Haushaltsgroesse.
 
 ##### Added
 

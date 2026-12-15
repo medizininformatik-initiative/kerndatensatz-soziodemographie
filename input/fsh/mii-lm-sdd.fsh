@@ -35,7 +35,7 @@ Description: "MII LogicalModel Modul Soziodemographische Daten"
 * lebenssituation 0..1 BackboneElement "Lebenssituation"
 * lebenssituation.partnerschaft 0..1 CodeableConcept "Partnerschaft"
 * lebenssituation.vertrauensperson 0..1 CodeableConcept "Vertrauensperson"
-* lebenssituation.haushaltsgroesse 0..1 CodeableConcept "Haushaltsgröße"
+* lebenssituation.haushaltsgroesse 0..1 Quantity "Haushaltsgröße"
 * lebenssituation.betreuungssituation 0..1 CodeableConcept "Betreuungssituation"
 
 * lebenssituation.schwerbehindertenausweis 0..1 BackboneElement "Schwerbehindertenausweis"
