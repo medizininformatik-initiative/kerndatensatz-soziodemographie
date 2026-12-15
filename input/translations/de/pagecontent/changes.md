@@ -12,10 +12,11 @@ beschreibt.
 
 ##### Geändert
 
-* **Nicht abwärtskompatibel:** Die Codes der CodeSystems Ausbildung, Berufliche Stellung (Lang- und Minimalversion), Beschäftigungsstatus (Lang- und Minimalversion), Betreuungssituation und Schulabschluss sind jetzt Buchstaben (A, B, C …) statt Ziffern; die Antwortkategorien selbst sind unverändert. Die Invarianten, die sich auf diese Codes beziehen, wurden angepasst.
-* **Nicht abwärtskompatibel:** MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).
-* **Nicht abwärtskompatibel:** MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente `gueltigkeitszeitraum` mit `valuePeriod` statt zwei dateTime-Komponenten; die Codes `gueltig-von` und `gueltig-bis` wurden durch `gueltigkeitszeitraum` ersetzt. Fehlt `end`, ist der Ausweis unbefristet.
-* **Nicht abwärtskompatibel:** `Observation.code` wurde in folgenden Profilen geändert:
+* Die Codes der CodeSystems Ausbildung, Berufliche Stellung (Lang- und Minimalversion), Beschäftigungsstatus (Lang- und Minimalversion), Betreuungssituation und Schulabschluss sind jetzt Buchstaben (A, B, C …) statt Ziffern; die Antwortkategorien selbst sind unverändert. Die Invarianten, die sich auf diese Codes beziehen, wurden angepasst.
+* MII PR SDD Einkommen heißt jetzt MII PR SDD Monatliches Einkommen, einschließlich Id und kanonischer URL; CodeSystem und ValueSet wurden entsprechend umbenannt (mii-cs-sdd-monatliches-einkommen, mii-vs-sdd-monatliches-einkommen).
+* MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente `gueltigkeitszeitraum` mit `valuePeriod` statt zwei dateTime-Komponenten; die Codes `gueltig-von` und `gueltig-bis` wurden durch `gueltigkeitszeitraum` ersetzt. Fehlt `end`, ist der Ausweis unbefristet.
+* CodeSystem Erhebungsmethode: Die Codes `fremdeinschätzung` und `medizinischeeinschätzung` werden jetzt ohne Umlaute als `fremdeinschaetzung` und `medizinischeeinschaetzung` geschrieben; der Code `selbstauskunft` heißt passend zu seinem Anzeigetext jetzt `selbstangabe`. Die Anzeigetexte sind unverändert.
+* `Observation.code` wurde in folgenden Profilen geändert:
   * Schulabschluss: SNOMED CT 276031006 → 105421008 |Educational achievement|
   * Berufliche Stellung: LOINC 67875-5 → 85104-8 |Compensation and sector employment type|, damit es nicht mehr denselben Code wie Beschäftigungsstatus hat
   * Partnerschaft: SNOMED CT 224083004 → 408821002 |Lives with partner|

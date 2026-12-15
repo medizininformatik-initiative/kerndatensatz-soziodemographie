@@ -10,12 +10,12 @@ Description: "Code System für Erhebungsmethode"
 * ^language = #de
 * insert Publisher
 * insert PR_CS_VS_Version
-* #selbstauskunft "Selbstangabe"
-* #selbstauskunft ^designation[+].language = #en
-* #selbstauskunft ^designation[=].value = "Self-report"
-* #fremdeinschätzung "Fremdeinschätzung"
-* #fremdeinschätzung ^designation[+].language = #en
-* #fremdeinschätzung ^designation[=].value = "Third-party assessment"
-* #medizinischeeinschätzung "Einschätzung durch medizinisches Personal"
-* #medizinischeeinschätzung ^designation[+].language = #en
-* #medizinischeeinschätzung ^designation[=].value = "Assessment by medical staff"
+* #selbstangabe "Selbstangabe"
+* #selbstangabe ^designation[+].language = #en
+* #selbstangabe ^designation[=].value = "Self-report"
+* #fremdeinschaetzung "Fremdeinschätzung"
+* #fremdeinschaetzung ^designation[+].language = #en
+* #fremdeinschaetzung ^designation[=].value = "Third-party assessment"
+* #medizinischeeinschaetzung "Einschätzung durch medizinisches Personal"
+* #medizinischeeinschaetzung ^designation[+].language = #en
+* #medizinischeeinschaetzung ^designation[=].value = "Assessment by medical staff"

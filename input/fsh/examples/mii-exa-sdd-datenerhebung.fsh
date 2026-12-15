@@ -18,7 +18,7 @@ Description: "Beispiel: Sammel-Beobachtung, die alle Einzelerhebungen der Soziod
 
 * subject = Reference(mii-exa-sdd-patient)
 * effectiveDateTime = "2026-06-15"
-* method = mii-cs-sdd-erhebungsmethode#selbstauskunft "Selbstangabe"
+* method = mii-cs-sdd-erhebungsmethode#selbstangabe "Selbstangabe"
 
 * hasMember[geburtslandMutter] = Reference(mii-exa-sdd-geburtsland-mutter)
 * hasMember[geburtslandVater] = Reference(mii-exa-sdd-geburtsland-vater)
