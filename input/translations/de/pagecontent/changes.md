@@ -53,6 +53,7 @@ beschreibt.
 * Datentypen auf der Seite Datensätze und Beschreibungen (unsignedInt/positiveInt statt Integer) und weitere Tabelleneinträge.
 * Tippfehler, Übersetzungen und Seitentitel in beiden Sprachversionen.
 * Einheit im Beispiel Schuljahre (`a`).
+* Beschäftigungsstatus (Langversion) Code F: Die veraltete Betragsangabe „538-Euro-Job“ wurde aus der Bezeichnung entfernt; „Minijob“ deckt die geringfügige Beschäftigung unabhängig von der jeweils geltenden Verdienstgrenze ab.
 * Englische Designations, die nicht zur deutschen Bezeichnung passten: Beschäftigungsstatus (Langversion) Codes B und J und Berufliche Stellung (Langversion) Codes C und D.
 
 #### Version 2027.0.0-ballot

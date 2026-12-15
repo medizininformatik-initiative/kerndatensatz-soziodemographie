@@ -25,9 +25,9 @@ Description: "Code System für Beschäftigungsstatus (Langversion). Antwortkateg
 * #E "teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob"
 * #E ^designation[+].language = #en
 * #E ^designation[=].value = "part-time employment, including midi-jobs, but not mini-jobs"
-* #F "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)"
+* #F "in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. Minijob, Ein-Euro-Job, Saisonarbeit)"
 * #F ^designation[+].language = #en
-* #F ^designation[=].value = "in marginal, occasional, short-term, or irregular employment (e.g., €538 job, mini-job, one-euro job, seasonal work)"
+* #F ^designation[=].value = "in marginal, occasional, short-term, or irregular employment (e.g., mini-job, one-euro job, seasonal work)"
 * #G "Rentner:in, Pensionär:in"
 * #G ^designation[+].language = #en
 * #G ^designation[=].value = "retired"
