@@ -1,0 +1,663 @@
+MII_IG_Soziodemographie : Validation Results
+=========================================
+
+err = 0, warn = 134, info = 285, broken links = 0
+$--
+Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.soziodemographie#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
+ Build Errors : 0 / 2 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-ausbildung : 0 / 4 / 19
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-lang : 0 / 4 / 19
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-minimal : 0 / 4 / 11
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang : 0 / 4 / 27
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal : 0 / 4 / 17
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-betreuungssituation : 0 / 4 / 13
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-erhebungsmethode : 0 / 4 / 9
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-merkzeichen : 0 / 4 / 25
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-monatliches-einkommen : 0 / 4 / 19
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-schulabschluss : 0 / 4 / 21
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-schwerbehindertenausweis : 0 / 4 / 9
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ImplementationGuide-mii-ig-soziodemographie : 0 / 2 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-ausbildung : 0 / 2 / 3
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-berufliche-stellung : 0 / 2 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-beschaeftigungsstatus : 0 / 2 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-betreuungssituation : 0 / 2 / 3
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-datenerhebung : 0 / 4 / 3
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-mutter : 0 / 1 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-vater : 0 / 1 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-haushaltsgroesse : 0 / 2 / 2
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-monatliches-einkommen : 0 / 3 / 3
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-partnerschaft : 0 / 1 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-partnerschaft-keine-angabe : 0 / 1 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-schulabschluss : 0 / 2 / 3
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-schuljahre : 0 / 1 / 2
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-schwerbehindertenausweis : 0 / 2 / 8
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet : 0 / 2 / 6
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-vertrauensperson : 0 / 1 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Patient-mii-exa-sdd-patient : 0 / 1 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-lm-sdd : 0 / 1 / 2
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-ausbildung : 0 / 1 / 5
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-berufliche-stellung : 0 / 1 / 7
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-beschaeftigungsstatus : 0 / 1 / 7
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-betreuungssituation : 0 / 1 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-datenerhebung : 0 / 1 / 6
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-erweiterte-herkunft : 0 / 1 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-mutter : 0 / 1 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-vater : 0 / 1 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-haushaltsgroesse : 0 / 1 / 5
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-lebenssituation : 0 / 1 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-monatliches-einkommen : 0 / 2 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-partnerschaft : 0 / 3 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-schulabschluss : 0 / 1 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-schuljahre : 0 / 1 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-schwerbehindertenausweis : 0 / 3 / 12
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren : 0 / 1 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/StructureDefinition-mii-pr-sdd-vertrauensperson : 0 / 3 / 4
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-ausbildung : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-berufliche-stellung-lang : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-berufliche-stellung-minimal : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-betreuungssituation : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-erhebungsmethode : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-merkzeichen : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-monatliches-einkommen : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/ValueSet-mii-vs-sdd-schulabschluss : 0 / 3 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/input/resources/Parameters-expansion-manifest : 0 / 1 / 1
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has 7 scripts or programs in sub-folders: scripts/copy-localized-table-backgrounds.sh, scripts/fix-cloud-redirects.mjs, scripts/fix-ig-registry-entry.mjs, scripts/fix-publication-history-links.mjs, scripts/install-history-template.mjs, scripts/merge-publication-webroot.mjs, scripts/verify-preview-preservation.mjs. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.soziodemographie
+INFORMATION: de/changes.html: No conformance term found in the text:  2 Abs. 2 SchwbAwV, die das Informationsmodell mit dem Verweis auf 
+INFORMATION: de/codesystems.html: No conformance term found in the text:  3 SchwbAwV sowie VB und EB nach 
+INFORMATION: en/changes.html: No conformance term found in the text:  2 Abs. 2 SchwbAwV, which the information model includes by referring to 
+INFORMATION: en/codesystems.html: No conformance term found in the text:  3 SchwbAwV sowie VB und EB nach 
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-ausbildung.json ==
+WARNING: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[4].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[4].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[5].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[5].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[6].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[6].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[7].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem.concept[7].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-ausbildung: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-ausbildung should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-lang.json ==
+WARNING: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[4].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[4].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[5].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[5].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[6].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[6].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[7].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem.concept[7].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-berufliche-stellung-lang: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-berufliche-stellung-lang should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.json ==
+WARNING: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-berufliche-stellung-minimal: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-berufliche-stellung-minimal should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.json ==
+WARNING: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[4].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[4].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[5].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[5].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[6].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[6].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[7].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[7].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[8].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[8].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[9].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[9].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[10].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[10].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[11].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem.concept[11].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.json ==
+WARNING: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[4].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[4].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[5].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[5].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[6].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem.concept[6].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-betreuungssituation.json ==
+WARNING: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[4].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem.concept[4].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-betreuungssituation: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-betreuungssituation should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-erhebungsmethode.json ==
+WARNING: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-erhebungsmethode: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-erhebungsmethode should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-merkzeichen.json ==
+WARNING: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[4].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[4].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[5].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[5].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[6].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[6].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[7].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[7].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[8].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[8].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[9].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[9].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[10].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem.concept[10].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-merkzeichen: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-merkzeichen should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-monatliches-einkommen.json ==
+WARNING: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[4].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[4].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[5].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[5].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[6].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[6].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[7].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem.concept[7].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-monatliches-einkommen: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-monatliches-einkommen should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-schulabschluss.json ==
+WARNING: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[3].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[3].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[4].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[4].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[5].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[5].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[6].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[6].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[7].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[7].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[8].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem.concept[8].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-schulabschluss: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-schulabschluss should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-mii-cs-sdd-schwerbehindertenausweis.json ==
+WARNING: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem' to 'http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.2'
+INFORMATION: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.concept[0].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.concept[0].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.concept[1].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.concept[1].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.concept[2].designation[0].language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem.concept[2].designation[0].language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: CodeSystem/mii-cs-sdd-schwerbehindertenausweis: CodeSystem: Resource has a language (de), and the XHTML has a lang (en), but they differ
+WARNING: Resource: The resource CodeSystem/mii-cs-sdd-schwerbehindertenausweis should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ImplementationGuide-mii-ig-soziodemographie.json ==
+INFORMATION: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
+INFORMATION: Resource: The resource ImplementationGuide/mii-ig-soziodemographie could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-ausbildung.json ==
+INFORMATION: Observation/mii-exa-sdd-ausbildung: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-ausbildung: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: Observation/mii-exa-sdd-ausbildung: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-ausbildung: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-berufliche-stellung.json ==
+INFORMATION: Observation/mii-exa-sdd-berufliche-stellung: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-berufliche-stellung: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-berufliche-stellung: Observation.value.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-lang|2027.0.0-ballot
+WARNING: Observation/mii-exa-sdd-berufliche-stellung: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-berufliche-stellung: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-beschaeftigungsstatus.json ==
+INFORMATION: Observation/mii-exa-sdd-beschaeftigungsstatus: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-beschaeftigungsstatus: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-beschaeftigungsstatus: Observation.value.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang|2027.0.0-ballot
+WARNING: Observation/mii-exa-sdd-beschaeftigungsstatus: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-beschaeftigungsstatus: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-betreuungssituation.json ==
+INFORMATION: Observation/mii-exa-sdd-betreuungssituation: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-betreuungssituation: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: Observation/mii-exa-sdd-betreuungssituation: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-betreuungssituation: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-datenerhebung.json ==
+INFORMATION: Observation/mii-exa-sdd-datenerhebung: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-datenerhebung: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: Observation/mii-exa-sdd-datenerhebung: Observation.identifier[0].system: No definition could be found for URL value 'https://krankenhaus-example.de/sid/sdd-erhebung'
+WARNING: Observation/mii-exa-sdd-datenerhebung: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-datenerhebung: Observation.code: The LOINC code 45970-1 is only for ordering a test (ORDER_OBS = Order), not for reporting a result: it belongs in ServiceRequest.code
+WARNING: Observation/mii-exa-sdd-datenerhebung: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-mutter.json ==
+WARNING: Observation/mii-exa-sdd-geburtsland-mutter: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-vater.json ==
+WARNING: Observation/mii-exa-sdd-geburtsland-vater: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-haushaltsgroesse.json ==
+INFORMATION: Observation/mii-exa-sdd-haushaltsgroesse: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: Observation/mii-exa-sdd-haushaltsgroesse: Observation.value.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
+WARNING: Observation/mii-exa-sdd-haushaltsgroesse: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-monatliches-einkommen.json ==
+INFORMATION: Observation/mii-exa-sdd-monatliches-einkommen: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-monatliches-einkommen: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: Observation/mii-exa-sdd-monatliches-einkommen: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-monatliches-einkommen: Observation.value.ofType(CodeableConcept): The LOINC code 98161-3 is for a quantitative result (scale Qn), so the value should be a Quantity (or a Range, Ratio or SampledData), not a CodeableConcept
+WARNING: Observation/mii-exa-sdd-monatliches-einkommen: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-partnerschaft.json ==
+WARNING: Observation/mii-exa-sdd-partnerschaft: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-partnerschaft-keine-angabe.json ==
+WARNING: Observation/mii-exa-sdd-partnerschaft-keine-angabe: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-schulabschluss.json ==
+INFORMATION: Observation/mii-exa-sdd-schulabschluss: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-schulabschluss: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+WARNING: Observation/mii-exa-sdd-schulabschluss: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-schulabschluss: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-schuljahre.json ==
+INFORMATION: Observation/mii-exa-sdd-schuljahre: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: Observation/mii-exa-sdd-schuljahre: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-schwerbehindertenausweis.json ==
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation.component[0].code: Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation.component[0].value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation.component[1].code: Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation.component[1].value.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen|2027.0.0-ballot
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation.component[2].code: Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+WARNING: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-schwerbehindertenausweis: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.json ==
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet: Observation.component[0].code: Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet: Observation.component[0].value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet: Observation.component[1].code: Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+WARNING: Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet: Observation: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Observation/mii-exa-sdd-schwerbehindertenausweis-unbefristet: Observation: Resource has a language (de), and the XHTML has a lang (en), but they differ
+
+
+== fsh-generated/resources/Observation-mii-exa-sdd-vertrauensperson.json ==
+WARNING: Observation/mii-exa-sdd-vertrauensperson: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated/resources/Patient-mii-exa-sdd-patient.json ==
+WARNING: Patient/mii-exa-sdd-patient: Patient.identifier[0].system: No definition could be found for URL value 'https://krankenhaus-example.de/sid/patienten-id'
+
+
+== fsh-generated/resources/StructureDefinition-mii-lm-sdd.json ==
+WARNING: StructureDefinition/mii-lm-sdd: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: Resource: The resource StructureDefinition/mii-lm-sdd could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-ausbildung.json ==
+WARNING: StructureDefinition/mii-pr-sdd-ausbildung: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-ausbildung: StructureDefinition.snapshot.element[12].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: StructureDefinition/mii-pr-sdd-ausbildung: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-ausbildung: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-ausbildung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-berufliche-stellung.json ==
+INFORMATION: StructureDefinition.snapshot.element[38]: The slice definition for Observation.value[x].coding has a maximum of 1 but the slices add up to a maximum of 2. Check that this is what is intended
+WARNING: StructureDefinition/mii-pr-sdd-berufliche-stellung: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-berufliche-stellung: StructureDefinition.differential.element[4].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-berufliche-stellung: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-berufliche-stellung: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: StructureDefinition/mii-pr-sdd-berufliche-stellung: StructureDefinition.snapshot.element[38].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-berufliche-stellung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.json ==
+INFORMATION: StructureDefinition.snapshot.element[38]: The slice definition for Observation.value[x].coding has a maximum of 1 but the slices add up to a maximum of 2. Check that this is what is intended
+WARNING: StructureDefinition/mii-pr-sdd-beschaeftigungsstatus: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-beschaeftigungsstatus: StructureDefinition.differential.element[4].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-beschaeftigungsstatus: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-beschaeftigungsstatus: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: StructureDefinition/mii-pr-sdd-beschaeftigungsstatus: StructureDefinition.snapshot.element[38].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-beschaeftigungsstatus could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-betreuungssituation.json ==
+WARNING: StructureDefinition/mii-pr-sdd-betreuungssituation: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-betreuungssituation: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-betreuungssituation: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-betreuungssituation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-datenerhebung.json ==
+WARNING: StructureDefinition/mii-pr-sdd-datenerhebung: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-datenerhebung: StructureDefinition.differential.element[4].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-datenerhebung: StructureDefinition.differential.element[8].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-datenerhebung: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-datenerhebung: StructureDefinition.snapshot.element[27].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-datenerhebung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-erweiterte-herkunft.json ==
+WARNING: StructureDefinition/mii-pr-sdd-erweiterte-herkunft: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-erweiterte-herkunft: StructureDefinition.differential.element[3].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-erweiterte-herkunft: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-erweiterte-herkunft could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-mutter.json ==
+WARNING: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-mutter: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-geburtsland-mutter could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-vater.json ==
+WARNING: StructureDefinition/mii-pr-sdd-geburtsland-vater: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-vater: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-geburtsland-vater: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-geburtsland-vater could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-haushaltsgroesse.json ==
+WARNING: StructureDefinition/mii-pr-sdd-haushaltsgroesse: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-haushaltsgroesse: StructureDefinition.differential.element[2].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-haushaltsgroesse: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-haushaltsgroesse: StructureDefinition.snapshot.element[27].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-haushaltsgroesse could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-lebenssituation.json ==
+WARNING: StructureDefinition/mii-pr-sdd-lebenssituation: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-lebenssituation: StructureDefinition.differential.element[3].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-lebenssituation: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-lebenssituation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-monatliches-einkommen.json ==
+WARNING: StructureDefinition/mii-pr-sdd-monatliches-einkommen: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-monatliches-einkommen: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-monatliches-einkommen: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+WARNING: StructureDefinition/mii-pr-sdd-monatliches-einkommen: StructureDefinition: The profile fixes the LOINC code 98161-3, which is for a quantitative result (scale Qn), but only allows a value that is a CodeableConcept, not a Quantity (or a Range, Ratio or SampledData)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-monatliches-einkommen could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-partnerschaft.json ==
+WARNING: StructureDefinition/mii-pr-sdd-partnerschaft: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: StructureDefinition/mii-pr-sdd-partnerschaft: StructureDefinition.snapshot.element[35].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0136'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.2.0), 3.0.0 (from hl7.terminology.r4#7.2.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0136' to 'http://terminology.hl7.org/ValueSet/v2-0136|3.0.0'
+WARNING: StructureDefinition/mii-pr-sdd-partnerschaft: StructureDefinition.differential.element[3].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0136'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.2.0), 3.0.0 (from hl7.terminology.r4#7.2.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0136' to 'http://terminology.hl7.org/ValueSet/v2-0136|3.0.0'
+INFORMATION: StructureDefinition/mii-pr-sdd-partnerschaft: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-partnerschaft: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-partnerschaft could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-schulabschluss.json ==
+WARNING: StructureDefinition/mii-pr-sdd-schulabschluss: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-schulabschluss: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-schulabschluss: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-schulabschluss could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-schuljahre.json ==
+WARNING: StructureDefinition/mii-pr-sdd-schuljahre: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-schuljahre: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-schuljahre: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-schuljahre could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.json ==
+WARNING: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.snapshot.element[35].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0136'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.2.0), 3.0.0 (from hl7.terminology.r4#7.2.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0136' to 'http://terminology.hl7.org/ValueSet/v2-0136|3.0.0'
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.snapshot.element[68].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.snapshot.element[84].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.snapshot.element[93].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+WARNING: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.differential.element[3].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0136'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.2.0), 3.0.0 (from hl7.terminology.r4#7.2.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0136' to 'http://terminology.hl7.org/ValueSet/v2-0136|3.0.0'
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.differential.element[6].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.differential.element[12].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.differential.element[15].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis|2027.0.0-ballot
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.differential.element[4].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: StructureDefinition/mii-pr-sdd-schwerbehindertenausweis: StructureDefinition.snapshot.element[55].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-schwerbehindertenausweis could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.json ==
+WARNING: StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren: StructureDefinition.differential.element[3].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-mii-pr-sdd-vertrauensperson.json ==
+WARNING: StructureDefinition/mii-pr-sdd-vertrauensperson: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: StructureDefinition/mii-pr-sdd-vertrauensperson: StructureDefinition.snapshot.element[35].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0136'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.2.0), 3.0.0 (from hl7.terminology.r4#7.2.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0136' to 'http://terminology.hl7.org/ValueSet/v2-0136|3.0.0'
+WARNING: StructureDefinition/mii-pr-sdd-vertrauensperson: StructureDefinition.differential.element[3].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0136'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.2.0), 3.0.0 (from hl7.terminology.r4#7.2.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0136' to 'http://terminology.hl7.org/ValueSet/v2-0136|3.0.0'
+INFORMATION: StructureDefinition/mii-pr-sdd-vertrauensperson: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-sdd-vertrauensperson: StructureDefinition.snapshot.element[27].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
+INFORMATION: Resource: The resource StructureDefinition/mii-pr-sdd-vertrauensperson could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-ausbildung.json ==
+WARNING: ValueSet/mii-vs-sdd-ausbildung: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-ausbildung: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-ausbildung should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-berufliche-stellung-lang.json ==
+WARNING: ValueSet/mii-vs-sdd-berufliche-stellung-lang: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-berufliche-stellung-lang: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-berufliche-stellung-lang should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-berufliche-stellung-minimal.json ==
+WARNING: ValueSet/mii-vs-sdd-berufliche-stellung-minimal: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-berufliche-stellung-minimal: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-berufliche-stellung-minimal should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.json ==
+WARNING: ValueSet/mii-vs-sdd-beschaeftigungsstatus-lang: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-beschaeftigungsstatus-lang: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-beschaeftigungsstatus-lang should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.json ==
+WARNING: ValueSet/mii-vs-sdd-beschaeftigungsstatus-minimal: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-beschaeftigungsstatus-minimal: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-beschaeftigungsstatus-minimal should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-betreuungssituation.json ==
+WARNING: ValueSet/mii-vs-sdd-betreuungssituation: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-betreuungssituation: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-betreuungssituation should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-erhebungsmethode.json ==
+WARNING: ValueSet/mii-vs-sdd-erhebungsmethode: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-erhebungsmethode: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-erhebungsmethode should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-merkzeichen.json ==
+WARNING: ValueSet/mii-vs-sdd-merkzeichen: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-merkzeichen: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-merkzeichen should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-monatliches-einkommen.json ==
+WARNING: ValueSet/mii-vs-sdd-monatliches-einkommen: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-monatliches-einkommen: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-monatliches-einkommen should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-mii-vs-sdd-schulabschluss.json ==
+WARNING: ValueSet/mii-vs-sdd-schulabschluss: ValueSet.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/shareablevalueset'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.2', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 4.0.2 (from hl7.fhir.uv.crmi#2.0.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/shareablevalueset' to 'http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2'
+WARNING: ValueSet/mii-vs-sdd-schulabschluss: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: Resource: The resource ValueSet/mii-vs-sdd-schulabschluss should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== input/resources/Parameters-expansion-manifest.json ==
+WARNING: Parameters/mii-param-soziodemographie-manifest: Parameters.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0-ballot', found versions: 2.0.0 (from hl7.fhir.uv.crmi#2.0.0), 3.0.0-ballot (from hl7.fhir.uv.crmi#3.0.0-ballot). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters' to 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters|3.0.0-ballot'
+
+

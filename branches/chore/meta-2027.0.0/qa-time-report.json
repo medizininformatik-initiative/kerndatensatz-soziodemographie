@@ -1,0 +1,2999 @@
+{
+  "date" : "Tue, 15 Dec, 2026 17:45:15 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-mii-ig-soziodemographie.json",
+    "size" : 28181,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 17
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 45,
+      "length" : 158
+    },
+    {
+      "activity" : "validate",
+      "start" : 73,
+      "length" : 7047
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 16
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 90
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 288
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-ausbildung.json",
+    "size" : 3178,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 6
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 45,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 19
+    },
+    {
+      "activity" : "validate",
+      "start" : 55,
+      "length" : 2177
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 166
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-lang.json",
+    "size" : 3530,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 29
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 9
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 116
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.json",
+    "size" : 1798,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 56
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 97
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.json",
+    "size" : 4323,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 34
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 97
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.json",
+    "size" : 2471,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 24
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 84
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-betreuungssituation.json",
+    "size" : 1984,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 22
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 79
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-erhebungsmethode.json",
+    "size" : 1491,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 17
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 77
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-merkzeichen.json",
+    "size" : 3388,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 29
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 86
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-monatliches-einkommen.json",
+    "size" : 2569,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 21
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 9
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 84
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-schulabschluss.json",
+    "size" : 3311,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 23
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 82
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-sdd-schwerbehindertenausweis.json",
+    "size" : 1485,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 16
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 72
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-ausbildung.json",
+    "size" : 1187,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 729
+    },
+    {
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 314
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 26
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-berufliche-stellung.json",
+    "size" : 1273,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 313
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-beschaeftigungsstatus.json",
+    "size" : 1297,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 81,
+      "length" : 308
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-betreuungssituation.json",
+    "size" : 1222,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 81,
+      "length" : 327
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-datenerhebung.json",
+    "size" : 2364,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 46,
+      "length" : 626
+    },
+    {
+      "activity" : "validate",
+      "start" : 81,
+      "length" : 18804
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 27
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-mutter.json",
+    "size" : 1032,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-vater.json",
+    "size" : 1059,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 20
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-haushaltsgroesse.json",
+    "size" : 1013,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 668
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 6
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 21
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-monatliches-einkommen.json",
+    "size" : 1232,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 7
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-partnerschaft-keine-angabe.json",
+    "size" : 1161,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 7
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-partnerschaft.json",
+    "size" : 1113,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-schulabschluss.json",
+    "size" : 1298,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-schuljahre.json",
+    "size" : 1000,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 625
+    },
+    {
+      "activity" : "validate",
+      "start" : 73,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 17
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-schwerbehindertenausweis-unbefristet.json",
+    "size" : 1996,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 620
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 6
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 21
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-schwerbehindertenausweis.json",
+    "size" : 2636,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 8
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 22
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-sdd-vertrauensperson.json",
+    "size" : 1090,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-mii-exa-sdd-patient.json",
+    "size" : 1661,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 457
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-lm-sdd.json",
+    "size" : 13623,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 9
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 16
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 59
+    },
+    {
+      "activity" : "loadInfo",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 375
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 823
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 103
+    },
+    {
+      "activity" : "generate2",
+      "start" : 107,
+      "length" : 1948
+    },
+    {
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 766
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 9
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-ausbildung.json",
+    "size" : 3127,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 201
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 373
+    },
+    {
+      "activity" : "validate",
+      "start" : 60,
+      "length" : 1557
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 98
+    },
+    {
+      "activity" : "generate2",
+      "start" : 109,
+      "length" : 1114
+    },
+    {
+      "activity" : "generate2",
+      "start" : 127,
+      "length" : 353
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 10
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-berufliche-stellung.json",
+    "size" : 4613,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 69
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 366
+    },
+    {
+      "activity" : "validate",
+      "start" : 61,
+      "length" : 1225
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 88
+    },
+    {
+      "activity" : "generate2",
+      "start" : 110,
+      "length" : 1207
+    },
+    {
+      "activity" : "generate2",
+      "start" : 127,
+      "length" : 154
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 13
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.json",
+    "size" : 5484,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 68
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 358
+    },
+    {
+      "activity" : "validate",
+      "start" : 62,
+      "length" : 844
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 83
+    },
+    {
+      "activity" : "generate2",
+      "start" : 111,
+      "length" : 1127
+    },
+    {
+      "activity" : "generate2",
+      "start" : 127,
+      "length" : 117
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 13
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 162,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-betreuungssituation.json",
+    "size" : 3665,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 99
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 350
+    },
+    {
+      "activity" : "validate",
+      "start" : 63,
+      "length" : 801
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 65
+    },
+    {
+      "activity" : "generate2",
+      "start" : 112,
+      "length" : 944
+    },
+    {
+      "activity" : "generate2",
+      "start" : 127,
+      "length" : 88
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-datenerhebung.json",
+    "size" : 13425,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 7
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 10
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 72
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 701
+    },
+    {
+      "activity" : "validate",
+      "start" : 64,
+      "length" : 1172
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 105
+    },
+    {
+      "activity" : "generate2",
+      "start" : 113,
+      "length" : 991
+    },
+    {
+      "activity" : "generate2",
+      "start" : 127,
+      "length" : 233
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 21
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-erweiterte-herkunft.json",
+    "size" : 3895,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 44
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 27
+    },
+    {
+      "activity" : "validate",
+      "start" : 65,
+      "length" : 137
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 78
+    },
+    {
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 726
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 92
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-mutter.json",
+    "size" : 2667,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 38
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 324
+    },
+    {
+      "activity" : "validate",
+      "start" : 65,
+      "length" : 793
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 73
+    },
+    {
+      "activity" : "generate2",
+      "start" : 115,
+      "length" : 1640
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 110
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-geburtsland-vater.json",
+    "size" : 2661,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 36
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 52,
+      "length" : 344
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 699
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 92
+    },
+    {
+      "activity" : "generate2",
+      "start" : 117,
+      "length" : 804
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 111
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 10
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-haushaltsgroesse.json",
+    "size" : 4201,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 41
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 52,
+      "length" : 639
+    },
+    {
+      "activity" : "validate",
+      "start" : 67,
+      "length" : 1064
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 107
+    },
+    {
+      "activity" : "generate2",
+      "start" : 118,
+      "length" : 857
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 120
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-lebenssituation.json",
+    "size" : 3875,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 53,
+      "length" : 26
+    },
+    {
+      "activity" : "validate",
+      "start" : 68,
+      "length" : 91
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 131
+    },
+    {
+      "activity" : "generate2",
+      "start" : 118,
+      "length" : 793
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 94
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 11
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-monatliches-einkommen.json",
+    "size" : 2759,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 27
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 53,
+      "length" : 400
+    },
+    {
+      "activity" : "validate",
+      "start" : 68,
+      "length" : 1043
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 77
+    },
+    {
+      "activity" : "generate2",
+      "start" : 119,
+      "length" : 514
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 97
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-partnerschaft.json",
+    "size" : 3225,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 26
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 53,
+      "length" : 337
+    },
+    {
+      "activity" : "validate",
+      "start" : 69,
+      "length" : 693
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 77
+    },
+    {
+      "activity" : "generate2",
+      "start" : 120,
+      "length" : 593
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 91
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 9
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-schulabschluss.json",
+    "size" : 3554,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 32
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 54,
+      "length" : 323
+    },
+    {
+      "activity" : "validate",
+      "start" : 70,
+      "length" : 743
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 71
+    },
+    {
+      "activity" : "generate2",
+      "start" : 120,
+      "length" : 563
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 90
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 14
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-schuljahre.json",
+    "size" : 2769,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 28
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 54,
+      "length" : 317
+    },
+    {
+      "activity" : "validate",
+      "start" : 70,
+      "length" : 1022
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 55
+    },
+    {
+      "activity" : "generate2",
+      "start" : 121,
+      "length" : 574
+    },
+    {
+      "activity" : "generate2",
+      "start" : 128,
+      "length" : 90
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 13
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.json",
+    "size" : 7758,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 32
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 54,
+      "length" : 368
+    },
+    {
+      "activity" : "validate",
+      "start" : 72,
+      "length" : 783
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 75
+    },
+    {
+      "activity" : "generate2",
+      "start" : 121,
+      "length" : 1829
+    },
+    {
+      "activity" : "generate2",
+      "start" : 129,
+      "length" : 129
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 20
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.json",
+    "size" : 4030,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 26
+    },
+    {
+      "activity" : "validate",
+      "start" : 72,
+      "length" : 83
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 58
+    },
+    {
+      "activity" : "generate2",
+      "start" : 123,
+      "length" : 648
+    },
+    {
+      "activity" : "generate2",
+      "start" : 129,
+      "length" : 78
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 144,
+      "length" : 11
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 162,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-sdd-vertrauensperson.json",
+    "size" : 3169,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 23
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 344
+    },
+    {
+      "activity" : "validate",
+      "start" : 72,
+      "length" : 708
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 47
+    },
+    {
+      "activity" : "generate2",
+      "start" : 124,
+      "length" : 591
+    },
+    {
+      "activity" : "generate2",
+      "start" : 129,
+      "length" : 73
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 145,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-ausbildung.json",
+    "size" : 892,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 43,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 282
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 1054
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 144
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 145,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-berufliche-stellung-lang.json",
+    "size" : 1221,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 10
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 132
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 131,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 145,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-berufliche-stellung-minimal.json",
+    "size" : 1104,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 13
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 108
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.json",
+    "size" : 1106,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 11
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 96
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 145,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.json",
+    "size" : 1116,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 11
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 91
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-betreuungssituation.json",
+    "size" : 946,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 10
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 90
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 145,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-erhebungsmethode.json",
+    "size" : 928,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 10
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 87
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-merkzeichen.json",
+    "size" : 898,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 9
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 89
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 145,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-monatliches-einkommen.json",
+    "size" : 958,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 10
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 90
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-sdd-schulabschluss.json",
+    "size" : 916,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 11
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 125,
+      "length" : 87
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 145,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "input/resources/Parameters-expansion-manifest.json",
+    "size" : 514,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 103,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 335
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 5070,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 4697,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/search-parameters-and-operations.md",
+    "size" : 1298,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/valuesets.md",
+    "size" : 1973,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/uml-diagrams.md",
+    "size" : 536
+  },
+  {
+    "name" : "/input/pagecontent/datasets-and-descriptions.md",
+    "size" : 11372,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/codesystems.md",
+    "size" : 2271,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 3596,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 8932,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 1651,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/researcher-guidance.md",
+    "size" : 2169
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 4349,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/security-and-privacy.md",
+    "size" : 1761,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/profiles.md",
+    "size" : 3708,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/implementer-guidance.md",
+    "size" : 2103,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/examples.md",
+    "size" : 3181,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 1452,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/ImplementationGuide-mii-ig-soziodemographie.md",
+    "size" : 1302,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/logical-models.md",
+    "size" : 550,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/capability-statements.md",
+    "size" : 763,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/terminology.md",
+    "size" : 2764,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/guidance.md",
+    "size" : 10741,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/sdd-uml.png",
+    "size" : 103992,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/images/sdd-uml-en.png",
+    "size" : 97799
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 126,
+      "length" : 1
+    }]
+  }]
+}
