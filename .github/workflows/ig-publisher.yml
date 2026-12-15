@@ -27,7 +27,7 @@ env:
   # Pinned toolchain, same versions as the Studie module (mii-kds-module-template).
   PUBLISHER_VERSION: "3.0.11"
   PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
-  SUSHI_VERSION: "3.20.1"
+  SUSHI_VERSION: "3.21.1"
   JEKYLL_VERSION: "4.4.1"
 
 jobs:

@@ -17,6 +17,7 @@ beschreibt.
 * MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente `gueltigkeitszeitraum` mit `valuePeriod` statt zwei dateTime-Komponenten; die Codes `gueltig-von` und `gueltig-bis` wurden durch `gueltigkeitszeitraum` ersetzt. Fehlt `end`, ist der Ausweis unbefristet.
 * MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater sind jetzt direkt an ISO 3166-1 alpha-2 gebunden (http://hl7.org/fhir/ValueSet/iso3166-1-2, extensible), wie das Geburtsland im Person-Modul. Fehlende Angaben werden mit `dataAbsentReason` angegeben; Staaten, die nicht mehr bestehen, können mit ISO 3166-3 kodiert werden.
 * SNOMED CT ist jetzt über das neue Expansion-Manifest `input/resources/Parameters-expansion-manifest.json` auf die German Edition 2026-11-15 (`http://snomed.info/sct/11000274103/version/20261115`) festgelegt, wie in Meta 2027.0.0 und den anderen Modulen (MII Terminology Version Policy, Zeile `v2027.*`). Bisher hat das Modul keine SNOMED-CT-Version festgelegt.
+* Abhängigkeit auf Meta (`de.medizininformatikinitiative.kerndatensatz.meta`) von 2027.0.0-ballot auf 2027.0.0 angehoben.
 * CodeSystem Erhebungsmethode: Die Codes `fremdeinschätzung` und `medizinischeeinschätzung` werden jetzt ohne Umlaute als `fremdeinschaetzung` und `medizinischeeinschaetzung` geschrieben; der Code `selbstauskunft` heißt passend zu seinem Anzeigetext jetzt `selbstangabe`. Die Anzeigetexte sind unverändert.
 * `Observation.code` wurde in folgenden Profilen geändert:
   * Schulabschluss: SNOMED CT 276031006 → 105421008 |Educational achievement|
