@@ -37,7 +37,6 @@
     <coding>
       <system value="urn:iso:std:iso:3166"/>
       <code value="TR"/>
-      <display value="Turkey"/>
     </coding>
   </valueCodeableConcept>
 </Observation>

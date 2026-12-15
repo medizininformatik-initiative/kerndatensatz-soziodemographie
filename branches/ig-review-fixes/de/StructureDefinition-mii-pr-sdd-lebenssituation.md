@@ -65,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-l
   "name" : "MII_PR_SDD_Lebenssituation",
   "title" : "MII PR SDD Lebenssituation",
   "status" : "draft",
-  "date" : "2026-12-15T16:35:58+00:00",
+  "date" : "2026-12-15T17:03:35+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -60,8 +60,7 @@ Profil: [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsla
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
-      "code" : "TR",
-      "display" : "Turkey"
+      "code" : "TR"
     }]
   }
 }

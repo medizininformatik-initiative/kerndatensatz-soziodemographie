@@ -1,9 +1,9 @@
 MII_IG_Soziodemographie : Validation Results
 =========================================
 
-err = 1, warn = 112, info = 286, broken links = 0
+err = 0, warn = 112, info = 285, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Tue Dec 15 16:38:18 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
+Generated Tue Dec 15 17:06:22 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie)
  Build Errors : 0 / 2 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-ausbildung : 0 / 4 / 19
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/CodeSystem-mii-cs-sdd-berufliche-stellung-lang : 0 / 4 / 19
@@ -21,8 +21,8 @@ Generated Tue Dec 15 16:38:18 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-berufliche-stellung : 0 / 2 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-beschaeftigungsstatus : 0 / 2 / 4
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-betreuungssituation : 0 / 2 / 3
- /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-datenerhebung : 0 / 4 / 4
- /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-mutter : 1 / 1 / 1
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-datenerhebung : 0 / 4 / 3
+ /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-mutter : 0 / 1 / 1
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-vater : 0 / 1 / 1
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-haushaltsgroesse : 0 / 2 / 2
  /home/runner/work/kerndatensatz-soziodemographie/kerndatensatz-soziodemographie/fsh-generated/resources/Observation-mii-exa-sdd-monatliches-einkommen : 0 / 3 / 3
@@ -322,7 +322,7 @@ WARNING: Resource: The resource CodeSystem/mii-cs-sdd-schwerbehindertenausweis s
 INFORMATION: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2026.0.0. This reference is getting old and the more recent version should be considered
+WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-soziodemographie: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
 INFORMATION: Resource: The resource ImplementationGuide/mii-ig-soziodemographie could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
@@ -354,7 +354,6 @@ WARNING: Observation/mii-exa-sdd-betreuungssituation: Observation: Best Practice
 
 
 == fsh-generated/resources/Observation-mii-exa-sdd-datenerhebung.json ==
-INFORMATION: Observation/mii-exa-sdd-datenerhebung: Observation.hasMember[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Observation/mii-exa-sdd-datenerhebung: Observation.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: Observation/mii-exa-sdd-datenerhebung: Observation.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: Observation/mii-exa-sdd-datenerhebung: Observation.identifier[0].system: No definition could be found for URL value 'https://krankenhaus-example.de/sid/sdd-erhebung'
@@ -363,7 +362,6 @@ WARNING: Observation/mii-exa-sdd-datenerhebung: Observation.code: The LOINC code
 
 
 == fsh-generated/resources/Observation-mii-exa-sdd-geburtsland-mutter.json ==
-ERROR: Observation/mii-exa-sdd-geburtsland-mutter: Observation.value.ofType(CodeableConcept).coding[0].display: Wrong Display Name 'Turkey' for urn:iso:std:iso:3166#TR. Valid display is 'Türkiye' (for the language(s) 'en')
 WARNING: Observation/mii-exa-sdd-geburtsland-mutter: Observation: Best Practice Recommendation: In general, all observations should have a performer
 
 
