@@ -1,7 +1,7 @@
 CodeSystem: MII_CS_Merkzeichen
 Id: mii-cs-sdd-merkzeichen
-Title: "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)" // ToDo check if values are correct
-Description: "Code System für Merkzeichen (SGB IX / SchwbAwV)"
+Title: "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)"
+Description: "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV."
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen"
 * ^status = #draft
@@ -37,3 +37,9 @@ Description: "Code System für Merkzeichen (SGB IX / SchwbAwV)"
 * #1Kl "1. Kl. – 1. Klasse (Bahn)"
 * #1Kl ^designation[+].language = #en
 * #1Kl ^designation[=].value = "1. Kl. – first class (rail)"
+* #VB "VB – Versorgungsberechtigt"
+* #VB ^designation[+].language = #en
+* #VB ^designation[=].value = "VB – entitled to benefits under the social compensation law"
+* #EB "EB – Entschädigungsberechtigt"
+* #EB ^designation[+].language = #en
+* #EB ^designation[=].value = "EB – entitled to compensation under the Federal Compensation Act (BEG)"
