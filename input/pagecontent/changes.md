@@ -33,6 +33,7 @@ Changes based on the ballot comments on version 2027.0.0-ballot. The structure o
 * All CodeSystems of the module are declared as German (`language = de`) and have English designations for every code.
 * Title of the logical model: MII LM Soziodemographische Daten.
 * Logical model: `lebenssituation.haushaltsgroesse` now has the data type Quantity instead of CodeableConcept, matching the profile MII PR SDD Haushaltsgroesse.
+* Logical model: `soziooekonomischeFaktoren.schulbildung` now has two sub-elements, `schulabschluss` (CodeableConcept, long version) and `schuljahre` (Quantity, minimal version), so that both versions can be given independently of each other, as in the profiles.
 
 ##### Added
 

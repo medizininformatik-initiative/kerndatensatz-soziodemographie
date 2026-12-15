@@ -92,8 +92,8 @@ The [Data Collection](StructureDefinition-mii-pr-sdd-datenerhebung.html) groups 
 | Living Situation | `lebenssituation.haushaltsgroesse` | Household size | [MII PR SDD Haushaltsgroesse](StructureDefinition-mii-pr-sdd-haushaltsgroesse.html) | `haushaltsgroesse` |
 | Living Situation | `lebenssituation.betreuungssituation` | Care/support situation | [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.html) | `betreuungssituation` |
 | Living Situation | `lebenssituation.schwerbehindertenausweis` | Severe disability pass | [MII PR SDD Schwerbehindertenausweis](StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html) | `schwerbehindertenausweis` |
-| Socioeconomic Factors | `soziooekonomischeFaktoren.schulbildung` | Education (long version) | [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.html) | `schulabschluss` |
-| Socioeconomic Factors | `soziooekonomischeFaktoren.schulbildung` | Education (minimal version) | [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.html) | `schuljahre` |
+| Socioeconomic Factors | `soziooekonomischeFaktoren.schulbildung.schulabschluss` | Education (long version) | [MII PR SDD Schulabschluss](StructureDefinition-mii-pr-sdd-schulabschluss.html) | `schulabschluss` |
+| Socioeconomic Factors | `soziooekonomischeFaktoren.schulbildung.schuljahre` | Education (minimal version) | [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.html) | `schuljahre` |
 | Socioeconomic Factors | `soziooekonomischeFaktoren.ausbildung` | Vocational qualification | [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.html) | `ausbildung` |
 | Socioeconomic Factors | `soziooekonomischeFaktoren.beschaeftigungsstatus` | Employment status | [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html) | `beschaeftigungsstatus` |
 | Socioeconomic Factors | `soziooekonomischeFaktoren.beruflicheStellung` | Occupational position | [MII PR SDD Berufliche Stellung](StructureDefinition-mii-pr-sdd-berufliche-stellung.html) | `beruflichestellung` |

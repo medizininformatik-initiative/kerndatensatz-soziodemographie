@@ -34,6 +34,7 @@ beschreibt.
 * Alle CodeSystems des Moduls sind als deutschsprachig ausgewiesen (`language = de`) und haben für jeden Code eine englische Designation.
 * Titel des logischen Modells: MII LM Soziodemographische Daten.
 * Logisches Modell: `lebenssituation.haushaltsgroesse` hat jetzt den Datentyp Quantity statt CodeableConcept, passend zum Profil MII PR SDD Haushaltsgroesse.
+* Logisches Modell: `soziooekonomischeFaktoren.schulbildung` hat jetzt zwei Unterelemente, `schulabschluss` (CodeableConcept, Langversion) und `schuljahre` (Quantity, Minimalversion), sodass beide Versionen wie in den Profilen unabhängig voneinander angegeben werden können.
 
 ##### Hinzugefügt
 
