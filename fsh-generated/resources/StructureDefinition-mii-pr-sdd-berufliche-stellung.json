@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-sdd-berufliche-stellung",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_SDD_Berufliche_Stellung",
   "title": "MII PR SDD Berufliche Stellung",
   "status": "draft",
