@@ -12,7 +12,7 @@
     </valueReference>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ImplementationGuide/mii-ig-soziodemographie"/>
-  <version value="2027.0.0-ballot"/>
+  <version value="2027.0.0"/>
   <name value="MII_IG_Soziodemographie"/>
   <title value="MII Implementation Guide Soziodemographische Daten">
     <extension url="http://hl7.org/fhir/StructureDefinition/translation">
@@ -24,8 +24,8 @@
       </extension>
     </extension>
   </title>
-  <status value="draft"/>
-  <date value="2026-09-14"/>
+  <status value="active"/>
+  <date value="2026-12-16"/>
   <publisher value="NUM-DIZ">
     <extension url="http://hl7.org/fhir/StructureDefinition/translation">
       <extension url="lang">
@@ -77,7 +77,7 @@
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_base">
     <uri value="https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.base"/>
-    <version value="2027.0.0-ballot"/>
+    <version value="2027.0.0"/>
   </dependsOn>
   <definition>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
@@ -101,7 +101,7 @@
         <valueCode value="releaselabel"/>
       </extension>
       <extension url="value">
-        <valueString value="ci-build"/>
+        <valueString value="Release"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">

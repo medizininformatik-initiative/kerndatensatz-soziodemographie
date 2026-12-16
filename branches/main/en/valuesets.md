@@ -1,4 +1,4 @@
-# Value Sets - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# Value Sets - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Value Sets
 

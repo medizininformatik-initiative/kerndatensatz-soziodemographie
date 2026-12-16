@@ -1,4 +1,4 @@
-# MII PR SDD Lebenssituation - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII PR SDD Lebenssituation - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Resource Profile: MII PR SDD Lebenssituation ( Abstract ) 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-lebens
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-lebenssituation",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-lebenssituation",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Lebenssituation",
   "title" : "MII PR SDD Lebenssituation",
   "status" : "draft",
-  "date" : "2026-12-15T18:33:12+00:00",
+  "date" : "2026-12-16T15:39:46+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

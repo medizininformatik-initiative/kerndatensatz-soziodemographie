@@ -1,4 +1,4 @@
-# Logisches Modell - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# Logisches Modell - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Logisches Modell
 

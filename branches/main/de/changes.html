@@ -3,7 +3,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
-    <title>Änderungshistorie - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot</title>
+    <title>Änderungshistorie - MII Implementation Guide Soziodemographische Daten v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -140,7 +140,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Soziodemographische Daten</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -279,7 +279,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!-- ReleaseHeader --><p id="publish-box">MII Implementation Guide Soziodemographische Daten - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/history.html">Directory of published versions</a></p><!-- EndReleaseHeader -->
+  <!-- ReleaseHeader --><p id="publish-box">MII Implementation Guide Soziodemographische Daten - Local Development build (v2027.0.0) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/history.html">Directory of published versions</a></p><!-- EndReleaseHeader -->
   <h2>Änderungshistorie</h2>
   
 
@@ -305,7 +305,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#unveröffentlicht" id="markdown-toc-unveröffentlicht">Unveröffentlicht</a></li>
+  <li><a href="#version-202700" id="markdown-toc-version-202700">Version 2027.0.0</a></li>
   <li><a href="#version-202700-ballot" id="markdown-toc-version-202700-ballot">Version 2027.0.0-ballot</a></li>
   <li><a href="#version-202700-ballotrc1" id="markdown-toc-version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</a></li>
 </ul>
@@ -319,7 +319,9 @@ beschreibt.</p>
 
 <hr/>
 
-<h3 id="unveröffentlicht">Unveröffentlicht</h3>
+<h3 id="version-202700">Version 2027.0.0</h3>
+
+<p><strong>Datum:</strong> 16.12.2026</p>
 
 <p>Änderungen aufgrund der Ballot-Kommentare zur Version 2027.0.0-ballot. Die Struktur des Informationsmodells (logisches Modell) ist unverändert.</p>
 
@@ -331,7 +333,7 @@ beschreibt.</p>
   <li>MII PR SDD Schwerbehindertenausweis: Der Gültigkeitszeitraum ist jetzt eine Komponente <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> mit <code class="language-plaintext highlighter-rouge">valuePeriod</code> statt zwei dateTime-Komponenten; die Codes <code class="language-plaintext highlighter-rouge">gueltig-von</code> und <code class="language-plaintext highlighter-rouge">gueltig-bis</code> wurden durch <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraum</code> ersetzt. Fehlt <code class="language-plaintext highlighter-rouge">end</code>, ist der Ausweis unbefristet.</li>
   <li>MII PR SDD Geburtsland Mutter und MII PR SDD Geburtsland Vater sind jetzt direkt an ISO 3166-1 alpha-2 gebunden (http://hl7.org/fhir/ValueSet/iso3166-1-2, extensible), wie das Geburtsland im Person-Modul. Fehlende Angaben werden mit <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> angegeben; Staaten, die nicht mehr bestehen, können mit ISO 3166-3 kodiert werden.</li>
   <li>SNOMED CT ist jetzt über das neue Expansion-Manifest <code class="language-plaintext highlighter-rouge">input/resources/Parameters-expansion-manifest.json</code> auf die German Edition 2026-11-15 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>) festgelegt, wie in Meta 2027.0.0 und den anderen Modulen (MII Terminology Version Policy, Zeile <code class="language-plaintext highlighter-rouge">v2027.*</code>). Bisher hat das Modul keine SNOMED-CT-Version festgelegt.</li>
-  <li>Abhängigkeit auf Meta (<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code>) von 2027.0.0-ballot auf 2027.0.0 angehoben.</li>
+  <li>Abhängigkeiten auf Meta (<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code>) und Basis (<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.base</code>) von 2027.0.0-ballot auf 2027.0.0 angehoben.</li>
   <li>CodeSystem Erhebungsmethode: Die Codes <code class="language-plaintext highlighter-rouge">fremdeinschätzung</code> und <code class="language-plaintext highlighter-rouge">medizinischeeinschätzung</code> werden jetzt ohne Umlaute als <code class="language-plaintext highlighter-rouge">fremdeinschaetzung</code> und <code class="language-plaintext highlighter-rouge">medizinischeeinschaetzung</code> geschrieben; der Code <code class="language-plaintext highlighter-rouge">selbstauskunft</code> heißt passend zu seinem Anzeigetext jetzt <code class="language-plaintext highlighter-rouge">selbstangabe</code>. Die Anzeigetexte sind unverändert.</li>
   <li><code class="language-plaintext highlighter-rouge">Observation.code</code> wurde in folgenden Profilen geändert:
     <ul>
@@ -487,10 +489,10 @@ beschreibt.</p>
 
 
           IG &copy; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-15 18:33:00 +0000">
-    2026-12-15
+  <span title="2026-12-16 15:39:00 +0000">
+    2026-12-16
   </span>
 
           <br/>

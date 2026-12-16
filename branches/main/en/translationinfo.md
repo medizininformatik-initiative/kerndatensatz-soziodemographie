@@ -1,4 +1,4 @@
-# Translation Information - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# Translation Information - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Translation Information
 

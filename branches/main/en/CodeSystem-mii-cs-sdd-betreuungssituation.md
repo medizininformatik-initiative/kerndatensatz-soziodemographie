@@ -1,4 +1,4 @@
-# MII CS SDD Betreuungssituation - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII CS SDD Betreuungssituation - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## CodeSystem: MII CS SDD Betreuungssituation 
 
@@ -23,12 +23,12 @@ This Code system is referenced in the definition of the following value sets:
   },
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_SDD_Betreuungssituation",
   "title" : "MII CS SDD Betreuungssituation",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T18:33:12+00:00",
+  "date" : "2026-12-16T15:39:46+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

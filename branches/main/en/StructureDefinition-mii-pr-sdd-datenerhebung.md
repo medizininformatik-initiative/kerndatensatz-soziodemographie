@@ -1,4 +1,4 @@
-# MII PR SDD Datenerhebung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII PR SDD Datenerhebung - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Resource Profile: MII PR SDD Datenerhebung 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-datenerhebung",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Datenerhebung",
   "title" : "MII PR SDD Datenerhebung",
   "status" : "draft",
-  "date" : "2026-12-15T18:33:12+00:00",
+  "date" : "2026-12-16T15:39:46+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

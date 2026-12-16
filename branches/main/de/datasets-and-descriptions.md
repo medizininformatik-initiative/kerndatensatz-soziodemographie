@@ -1,4 +1,4 @@
-# Datensätze und Beschreibungen - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# Datensätze und Beschreibungen - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Datensätze und Beschreibungen
 

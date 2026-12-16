@@ -1,4 +1,4 @@
-# MII Param SDD Expansion Manifest - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII Param SDD Expansion Manifest - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Parameters: MII Param SDD Expansion Manifest
 

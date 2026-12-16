@@ -1,4 +1,4 @@
-# MII EXA SDD Beschaeftigungsstatus - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII EXA SDD Beschaeftigungsstatus - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Example Observation: MII EXA SDD Beschaeftigungsstatus
 

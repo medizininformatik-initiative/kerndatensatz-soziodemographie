@@ -1,4 +1,4 @@
-# MII EXA SDD Monatliches Einkommen - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII EXA SDD Monatliches Einkommen - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Beispiel Observation: MII EXA SDD Monatliches Einkommen
 

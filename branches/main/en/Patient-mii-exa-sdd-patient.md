@@ -1,4 +1,4 @@
-# MII EXA SDD Patient - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII EXA SDD Patient - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Example Patient: MII EXA SDD Patient
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Person Patient](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-person-patient.html)
+Profile: [MII PR Person Patient](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-person-patient.html)
 
 Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number: 42 (use: official))
 

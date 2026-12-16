@@ -1,4 +1,4 @@
-# MII PR SDD Berufliche Stellung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII PR SDD Berufliche Stellung - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Resource Profile: MII PR SDD Berufliche Stellung 
 
@@ -26,11 +26,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-berufl
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-berufliche-stellung",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Berufliche_Stellung",
   "title" : "MII PR SDD Berufliche Stellung",
   "status" : "draft",
-  "date" : "2026-12-15T18:33:12+00:00",
+  "date" : "2026-12-16T15:39:46+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# MII EXA SDD Berufliche Stellung - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII EXA SDD Berufliche Stellung - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Beispiel Observation: MII EXA SDD Berufliche Stellung
 

@@ -1,4 +1,4 @@
-# Home - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# Home - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Home
 
@@ -9,7 +9,7 @@ This specification defines FHIR profiles for recording sociodemographic characte
 | | |
 | :--- | :--- |
 | Datum | 14.09.2026 |
-| Version | 2027.0.0-ballot |
+| Version | 2027.0.0 |
 | Status | active |
 | Realm | EN |
 

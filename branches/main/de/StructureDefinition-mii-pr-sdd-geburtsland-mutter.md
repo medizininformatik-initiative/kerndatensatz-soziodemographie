@@ -1,4 +1,4 @@
-# MII PR SDD Geburtsland Mutter - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII PR SDD Geburtsland Mutter - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Ressourcenprofil: MII PR SDD Geburtsland Mutter 
 
@@ -70,11 +70,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-g
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-geburtsland-mutter",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Geburtsland_Mutter",
   "title" : "MII PR SDD Geburtsland Mutter",
   "status" : "draft",
-  "date" : "2026-12-15T18:33:12+00:00",
+  "date" : "2026-12-16T15:39:46+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

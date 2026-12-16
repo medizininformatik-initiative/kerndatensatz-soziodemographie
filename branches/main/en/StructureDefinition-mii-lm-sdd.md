@@ -1,4 +1,4 @@
-# MII LM Soziodemographische Daten - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# MII LM Soziodemographische Daten - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Logical Model: MII LM Soziodemographische Daten 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-sdd.csv), 
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-sdd",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-lm-sdd",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_LM_SDD",
   "title" : "MII LM Soziodemographische Daten",
-  "status" : "draft",
-  "date" : "2026-12-15T18:33:12+00:00",
+  "status" : "active",
+  "date" : "2026-12-16T15:39:46+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# Profiles - MII Implementation Guide Soziodemographische Daten v2027.0.0-ballot
+# Profiles - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Profiles
 
