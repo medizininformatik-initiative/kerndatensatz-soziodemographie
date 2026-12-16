@@ -5,7 +5,7 @@ Diese Spezifikation definiert FHIR-Profile zur Erfassung soziodemographischer Me
 | Veröffentlichung   |   |
 |---------|---|
 | Datum   | 14.09.2026 |
-| Version | 2027.0.0-ballot        |
+| Version | 2027.0.0               |
 | Status  | active       |
 | Realm   | DE          | 
 
