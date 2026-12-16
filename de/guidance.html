@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Guidance - MII Implementation Guide Soziodemographie v2027.0.0-ballot</title>
+    <title>Anleitung - MII Implementation Guide Soziodemographische Daten v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2"}
     h3,h4,h5,h6{--heading-prefix:"2.0"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
-          <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Soziodemographie</span>
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Soziodemographische Daten</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -207,8 +210,10 @@
       <li><a href="artifacts.html">Artefakt-Übersicht</a></li>
       <li><a href="profiles.html">Profile</a></li>
       <li><a href="terminology.html">Terminologie</a></li>
+      <li><a href="codesystems.html">CodeSystems</a></li>
+      <li><a href="valuesets.html">ValueSets</a></li>
       <li><a href="capability-statements.html">CapabilityStatements</a></li>
-      <li><a href="logical-models.html">Logische Modelle</a></li>
+      <li><a href="logical-models.html">Logisches Modell</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -220,6 +225,7 @@
     <a data-toggle="dropdown" href="version-history.html" class="dropdown-toggle">Metadaten<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="version-history.html">Versionierung</a></li>
+      <li><a href="translationinfo.html">Hinweise zur Übersetzung</a></li>
     </ul>
   </li>
 </ul>
@@ -230,18 +236,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/guidance.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/guidance.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -252,10 +260,10 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Guidance</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Anleitung</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -275,11 +283,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Soziodemographie (v2027.0.0-ballot: 2027 Ballot 1) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
-  <h2>Guidance</h2>
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Soziodemographie (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Anleitung</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -291,32 +307,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div class="markdown-toc">
-<ul id="markdown-toc">
-  <li><a href="#allgemeine-umsetzungshinweise" id="markdown-toc-allgemeine-umsetzungshinweise">Allgemeine Umsetzungshinweise</a></li>
-  <li><a href="#zielgruppenspezifische-hinweise" id="markdown-toc-zielgruppenspezifische-hinweise">Zielgruppenspezifische Hinweise</a></li>
-  <li><a href="#beschreibung-des-moduls-soziodemographie" id="markdown-toc-beschreibung-des-moduls-soziodemographie">Beschreibung des Moduls Soziodemographie</a></li>
-</ul>
-
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>Dieser Abschnitt bietet Hinweise für verschiedene Zielgruppen, die den Implementierungsleitfaden MII Kerndatensatz Soziodemographie einsetzen und nutzen.</p>
-<h3 id="allgemeine-umsetzungshinweise">Allgemeine Umsetzungshinweise</h3>
+<p>Dieser Abschnitt bietet Hinweise für verschiedene Zielgruppen, die den Implementierungsleitfaden des MII-Kerndatensatz-Moduls Soziodemographische Daten einsetzen und nutzen.</p>
+
+<h3 id="umsetzungshinweise-und-beschreibung-des-moduls-soziodemographische-daten">Umsetzungshinweise und Beschreibung des Moduls Soziodemographische Daten</h3>
+
+<h4 id="allgemeine-umsetzungshinweise">Allgemeine Umsetzungshinweise</h4>
 
 <ul>
-  <li><strong><a href="datasets-and-descriptions.html">Datensätze und Beschreibungen</a></strong> - Ddie Datenelemente des Moduls, beschrieben als logische Modelle.</li>
-  <li><strong><a href="uml-diagrams.html">UML-Diagramme</a></strong> - isuelle Darstellung der Datenmodelle und ihrer Beziehungen.</li>
+  <li><strong><a href="datasets-and-descriptions.html">Datensätze und Beschreibungen</a></strong> - Die Datenelemente des Moduls, beschrieben als logisches Modell.</li>
+  <li><strong><a href="uml-diagrams.html">UML-Diagramme</a></strong> - Visuelle Darstellung der Datenmodelle und ihrer Beziehungen.</li>
+  <li><strong><a href="researcher-guidance.html">Hinweise für Forschende</a></strong> -  Für Forschende, die Moduldaten nutzen.</li>
+  <li><strong><a href="implementer-guidance.html">Hinweise für Implementierende</a></strong> - Technische Hinweise für DIZ-Implementierende.</li>
 </ul>
 
-<h3 id="zielgruppenspezifische-hinweise">Zielgruppenspezifische Hinweise</h3>
-
-<ul>
-  <li><strong><a href="researcher-guidance.html">Hinweise für Forschende</a></strong> -  für Forschende, die Moduldaten nutzen.</li>
-  <li><strong><a href="implementer-guidance.html">Hinweise für Implementierende</a></strong> - technische Hinweise für DIZ-Implementierende.</li>
-</ul>
-
-<h3 id="beschreibung-des-moduls-soziodemographie">Beschreibung des Moduls Soziodemographie</h3>
-
-<h4 id="zweck-und-zielsetzung">Zweck und Zielsetzung</h4>
+<h4 id="zweck-und-zielsetzung-des-moduls">Zweck und Zielsetzung des Moduls</h4>
 
 <p>Das Modul Soziodemographische Daten dient der standardisierten Erfassung von Informationen zum demographischen, sozialen und ökonomischen Hintergrund von Patientinnen und Patienten. Es schafft damit eine einheitliche Grundlage für die Dokumentation dieser Merkmale in der Versorgung.</p>
 
@@ -401,6 +408,119 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Für ausgewählte Merkmale, insbesondere Bildung, Ausbildung, Beschäftigungsstatus und berufliche Stellung, stehen eine ausführlichere Langversion und eine vereinfachte Minimalversion zur Verfügung. Dadurch kann die Datentiefe an den jeweiligen Versorgungskontext, die verfügbare Zeit und den konkreten Dokumentationszweck angepasst werden.</p>
 
+<h4 id="zuordnung-des-logischen-modells-zu-den-profilen">Zuordnung des logischen Modells zu den Profilen</h4>
+
+<p>Die <a href="StructureDefinition-mii-pr-sdd-datenerhebung.html">Datenerhebung</a> fasst die einzelnen Beobachtungen über <code class="language-plaintext highlighter-rouge">Observation.hasMember</code> zusammen. Die folgende Tabelle zeigt, zu welcher Sektion des <a href="logical-models.html">logischen Modells</a> eine Beobachtung gehört, welches Profil sie umsetzt und über welchen <code class="language-plaintext highlighter-rouge">hasMember</code>-Slice sie referenziert wird.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sektion</th>
+      <th>Element im logischen Modell</th>
+      <th>Merkmal</th>
+      <th>Profil</th>
+      <th><code class="language-plaintext highlighter-rouge">hasMember</code>-Slice</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Erweiterte Herkunft</td>
+      <td><code class="language-plaintext highlighter-rouge">erweiterteHerkunft.geburtslandMutter</code></td>
+      <td>Geburtsland der Mutter</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-geburtsland-mutter.html">MII PR SDD Geburtsland Mutter</a></td>
+      <td><code class="language-plaintext highlighter-rouge">geburtslandMutter</code></td>
+    </tr>
+    <tr>
+      <td>Erweiterte Herkunft</td>
+      <td><code class="language-plaintext highlighter-rouge">erweiterteHerkunft.geburtslandVater</code></td>
+      <td>Geburtsland des Vaters</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-geburtsland-vater.html">MII PR SDD Geburtsland Vater</a></td>
+      <td><code class="language-plaintext highlighter-rouge">geburtslandVater</code></td>
+    </tr>
+    <tr>
+      <td>Lebenssituation</td>
+      <td><code class="language-plaintext highlighter-rouge">lebenssituation.partnerschaft</code></td>
+      <td>Partnerschaft</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-partnerschaft.html">MII PR SDD Partnerschaft</a></td>
+      <td><code class="language-plaintext highlighter-rouge">partnerschaft</code></td>
+    </tr>
+    <tr>
+      <td>Lebenssituation</td>
+      <td><code class="language-plaintext highlighter-rouge">lebenssituation.vertrauensperson</code></td>
+      <td>Vertrauensperson</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-vertrauensperson.html">MII PR SDD Vertrauensperson</a></td>
+      <td><code class="language-plaintext highlighter-rouge">vertrauensperson</code></td>
+    </tr>
+    <tr>
+      <td>Lebenssituation</td>
+      <td><code class="language-plaintext highlighter-rouge">lebenssituation.haushaltsgroesse</code></td>
+      <td>Haushaltsgröße</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-haushaltsgroesse.html">MII PR SDD Haushaltsgroesse</a></td>
+      <td><code class="language-plaintext highlighter-rouge">haushaltsgroesse</code></td>
+    </tr>
+    <tr>
+      <td>Lebenssituation</td>
+      <td><code class="language-plaintext highlighter-rouge">lebenssituation.betreuungssituation</code></td>
+      <td>Betreuungssituation</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-betreuungssituation.html">MII PR SDD Betreuungssituation</a></td>
+      <td><code class="language-plaintext highlighter-rouge">betreuungssituation</code></td>
+    </tr>
+    <tr>
+      <td>Lebenssituation</td>
+      <td><code class="language-plaintext highlighter-rouge">lebenssituation.schwerbehindertenausweis</code></td>
+      <td>Schwerbehindertenausweis</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.html">MII PR SDD Schwerbehindertenausweis</a></td>
+      <td><code class="language-plaintext highlighter-rouge">schwerbehindertenausweis</code></td>
+    </tr>
+    <tr>
+      <td>Sozioökonomische Faktoren</td>
+      <td><code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.schulbildung.schulabschluss</code></td>
+      <td>Schulbildung (Langversion)</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-schulabschluss.html">MII PR SDD Schulabschluss</a></td>
+      <td><code class="language-plaintext highlighter-rouge">schulabschluss</code></td>
+    </tr>
+    <tr>
+      <td>Sozioökonomische Faktoren</td>
+      <td><code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.schulbildung.schuljahre</code></td>
+      <td>Schulbildung (Minimalversion)</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-schuljahre.html">MII PR SDD Schuljahre</a></td>
+      <td><code class="language-plaintext highlighter-rouge">schuljahre</code></td>
+    </tr>
+    <tr>
+      <td>Sozioökonomische Faktoren</td>
+      <td><code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.ausbildung</code></td>
+      <td>Ausbildung</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-ausbildung.html">MII PR SDD Ausbildung</a></td>
+      <td><code class="language-plaintext highlighter-rouge">ausbildung</code></td>
+    </tr>
+    <tr>
+      <td>Sozioökonomische Faktoren</td>
+      <td><code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.beschaeftigungsstatus</code></td>
+      <td>Beschäftigungsstatus</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.html">MII PR SDD Beschäftigungsstatus</a></td>
+      <td><code class="language-plaintext highlighter-rouge">beschaeftigungsstatus</code></td>
+    </tr>
+    <tr>
+      <td>Sozioökonomische Faktoren</td>
+      <td><code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.beruflicheStellung</code></td>
+      <td>Berufliche Stellung</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-berufliche-stellung.html">MII PR SDD Berufliche Stellung</a></td>
+      <td><code class="language-plaintext highlighter-rouge">beruflichestellung</code></td>
+    </tr>
+    <tr>
+      <td>Sozioökonomische Faktoren</td>
+      <td><code class="language-plaintext highlighter-rouge">soziooekonomischeFaktoren.einkommen</code></td>
+      <td>Einkommen</td>
+      <td><a href="StructureDefinition-mii-pr-sdd-monatliches-einkommen.html">MII PR SDD Monatliches Einkommen</a></td>
+      <td><code class="language-plaintext highlighter-rouge">einkommen</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Die Elemente <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraumVon</code> und <code class="language-plaintext highlighter-rouge">gueltigkeitszeitraumBis</code> des logischen Modells (Gültigkeitszeitraum des Schwerbehindertenausweises) werden gemeinsam auf eine Component mit <code class="language-plaintext highlighter-rouge">valuePeriod.start</code> und <code class="language-plaintext highlighter-rouge">valuePeriod.end</code> abgebildet. Ein unbefristeter Ausweis hat einen <code class="language-plaintext highlighter-rouge">start</code>, aber kein <code class="language-plaintext highlighter-rouge">end</code>; gemäß der FHIR-Definition von Period bedeutet ein fehlendes <code class="language-plaintext highlighter-rouge">end</code>, dass der Zeitraum andauert. Gibt es ein Enddatum, das aber nicht bekannt ist, trägt <code class="language-plaintext highlighter-rouge">end</code> die Extension <code class="language-plaintext highlighter-rouge">data-absent-reason</code> mit dem Code <code class="language-plaintext highlighter-rouge">unknown</code>, damit es nicht als unbefristet gelesen wird.</p>
+
+<p>Die Sektionen <em>Person</em> (Postleitzahl, Erstsprache, Geburtsland, Staatsangehörigkeit) und <em>Intensivmedizin</em> (Größe, Gewicht) des logischen Modells werden nicht durch Profile dieses Moduls abgebildet und daher nicht über <code class="language-plaintext highlighter-rouge">hasMember</code> referenziert. Sie werden durch das KDS-Modul Person bzw. das KDS-Modul Intensivmedizin abgedeckt (siehe <a href="implementer-guidance.html">Anleitung für Implementierende</a>).</p>
+
 <hr />
 <p>Für die KDS-weiten Konformitätsanforderungen siehe die
 <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Konformitätsregeln des Meta-Moduls</a>;
@@ -420,9 +540,11 @@ für die technischen Artefakte siehe <a href="profiles.html">Profile</a>.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -430,8 +552,12 @@ für die technischen Artefakte siehe <a href="profiles.html">Profile</a>.</p>
 
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 21:51+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-16 16:15:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -441,9 +567,8 @@ für die technischen Artefakte siehe <a href="profiles.html">Profile</a>.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -454,10 +579,25 @@ für die technischen Artefakte siehe <a href="profiles.html">Profile</a>.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

@@ -1,14 +1,6 @@
-# Home - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ImplementationGuide/mii-ig-soziodemographie | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_IG_Soziodemographie |
 
 ### Introduction
 
@@ -17,18 +9,18 @@ This specification defines FHIR profiles for recording sociodemographic characte
 | | |
 | :--- | :--- |
 | Datum | 14.09.2026 |
-| Version | 2027.0.0-ballot |
+| Version | 2027.0.0 |
 | Status | active |
 | Realm | EN |
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.
- → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
+ → see [Profiles](profiles.md) and [Logical Model](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using KDS data for medical research.
  → see [Guidance for Researchers](researcher-guidance.md).
@@ -66,8 +58,8 @@ Questions about this publication can be asked on [chat.fhir.org](https://chat.fh
 * Daniela Piontek, UKDD
 * Jochen Schmitt, UKDD
 * Margaux Gatrio , Berlin Institute of Health at Charité (BIH)
-* Matthias Rose, Charité - Universitätsmedizin Berlin
-* Rebecca Mukowski-Kickhöfel, Charité - Universitätsmedizin Berlin
+* Matthias Rose, Charité – Universitätsmedizin Berlin
+* Rebecca Mukowski-Kickhöfel, Charité – Universitätsmedizin Berlin
 * Richard Karsch, Zentralinstitut für Seelische Gesundheit
 * Wolfgang Hoffmann, Universitätsmedizin Greifswald
 

@@ -5,11 +5,22 @@
     <link>https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie</link>
     <atom:link href="https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/package-feed.xml" rel="self" type="application/rss+xml"/>
     <generator>Medical Informatics Initiative (MII)</generator>
-    <lastBuildDate>Mon, 14 Sep 2026 09:48:45 +0000</lastBuildDate>
-    <pubDate>Mon, 14 Sep 2026 09:48:45 +0000</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:12:55 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 16:12:55 +0000</pubDate>
     <language>en</language>
     <ttl>600</ttl>
   
+    <item>
+      <title>de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0</title>
+      <description>Release 2027 of the MII Core Dataset module Sociodemographic Data.</description>
+      <link>https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/2027.0.0/package.tgz</link>
+      <guid isPermaLink="true">https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/2027.0.0/package.tgz</guid>
+      <dc:creator>Medical Informatics Initiative (MII)</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Wed, 16 Dec 2026 16:12:55 +0000</pubDate>
+      <fhir:details>Publication run at 16/12/2026 by runner using Version 3.0.11 (Git# faaea65c941a). Built 2026-12-09T22:18:56.871Z (6 days old) source id Unknown (todo)</fhir:details>
+    </item>
     <item>
       <title>de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot</title>
       <description>Ballot release of the MII Core Dataset module Sociodemographic Data.</description>

@@ -1,18 +1,6 @@
-# MII VS SDD Beschaeftigungsstatus (Langversion) - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS SDD Beschaeftigungsstatus (Langversion)**
+# MII VS SDD Beschaeftigungsstatus (Langversion) - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## ValueSet: MII VS SDD Beschaeftigungsstatus (Langversion) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-beschaeftigungsstatus-lang | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_VS_SDD_Beschaeftigungsstatus_Lang |
-
- 
-Value Set für Beschäftigungsstatus (Langversion) 
 
  **References** 
 
@@ -40,13 +28,26 @@ Value Set für Beschäftigungsstatus (Langversion)
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-beschaeftigungsstatus-lang",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_SDD_Beschaeftigungsstatus_Lang",
   "title" : "MII VS SDD Beschaeftigungsstatus (Langversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:51:48+00:00",
+  "date" : "2026-12-16T16:15:40+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -54,7 +55,7 @@ Value Set für Beschäftigungsstatus (Langversion)
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Value Set für Beschäftigungsstatus (Langversion)",
+  "description" : "Value Set für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

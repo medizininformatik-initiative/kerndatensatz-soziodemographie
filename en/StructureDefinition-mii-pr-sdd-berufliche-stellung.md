@@ -1,18 +1,6 @@
-# MII PR SDD Berufliche Stellung - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR SDD Berufliche Stellung**
+# MII PR SDD Berufliche Stellung - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Resource Profile: MII PR SDD Berufliche Stellung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_PR_SDD_Berufliche_Stellung |
-
- 
-Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit 
 
 **Usages:**
 
@@ -23,7 +11,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -38,12 +26,25 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-berufl
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-berufliche-stellung",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Berufliche_Stellung",
   "title" : "MII PR SDD Berufliche Stellung",
   "status" : "draft",
-  "date" : "2026-09-14T21:51:48+00:00",
+  "date" : "2026-12-16T16:15:40+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -51,7 +52,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-berufl
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit",
+  "description" : "Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit. Die Angabe kann in einer Langversion (Antwortkategorien der Demographischen Standards 2024) oder einer Minimalversion (Antwortkategorien der AG KDS-Modul Soziodemographische Daten) erfasst werden. Beide Versionen haben ein eigenes CodeSystem, damit am System der Codierung erkennbar ist, welche Version verwendet wurde; pro Beobachtung wird genau eine Codierung angegeben.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -98,7 +99,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-berufl
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -111,14 +119,13 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-berufl
       "min" : 1,
       "patternCoding" : {
         "system" : "http://loinc.org",
-        "code" : "67875-5"
+        "code" : "85104-8"
       },
       "mustSupport" : true
     },
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "min" : 1,
       "type" : [{
         "code" : "CodeableConcept"
       }],
@@ -142,6 +149,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-berufl
       "id" : "Observation.value[x].coding:lang",
       "path" : "Observation.value[x].coding",
       "sliceName" : "lang",
+      "short" : "Langversion (Demographische Standards 2024)",
       "min" : 0,
       "max" : "1",
       "mustSupport" : true,
@@ -161,6 +169,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-berufl
       "id" : "Observation.value[x].coding:minimal",
       "path" : "Observation.value[x].coding",
       "sliceName" : "minimal",
+      "short" : "Minimalversion (AG KDS-Modul Soziodemographische Daten)",
       "min" : 0,
       "max" : "1",
       "mustSupport" : true,

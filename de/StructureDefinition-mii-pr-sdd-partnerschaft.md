@@ -1,23 +1,11 @@
-# MII PR SDD Partnerschaft - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Partnerschaft**
+# MII PR SDD Partnerschaft - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Ressourcenprofil: MII PR SDD Partnerschaft 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_SDD_Partnerschaft |
-
- 
-Aktuelle Partnerschaft der Person 
-
 **Usages:**
 
-* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profile: [Observation/mii-exa-sdd-partnerschaft](Observation-mii-exa-sdd-partnerschaft.md)
+* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profil: [Observation/mii-exa-sdd-partnerschaft-keine-angabe](Observation-mii-exa-sdd-partnerschaft-keine-angabe.md) and [Observation/mii-exa-sdd-partnerschaft](Observation-mii-exa-sdd-partnerschaft.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-partnerschaft.json)
 
@@ -39,23 +27,13 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 #### Terminology Bindings (Differential)
 
+#### Constraints
+
 #### Terminology Bindings
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
-
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 3 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.value[x]
 
  **Schlüsselelemente-Ansicht** 
 
@@ -69,6 +47,8 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 
 #### Terminology Bindings (Differential)
 
+#### Constraints
+
  **Snapshot-AnsichtView** 
 
 #### Terminology Bindings
@@ -76,18 +56,6 @@ Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefiniti
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_SDD_Lebenssituation](StructureDefinition-mii-pr-sdd-lebenssituation.md) 
-
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 3 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.value[x]
 
  
 
@@ -102,12 +70,25 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-p
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-partnerschaft",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Partnerschaft",
   "title" : "MII PR SDD Partnerschaft",
   "status" : "draft",
-  "date" : "2026-09-14T21:51:48+00:00",
+  "date" : "2026-12-16T16:15:40+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -115,7 +96,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-p
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Aktuelle Partnerschaft der Person",
+  "description" : "Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt. Erhebungsfrage gemäß den Demographischen Standards 2024: \"Leben Sie zurzeit mit einer Person aus Ihrem Haushalt in einer Partnerschaft?\" (ja/nein)",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -123,6 +104,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-p
       "display" : "Germany"
     }]
   }],
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",
@@ -162,7 +144,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-p
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -175,35 +164,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-p
       "min" : 1,
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "code" : "224083004"
+        "code" : "408821002"
       },
       "mustSupport" : true
     },
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      },
-      "min" : 1
-    },
-    {
-      "id" : "Observation.value[x]:valueCodeableConcept",
-      "path" : "Observation.value[x]",
-      "sliceName" : "valueCodeableConcept",
-      "min" : 1,
-      "max" : "1",
+      "short" : "Lebt zurzeit mit einer Person aus dem eigenen Haushalt in einer Partnerschaft (ja/nein)",
       "type" : [{
         "code" : "CodeableConcept"
       }],
       "mustSupport" : true,
       "binding" : {
         "strength" : "required",
+        "description" : "Ja/Nein. Das ValueSet v2-0136 enthält trotz seines Namens die Codes Y und N aus dem CodeSystem http://terminology.hl7.org/CodeSystem/v2-0532; Codings müssen daher dieses System verwenden.",
         "valueSet" : "http://terminology.hl7.org/ValueSet/v2-0136"
       }
     },

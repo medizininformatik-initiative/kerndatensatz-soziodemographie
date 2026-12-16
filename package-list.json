@@ -8,13 +8,23 @@
       "desc": "Continuous Integration Build (latest in version control) - Content subject to frequent changes"
     },
     {
+      "version": "2027.0.0",
+      "path": "https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/2027.0.0",
+      "status": "release",
+      "sequence": "2027",
+      "fhirversion": "4.0.1",
+      "date": "2026-12-16",
+      "current": true,
+      "desc": "Release 2027 of the MII Core Dataset module Sociodemographic Data.",
+      "altloc": "https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/2027.0.0"
+    },
+    {
       "version": "2027.0.0-ballot",
       "path": "https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/2027.0.0-ballot",
       "status": "ballot",
       "sequence": "2027",
       "fhirversion": "4.0.1",
       "date": "2026-09-14",
-      "current": true,
       "desc": "Ballot release of the MII Core Dataset module Sociodemographic Data.",
       "altloc": "https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/2027.0.0-ballot"
     }

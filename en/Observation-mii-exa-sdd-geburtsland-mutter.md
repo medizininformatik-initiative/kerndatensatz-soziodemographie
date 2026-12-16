@@ -1,8 +1,4 @@
-# MII EXA SDD Geburtsland Mutter - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA SDD Geburtsland Mutter**
+# MII EXA SDD Geburtsland Mutter - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Example Observation: MII EXA SDD Geburtsland Mutter
 
@@ -20,7 +16,7 @@ Profile: [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsl
 
 **code**: Geburtsland der Mutter
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -64,8 +60,7 @@ Profile: [MII PR SDD Geburtsland Mutter](StructureDefinition-mii-pr-sdd-geburtsl
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
-      "code" : "TR",
-      "display" : "Turkey"
+      "code" : "TR"
     }]
   }
 }

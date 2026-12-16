@@ -1,18 +1,6 @@
-# MII CS SDD Erhebungsmethode - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS SDD Erhebungsmethode**
+# MII CS SDD Erhebungsmethode - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## CodeSystem: MII CS SDD Erhebungsmethode 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_CS_SDD_Erhebungsmethode |
-
- 
-Code System für Erhebungsmethode 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -33,14 +21,28 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_SDD_Erhebungsmethode",
   "title" : "MII CS SDD Erhebungsmethode",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:51:48+00:00",
+  "date" : "2026-12-16T16:15:40+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -60,16 +62,28 @@ This Code system is referenced in the definition of the following value sets:
   "content" : "complete",
   "count" : 3,
   "concept" : [{
-    "code" : "selbstauskunft",
-    "display" : "Selbstangabe"
+    "code" : "selbstangabe",
+    "display" : "Selbstangabe",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Self-report"
+    }]
   },
   {
-    "code" : "fremdeinschätzung",
-    "display" : "Fremdeinschätzung"
+    "code" : "fremdeinschaetzung",
+    "display" : "Fremdeinschätzung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Third-party assessment"
+    }]
   },
   {
-    "code" : "medizinischeeinschätzung",
-    "display" : "Einschätzung durch medizinisches Personal"
+    "code" : "medizinischeeinschaetzung",
+    "display" : "Einschätzung durch medizinisches Personal",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Assessment by medical staff"
+    }]
   }]
 }
 

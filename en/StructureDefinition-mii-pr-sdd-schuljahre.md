@@ -1,18 +1,6 @@
-# MII PR SDD Schuljahre - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR SDD Schuljahre**
+# MII PR SDD Schuljahre - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Resource Profile: MII PR SDD Schuljahre 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_PR_SDD_Schuljahre |
-
- 
-Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule 
 
 **Usages:**
 
@@ -23,7 +11,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -38,12 +26,25 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-schulj
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-schuljahre",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Schuljahre",
   "title" : "MII PR SDD Schuljahre",
   "status" : "draft",
-  "date" : "2026-09-14T21:51:48+00:00",
+  "date" : "2026-12-16T16:15:40+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -51,7 +52,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-schulj
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule",
+  "description" : "Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -98,7 +99,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-schulj
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -118,11 +126,25 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-schulj
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "short" : "Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde",
-      "min" : 1,
+      "short" : "Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde",
+      "comment" : "Erhebungsfrage: \"Wie viele Jahre haben Sie eine allgemeinbildende Schule besucht?\" Nicht mitgezählt werden Berufsschule, Hochschulstudium und Promotion.",
       "type" : [{
         "code" : "Quantity"
       }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x].system",
+      "path" : "Observation.value[x].system",
+      "min" : 1,
+      "patternUri" : "http://unitsofmeasure.org",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x].code",
+      "path" : "Observation.value[x].code",
+      "min" : 1,
+      "patternCode" : "a",
       "mustSupport" : true
     }]
   }

@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Datasets and Descriptions - MII Implementation Guide Soziodemographie v2027.0.0-ballot</title>
+    <title>Datensätze und Beschreibungen - MII Implementation Guide Soziodemographische Daten v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.3"}
     h3,h4,h5,h6{--heading-prefix:"2.3"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
-          <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Soziodemographie</span>
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Soziodemographische Daten</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -207,8 +210,10 @@
       <li><a href="artifacts.html">Artefakt-Übersicht</a></li>
       <li><a href="profiles.html">Profile</a></li>
       <li><a href="terminology.html">Terminologie</a></li>
+      <li><a href="codesystems.html">CodeSystems</a></li>
+      <li><a href="valuesets.html">ValueSets</a></li>
       <li><a href="capability-statements.html">CapabilityStatements</a></li>
-      <li><a href="logical-models.html">Logische Modelle</a></li>
+      <li><a href="logical-models.html">Logisches Modell</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -220,6 +225,7 @@
     <a data-toggle="dropdown" href="version-history.html" class="dropdown-toggle">Metadaten<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="version-history.html">Versionierung</a></li>
+      <li><a href="translationinfo.html">Hinweise zur Übersetzung</a></li>
     </ul>
   </li>
 </ul>
@@ -230,18 +236,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/datasets-and-descriptions.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/datasets-and-descriptions.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -252,10 +260,10 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Guidance</b></a></li><li><b>Datasets and Descriptions</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='guidance.html'><b>Anleitung</b></a></li><li><b>Datensätze und Beschreibungen</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -275,11 +283,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Soziodemographie (v2027.0.0-ballot: 2027 Ballot 1) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
-  <h2>Datasets and Descriptions</h2>
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Soziodemographie (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Datensätze und Beschreibungen</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -294,21 +310,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
+<p>Die offizielle, freigegebene Version des Informationsmodells für das Modul Soziodemographische Daten wird als FHIR Logical Model dargestellt; seine Elementstruktur ist auf der Seite <a href="logical-models.html">Logisches Modell</a> abgebildet.</p>
 
-<p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
-
-Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.
-
-</p>
-
-<h4 id="datensätze-und-beschreibungen">Datensätze und Beschreibungen</h4>
-<p>Die offizielle, freigegebene Version des Informationsmodells für das Modul Soziodemographie wird als FHIR Logical Model dargestellt; seine Elementstruktur ist auf der Seite <a href="logical-models.html">Logische Modelle</a> abgebildet.</p>
-
-<p>Zu beachten ist, dass das logische Modell ausschließlich darauf abzielt, die Datenelemente und ihre Beschreibungen darzustellen. Die verwendeten Datentypen und Kardinalitäten sind nicht als verbindlich anzusehen; diese werden durch die FHIR-Profile festgelegt. Für jedes Element im logischen Modell existiert eine Zuordnung zu einem Element einer konkreten FHIR-Ressource.</p>
+<p>Zu beachten ist, dass das logische Modell ausschließlich darauf abzielt, die Datenelemente und ihre Beschreibungen darzustellen. Die verwendeten Datentypen sind nicht als verbindlich anzusehen; diese werden durch die FHIR-Profile festgelegt. Für jedes Element im logischen Modell existiert eine Zuordnung zu einem Element einer konkreten FHIR-Ressource.</p>
 
 <table class="grid">
 <thead>
-<tr><th>Name</th><th>Datentyp</th><th>Beschreibung</th><th>Kommentar</th></tr>
+<tr><th>Name</th><th>Datentyp</th><th>Beschreibung</th><th>Quelle und Antwortkategorien</th></tr>
 </thead>
 <tbody>
 <tr style="background-color:#f2f2f2"><td>_Soziodemographische Daten</td><td></td><td>Das KDS-Modul Soziodemographische Daten enthält Informationen zum demographischen, sozialen und ökonomischen Hintergrund der Patientinnen und Patienten.</td><td></td></tr>
@@ -318,37 +326,68 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 <tr><td>Geburtsland</td><td>Code</td><td>Geburtsland der Person</td><td>Ländercodeliste ISO-3166-1 ALPHA-2</td></tr>
 <tr><td>Staatsangehörigkeit</td><td>Code</td><td>Staatsangehörigkeit der Person</td><td>Ländercodeliste ISO-3166-1 ALPHA-2</td></tr>
 <tr style="background-color:#f2f2f2"><td>_Intensivmedizin</td><td></td><td>Monitoring und Vitaldaten</td><td></td></tr>
-<tr><td>Größe</td><td>Integer</td><td>Körpergröße in cm</td><td></td></tr>
-<tr><td>Gewicht</td><td>Integer</td><td>Körpergewicht in kg</td><td></td></tr>
+<tr><td>Größe</td><td>unsignedInt</td><td>Körpergröße in cm</td><td></td></tr>
+<tr><td>Gewicht</td><td>unsignedInt</td><td>Körpergewicht in kg</td><td></td></tr>
 <tr style="background-color:#f2f2f2"><td>_Datenerhebung Soziodemographie</td><td></td><td>Beschreibung der Datenerhebung</td><td></td></tr>
 <tr><td>Erhebungs-ID</td><td>Identifier</td><td>Einrichtungsinterne ID der Datenerhebung</td><td></td></tr>
 <tr><td>Datum</td><td>Date</td><td>Datum, an dem die soziodemographischen Daten erhoben wurden</td><td></td></tr>
 <tr><td>Erhebungsmethode</td><td>Code</td><td>Art der Datenerhebung</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />1 Selbstangabe<br />2 Fremdeinschätzung<br />3 Einschätzung durch medizinisches Personal</td></tr>
 <tr style="background-color:#f2f2f2"><td>_Sozioökonomische Faktoren</td><td></td><td>Merkmale zur Beschreibung der Stellung der Person innerhalb der Gesellschaft</td><td></td></tr>
-<tr><td>Schulbildung [Langversion]</td><td>Code</td><td>Höchster erreichter allgemeinbildender Schulabschluss</td><td>Quelle: Demographische Standards 2024<br />1 noch Schüler:in an einer allgemeinbildenden Schule<br />2 von der Schule abgegangen ohne Schulabschluss<br />3 Hauptschulabschluss, Volksschulabschluss oder vergleichbarer Abschluss<br />4 Polytechnische Oberschule der DDR mit Abschluss der 8. oder 9. Klasse<br />5 Realschulabschluss, Mittlere Reife oder vergleichbarer Abschluss<br />6 Polytechnische Oberschule der DDR mit Abschluss der 10. Klasse<br />7 Fachhochschulreife<br />8 Abitur, Allgemeine/ Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre<br />9 anderer Schulabschluss, und zwar</td></tr>
-<tr><td>Schulbildung [Minimalversion]</td><td>Integer</td><td>Anzahl der Jahre, in denen insgesamt eine Schule besucht wurde, inkl. Besuch einer Berufs- oder Hochschule</td><td></td></tr>
-<tr><td>Ausbildung [Langversion]</td><td>Code</td><td>Höchster beruflicher Ausbildungsabschluss</td><td>Quelle: Demographische Standards 2024<br />1 noch in Ausbildung, Studium (Berufsvorbereitungsjahr, Praktikum, [Berufs-]Fachschule o. ä.)<br />2 kein beruflicher Abschluss und bin nicht in beruflicher Ausbildung<br />3 Lehre (beruflich-betriebliche Berufsausbildung)<br />4 berufsqualifizierender Abschluss einer beruflich-schulischen Ausbildung z. B. an einer Berufsfachschule oder einer Kollegschule<br />5 Abschluss einer Fach-, Meister- oder Technikerschule, Verwaltungs- und Wirtschaftsakademie, Berufs- oder Fachakademie<br />6 Bachelor, Diplom (FH)<br />7 Master, Diplom (Uni), Magister, Staatsexamen, Promotion<br />8 anderer beruflicher Abschluss, und zwar</td></tr>
-<tr><td>Beschäftigungsstatus [Langversion]</td><td>Code</td><td>Aktuell hauptsächlich ausgeübte Tätigkeit</td><td>Quelle: Demographische Standards 2024 mit Anpassung<br />1 Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung<br />2 freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr<br />3 Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit<br />4 vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln<br />5 teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob<br />6 in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. 538-Euro-Job, Minijob, Ein-Euro-Job, Saisonarbeit)<br />7 Rentner:in, Pensionär:in<br />8 arbeitslos<br />9 dauerhaft erwerbsunfähig<br />10 langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)<br />11 Hausfrau/Hausmann<br />12 sonstiges, und zwar</td></tr>
-<tr><td>Beschäftigungsstatus [Minimalversion]</td><td>Code</td><td>Aktuell hauptsächlich ausgeübte Tätigkeit</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />1 Schüler, Auszubildender, Student<br />2 nicht berufstätig wegen einer Erkrankung<br />3 Rente, Hausfrau/-mann, etc.<br />4 arbeitssuchend<br />5 teilzeitbeschäftigt<br />6 vollzeitbeschäftigt<br />7 gelegentlich oder unregelmäßig beschäftigt</td></tr>
-<tr><td>Berufliche Stellung [Langversion]</td><td>Code</td><td>Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit</td><td>Quelle: Demographische Standards 2024<br />1 Selbstständige:r Landwirt:in oder Genossenschaftsbauer<br />2 Akademiker:in in freiem Beruf (Art/Ärztin, Rechtsanwalt/Rechtsanwältin, Steuerberater:in o. ä.)<br />3 Selbstständig im Handel, im Gastgewerbe, im Handwerk, in der Industrie, in der Dienstleistung, auch Ich-AG oder Mitglied einer Produktionsgenossenschaft des Handwerks (PGH) in der DDR<br />4 Beamter/Beamtin, Richter:in, Berufssoldat:in<br />5 Angestellte:r (Angestellte sind Beschäftigte mit überwiegend geistiger Arbeit/Bürotätigkeiten)<br />6 Arbeiter:in (Arbeiter verrichten mehrheitlich körperliche Arbeit)<br />7 in einer beruflichen Ausbildung/Lehre<br />8 mithelfende:r Familienangehörige:r</td></tr>
-<tr><td>Berufliche Stellung [Minimalversion]</td><td>Code</td><td>Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />1 Arbeiter<br />2 Selbständige einschließlich mithelfender Familienangehöriger<br />3 Angestellte<br />4 Beamte</td></tr>
-<tr><td>Einkommen</td><td>Code</td><td>Durchschnittliches monatliches Nettoeinkommen des Haushalts</td><td>Quelle: Demographische Standards 2024 mit Zusammenfassung von Kategorien<br />1 Unter 500 €<br />2 500 € bis unter 1.000 €<br />3 1.000 € bis unter 1.500 €<br />4 1.500 € bis unter 2.000 €<br />5 2.000 € bis unter 3.000 €<br />6 3.000 € bis unter 4.000 €<br />7 4.000 € bis unter 5.000 €<br />8 über 5.000 €</td></tr>
+<tr><td>Schulbildung [Langversion]</td><td>Code</td><td>Höchster erreichter allgemeinbildender Schulabschluss</td><td>Quelle: Demographische Standards 2024<br />A noch Schüler:in an einer allgemeinbildenden Schule<br />B von der Schule abgegangen ohne Schulabschluss<br />C Hauptschulabschluss, Volksschulabschluss oder vergleichbarer Abschluss<br />D Polytechnische Oberschule der DDR mit Abschluss der 8. oder 9. Klasse<br />E Realschulabschluss, Mittlere Reife oder vergleichbarer Abschluss<br />F Polytechnische Oberschule der DDR mit Abschluss der 10. Klasse<br />G Fachhochschulreife<br />H Abitur, Allgemeine/Fachgebundene Hochschulreife, Gymnasium bzw. Erweiterte Oberschule (EOS), auch EOS mit Lehre<br />I anderer Schulabschluss, und zwar</td></tr>
+<tr><td>Schulbildung [Minimalversion]</td><td>unsignedInt</td><td>Anzahl der Jahre, in denen insgesamt eine allgemeinbildende Schule besucht wurde</td><td></td></tr>
+<tr><td>Ausbildung [Langversion]</td><td>Code</td><td>Höchster beruflicher Ausbildungsabschluss</td><td>Quelle: Demographische Standards 2024<br />A noch in Ausbildung, Studium (Berufsvorbereitungsjahr, Praktikum, [Berufs-]Fachschule o. ä.)<br />B kein beruflicher Abschluss und bin nicht in beruflicher Ausbildung<br />C Lehre (beruflich-betriebliche Berufsausbildung)<br />D berufsqualifizierender Abschluss einer beruflich-schulischen Ausbildung z. B. an einer Berufsfachschule oder einer Kollegschule<br />E Abschluss einer Fach-, Meister- oder Technikerschule, Verwaltungs- und Wirtschaftsakademie, Berufs- oder Fachakademie<br />F Bachelor, Diplom (FH)<br />G Master, Diplom (Uni), Magister, Staatsexamen, Promotion<br />H anderer beruflicher Abschluss, und zwar</td></tr>
+<tr><td>Beschäftigungsstatus [Langversion]</td><td>Code</td><td>Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet</td><td>Quelle: Demographische Standards 2024 mit Anpassung<br />A Besuch einer allgemeinbildenden Schule, Studium, Berufliche Ausbildung, Umschulung<br />B freiwilliger Wehrdienst, Bundesfreiwilligendienst, freiwilliges soziales oder ökologisches Jahr<br />C Erwerbsunterbrechung wegen Pflegezeit, Mutterschutz, Elternzeit ohne berufliche Tätigkeit<br />D vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln<br />E teilzeiterwerbstätig, auch Midijob, aber mehr als ein Minijob<br />F in einer geringfügigen, gelegentlichen, kurzfristigen oder unregelmäßigen Beschäftigung (z. B. Minijob, Ein-Euro-Job, Saisonarbeit)<br />G Rentner:in, Pensionär:in<br />H arbeitslos<br />I dauerhaft erwerbsunfähig<br />J langzeit krankgemeldet (z. B. länger als 6 Wochen krankgeschrieben, Erwerbsunterbrechung wegen Erkrankung, Bezug von Krankengeld o. ä.)<br />K Hausfrau/Hausmann<br />L sonstiges, und zwar</td></tr>
+<tr><td>Beschäftigungsstatus [Minimalversion]</td><td>Code</td><td>Aktuell hauptsächlich ausgeübte Tätigkeit, d. h. Angabe, ob und in welchem Umfang die Person aktuell arbeitet</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />A Schüler, Auszubildender, Student<br />B nicht berufstätig wegen einer Erkrankung<br />C Rente, Hausfrau/-mann, etc.<br />D arbeitssuchend<br />E teilzeitbeschäftigt<br />F vollzeitbeschäftigt<br />G gelegentlich oder unregelmäßig beschäftigt</td></tr>
+<tr><td>Berufliche Stellung [Langversion]</td><td>Code</td><td>Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit</td><td>Quelle: Demographische Standards 2024<br />A Selbstständige:r Landwirt:in oder Genossenschaftsbauer<br />B Akademiker:in in freiem Beruf (Arzt/Ärztin, Rechtsanwalt/Rechtsanwältin, Steuerberater:in o. ä.)<br />C Selbstständig im Handel, im Gastgewerbe, im Handwerk, in der Industrie, in der Dienstleistung, auch Ich-AG oder Mitglied einer Produktionsgenossenschaft des Handwerks (PGH) in der DDR<br />D Beamter/Beamtin, Richter:in, Berufssoldat:in<br />E Angestellte:r (Angestellte sind Beschäftigte mit überwiegend geistiger Arbeit/Bürotätigkeiten)<br />F Arbeiter:in (Arbeiter verrichten mehrheitlich körperliche Arbeit)<br />G in einer beruflichen Ausbildung/Lehre<br />H mithelfende:r Familienangehörige:r</td></tr>
+<tr><td>Berufliche Stellung [Minimalversion]</td><td>Code</td><td>Berufliche Stellung der hauptsächlich ausgeübten Erwerbstätigkeit, d. h. Beschreibung der Rolle innerhalb der aktuellen oder früheren Erwerbstätigkeit</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />A Arbeiter<br />B Selbständige einschließlich mithelfender Familienangehöriger<br />C Angestellte<br />D Beamte</td></tr>
+<tr><td>Einkommen</td><td>Code</td><td>Durchschnittliches monatliches Nettoeinkommen des Haushalts</td><td>Quelle: Demographische Standards 2024 mit Zusammenfassung von Kategorien<br />1 Unter 500 €<br />2 500 € bis unter 1.000 €<br />3 1.000 € bis unter 1.500 €<br />4 1.500 € bis unter 2.000 €<br />5 2.000 € bis unter 3.000 €<br />6 3.000 € bis unter 4.000 €<br />7 4.000 € bis unter 5.000 €<br />8 5.000 € und mehr</td></tr>
 <tr style="background-color:#f2f2f2"><td>_Erweiterte Herkunft</td><td></td><td>Merkmale zur Herkunft der Familie der Person</td><td></td></tr>
 <tr><td>Geburtsland Mutter</td><td>Code</td><td>Geburtsland der Mutter der Person</td><td>Ländercodeliste ISO-3166-1 ALPHA-2</td></tr>
 <tr><td>Geburtsland Vater</td><td>Code</td><td>Geburtsland des Vaters der Person</td><td>Ländercodeliste ISO-3166-1 ALPHA-2</td></tr>
 <tr style="background-color:#f2f2f2"><td>_Lebenssituation</td><td></td><td>Merkmale zur Beschreibung der sozialen Lebensumstände der Person</td><td></td></tr>
-<tr><td>Partnerschaft</td><td>Code</td><td>Aktuelle Partnerschaft der Person</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />1 ja<br />2 nein</td></tr>
-<tr><td>Vertrauensperson</td><td>Code</td><td>Existenz mind. einer Person, der die Person uneingeschränkt vertrauen und mit der die Person persönliche Dinge besprechen kann</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />1 ja<br />2 nein</td></tr>
-<tr><td>Haushaltsgröße</td><td>Integer</td><td>Anzahl der Personen, die ständig im Haushalt der Person leben</td><td></td></tr>
-<tr><td>Betreuungssituation</td><td>Code</td><td>Aktuelle Betreuungssituation</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />1 Keine Betreuung<br />2 Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)<br />3 Zeitweise Betreuung (z. B. ambulante Pflege)<br />4 Dauerhafte Betreuung (z. B. Pflegeheim)<br />5 Anmerkung ____________</td></tr>
+<tr><td>Partnerschaft</td><td>Code</td><td>Aktuelle Partnerschaft mit einer Person aus dem eigenen Haushalt</td><td>Quelle: Demographische Standards 2024<br />1 ja<br />2 nein</td></tr>
+<tr><td>Vertrauensperson</td><td>Code</td><td>Angabe, ob mindestens eine Vertrauensperson vorhanden ist (ja/nein), d. h. eine Person, der die Person uneingeschränkt vertrauen und mit der sie persönliche Dinge besprechen kann</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />1 ja<br />2 nein</td></tr>
+<tr><td>Haushaltsgröße</td><td>positiveInt</td><td>Anzahl der Personen, die ständig im Haushalt der Person leben</td><td></td></tr>
+<tr><td>Betreuungssituation</td><td>Code</td><td>Aktuelle Betreuungssituation</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />A Keine Betreuung<br />B Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)<br />C Zeitweise Betreuung (z. B. ambulante Pflege)<br />D Dauerhafte Betreuung (z. B. Pflegeheim)<br />E Sonstige Betreuung, und zwar ____________</td></tr>
 <tr style="background-color:#f2f2f2"><td>_Schwerbehindertenausweis</td><td></td><td>Vorliegen und Informationen des Schwerbehindertenausweises</td><td></td></tr>
 <tr><td>Vorliegen Schwerbehindertenausweis</td><td>Code</td><td>Vorliegen eines Schwerbehindertenausweises</td><td>Quelle: AG KDS-Modul Soziodemographische Daten<br />1 ja<br />2 nein</td></tr>
-<tr><td>Grad der Behinderung</td><td>Integer</td><td>Amtlich festgestellter Grad der Behinderung in Prozent</td><td></td></tr>
+<tr><td>Grad der Behinderung</td><td>unsignedInt</td><td>Amtlich festgestellter Grad der Behinderung in Prozent</td><td></td></tr>
 <tr><td>Merkzeichen</td><td>Code</td><td>Merkzeichen laut Schwerbehindertenausweis</td><td>§2-3 Schwerbehindertenausweisverordnung (SchwbAwV)</td></tr>
 <tr><td>Gültigkeitszeitraum von</td><td>dateTime</td><td>Startdatum der Gültigkeit laut Schwerbehindertenausweis</td><td></td></tr>
 <tr><td>Gültigkeitszeitraum bis</td><td>dateTime</td><td>Enddatum der Gültigkeit laut Schwerbehindertenausweis</td><td></td></tr>
 </tbody>
 </table>
+
+<h3 id="referenzen">Referenzen</h3>
+
+<p>Die Datenelemente, ihre Beschreibungen und die Antwortkategorien des Informationsmodells basieren auf den folgenden Referenzen:</p>
+
+<ul>
+  <li>
+    <p>GESIS – Leibniz-Institut für Sozialwissenschaften.
+Demographische Standards 2024. Mannheim: GESIS; 2024.</p>
+  </li>
+  <li>
+    <p>International Organization for Standardization.
+ISO 3166-1: Codes for the representation of names of countries and subdivisions – Part 1: Country codes.</p>
+  </li>
+  <li>
+    <p>International Organization for Standardization.
+ISO 639: Codes for the representation of names of languages.</p>
+  </li>
+  <li>
+    <p>Does Healthcare Deliver?: Results from the Patient-Reported Indicator Surveys (PaRIS)
+OECD Publishing, Paris, OECD 2025, https://doi.org/10.1787/c8af05a5-en.</p>
+  </li>
+  <li>
+    <p>Soziodemografische und erwerbsbezogene Merkmale in der NAKO Gesundheitsstudie.
+Dragano, N., Reuter, M., Greiser, K.H. et al., Bundesgesundheitsbl 63, 267–278, 2020, https://doi.org/10.1007/s00103-020-03098-8</p>
+  </li>
+  <li>
+    <p>Bundesministerium für Arbeit und Soziales.
+Schwerbehindertenausweisverordnung, insbesondere § 2–3.</p>
+  </li>
+</ul>
 
 
 
@@ -364,9 +403,11 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -374,8 +415,12 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 21:51+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-16 16:15:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -385,9 +430,8 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -398,10 +442,25 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

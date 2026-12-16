@@ -1,18 +1,6 @@
-# MII PR SDD Datenerhebung - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR SDD Datenerhebung**
+# MII PR SDD Datenerhebung - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Resource Profile: MII PR SDD Datenerhebung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_PR_SDD_Datenerhebung |
-
- 
-Datenerhebung für SDD 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -37,12 +25,25 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-datenerhebung",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Datenerhebung",
   "title" : "MII PR SDD Datenerhebung",
   "status" : "draft",
-  "date" : "2026-09-14T21:51:48+00:00",
+  "date" : "2026-12-16T16:15:40+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -58,6 +59,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "display" : "Germany"
     }]
   }],
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",
@@ -276,6 +278,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:geburtslandMutter",
       "path" : "Observation.hasMember",
       "sliceName" : "geburtslandMutter",
+      "short" : "Erweiterte Herkunft: Geburtsland Mutter",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -288,6 +291,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:geburtslandVater",
       "path" : "Observation.hasMember",
       "sliceName" : "geburtslandVater",
+      "short" : "Erweiterte Herkunft: Geburtsland Vater",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -300,6 +304,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:partnerschaft",
       "path" : "Observation.hasMember",
       "sliceName" : "partnerschaft",
+      "short" : "Lebenssituation: Partnerschaft",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -312,6 +317,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:vertrauensperson",
       "path" : "Observation.hasMember",
       "sliceName" : "vertrauensperson",
+      "short" : "Lebenssituation: Vertrauensperson",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -324,6 +330,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:haushaltsgroesse",
       "path" : "Observation.hasMember",
       "sliceName" : "haushaltsgroesse",
+      "short" : "Lebenssituation: Haushaltsgröße",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -336,6 +343,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:betreuungssituation",
       "path" : "Observation.hasMember",
       "sliceName" : "betreuungssituation",
+      "short" : "Lebenssituation: Betreuungssituation",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -348,6 +356,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:schwerbehindertenausweis",
       "path" : "Observation.hasMember",
       "sliceName" : "schwerbehindertenausweis",
+      "short" : "Lebenssituation: Schwerbehindertenausweis",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -360,6 +369,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:ausbildung",
       "path" : "Observation.hasMember",
       "sliceName" : "ausbildung",
+      "short" : "Sozioökonomische Faktoren: Ausbildung",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -372,6 +382,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:beschaeftigungsstatus",
       "path" : "Observation.hasMember",
       "sliceName" : "beschaeftigungsstatus",
+      "short" : "Sozioökonomische Faktoren: Beschäftigungsstatus",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -384,11 +395,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:einkommen",
       "path" : "Observation.hasMember",
       "sliceName" : "einkommen",
+      "short" : "Sozioökonomische Faktoren: Einkommen",
       "min" : 0,
       "max" : "1",
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-einkommen"]
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen"]
       }],
       "mustSupport" : true
     },
@@ -396,6 +408,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:beruflichestellung",
       "path" : "Observation.hasMember",
       "sliceName" : "beruflichestellung",
+      "short" : "Sozioökonomische Faktoren: Berufliche Stellung",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -408,6 +421,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:schulabschluss",
       "path" : "Observation.hasMember",
       "sliceName" : "schulabschluss",
+      "short" : "Sozioökonomische Faktoren: Schulbildung (Schulabschluss, Langversion)",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -420,6 +434,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-datene
       "id" : "Observation.hasMember:schuljahre",
       "path" : "Observation.hasMember",
       "sliceName" : "schuljahre",
+      "short" : "Sozioökonomische Faktoren: Schulbildung (Schuljahre, Minimalversion)",
       "min" : 0,
       "max" : "1",
       "type" : [{

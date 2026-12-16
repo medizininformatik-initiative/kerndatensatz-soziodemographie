@@ -1,18 +1,6 @@
-# MII CS SDD Beschaeftigungsstatus (Minimalversion) - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS SDD Beschaeftigungsstatus (Minimalversion)**
+# MII CS SDD Beschaeftigungsstatus (Minimalversion) - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## CodeSystem: MII CS SDD Beschaeftigungsstatus (Minimalversion) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal | *Version*:2027.0.0-ballot |
-| Draft as of 2026-09-14 | *Computable Name*:MII_CS_SDD_Beschaeftigungsstatus_Minimal |
-
- 
-Code System für Beschäftigungsstatus (Minimalversion) 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -33,14 +21,28 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
+  "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_SDD_Beschaeftigungsstatus_Minimal",
   "title" : "MII CS SDD Beschaeftigungsstatus (Minimalversion)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-09-14T21:51:48+00:00",
+  "date" : "2026-12-16T16:15:40+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -48,7 +50,7 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Code System für Beschäftigungsstatus (Minimalversion)",
+  "description" : "Code System für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -60,32 +62,60 @@ This Code system is referenced in the definition of the following value sets:
   "content" : "complete",
   "count" : 7,
   "concept" : [{
-    "code" : "1",
-    "display" : "Schüler, Auszubildender, Student"
+    "code" : "A",
+    "display" : "Schüler, Auszubildender, Student",
+    "designation" : [{
+      "language" : "en",
+      "value" : "School pupil, trainee or student"
+    }]
   },
   {
-    "code" : "2",
-    "display" : "nicht berufstätig wegen einer Erkrankung"
+    "code" : "B",
+    "display" : "nicht berufstätig wegen einer Erkrankung",
+    "designation" : [{
+      "language" : "en",
+      "value" : "not working due to illness"
+    }]
   },
   {
-    "code" : "3",
-    "display" : "Rente, Hausfrau/-mann, etc."
+    "code" : "C",
+    "display" : "Rente, Hausfrau/-mann, etc.",
+    "designation" : [{
+      "language" : "en",
+      "value" : "retired, housewife/househusband"
+    }]
   },
   {
-    "code" : "4",
-    "display" : "arbeitssuchend"
+    "code" : "D",
+    "display" : "arbeitssuchend",
+    "designation" : [{
+      "language" : "en",
+      "value" : "seeking work"
+    }]
   },
   {
-    "code" : "5",
-    "display" : "teilzeitbeschäftigt"
+    "code" : "E",
+    "display" : "teilzeitbeschäftigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "employed part-time"
+    }]
   },
   {
-    "code" : "6",
-    "display" : "vollzeitbeschäftigt"
+    "code" : "F",
+    "display" : "vollzeitbeschäftigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "employed full-time"
+    }]
   },
   {
-    "code" : "7",
-    "display" : "gelegentlich oder unregelmäßig beschäftigt"
+    "code" : "G",
+    "display" : "gelegentlich oder unregelmäßig beschäftigt",
+    "designation" : [{
+      "language" : "en",
+      "value" : "employed occasionally or irregularly"
+    }]
   }]
 }
 

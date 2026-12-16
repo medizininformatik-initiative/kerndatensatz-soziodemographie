@@ -1,8 +1,4 @@
-# MII EXA SDD Betreuungssituation - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA SDD Betreuungssituation**
+# MII EXA SDD Betreuungssituation - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Example Observation: MII EXA SDD Betreuungssituation
 
@@ -12,6 +8,8 @@
 
 -------
 
+Language: de
+
 Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuungssituation.md)
 
 **status**: Final
@@ -20,7 +18,7 @@ Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuu
 
 **code**: Betreuungssituation
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Medical record number: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -37,6 +35,7 @@ Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuu
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -53,7 +52,7 @@ Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuu
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "305060004"
+      "code" : "224475003"
     }],
     "text" : "Betreuungssituation"
   },
@@ -64,7 +63,7 @@ Profile: [MII PR SDD Betreuungssituation](StructureDefinition-mii-pr-sdd-betreuu
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation",
-      "code" : "3",
+      "code" : "C",
       "display" : "Zeitweise Betreuung (z. B. ambulante Pflege)"
     }]
   }

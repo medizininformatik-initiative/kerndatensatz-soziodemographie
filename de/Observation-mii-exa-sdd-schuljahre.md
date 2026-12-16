@@ -1,8 +1,4 @@
-# MII EXA SDD Schuljahre - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Schuljahre**
+# MII EXA SDD Schuljahre - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Beispiel Observation: MII EXA SDD Schuljahre
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
+Profil: [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
 
 **status**: Final
 
@@ -20,11 +16,11 @@ Profile: [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
 
 **code**: Anzahl Schuljahre
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
-**value**: 16 Jahre (Details: UCUM code1 = '1')
+**value**: 12 Jahre (Details: UCUM codea = 'a')
 
 
 
@@ -62,10 +58,10 @@ Profile: [MII PR SDD Schuljahre](StructureDefinition-mii-pr-sdd-schuljahre.md)
   },
   "effectiveDateTime" : "2026-06-15",
   "valueQuantity" : {
-    "value" : 16,
+    "value" : 12,
     "unit" : "Jahre",
     "system" : "http://unitsofmeasure.org",
-    "code" : "1"
+    "code" : "a"
   }
 }
 

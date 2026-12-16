@@ -1,8 +1,4 @@
-# MII EXA SDD Beschaeftigungsstatus - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Beschaeftigungsstatus**
+# MII EXA SDD Beschaeftigungsstatus - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Beispiel Observation: MII EXA SDD Beschaeftigungsstatus
 
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md)
+Language: de
+
+Profil: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.md)
 
 **status**: Final
 
@@ -20,7 +18,7 @@ Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-besch
 
 **code**: Beschäftigungsstatus
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -37,6 +35,7 @@ Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-besch
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -64,7 +63,7 @@ Profile: [MII PR SDD Beschäftigungsstatus](StructureDefinition-mii-pr-sdd-besch
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang",
-      "code" : "4",
+      "code" : "D",
       "display" : "vollzeiterwerbstätig gemäß den branchenüblichen oder betrieblichen Regeln"
     }],
     "text" : "vollzeiterwerbstätig"

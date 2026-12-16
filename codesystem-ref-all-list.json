@@ -45,9 +45,9 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
+    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
     "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
-    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
-    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures"
+    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/common-tags",
@@ -107,7 +107,7 @@
     "oids" : ["2.16.840.1.113883.18.347"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-v2-0136.html" : "hl7VS-yes-no-Indicator"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0136.html" : "hl7VS-yes-no-Indicator"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
@@ -123,7 +123,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_SDD_Ausbildung",
     "title" : "MII CS SDD Ausbildung",
@@ -134,51 +134,51 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-lang",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_SDD_Berufliche_Stellung_Lang",
-    "title" : "MII CS SDD Berufliche Stellung (Langfversion)",
-    "description" : "Code System für Berufliche Stellung (Langversion)",
+    "title" : "MII CS SDD Berufliche Stellung (Langversion)",
+    "description" : "Code System für Berufliche Stellung (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS). Die Kategorien sind unverändert aus dem Standard übernommen, einschließlich der Angaben zur DDR, damit Erhebungen mit dem Standard vergleichbar bleiben.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-berufliche-stellung-lang.html" : "MII VS SDD Berufliche Stellung (Langversion)"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-minimal",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_SDD_Berufliche_Stellung_Minimal",
     "title" : "MII CS SDD Berufliche Stellung (Minimalversion)",
-    "description" : "Code System für Berufliche Stellung (Minimalversion)",
+    "description" : "Code System für Berufliche Stellung (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-berufliche-stellung-minimal.html" : "MII VS SDD Berufliche Stellung (Minimalversion)"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_SDD_Beschaeftigungsstatus_Lang",
-    "title" : "MII CS SDD Beschaeftigungsstatus (Langfversion)",
-    "description" : "Code System für Beschäftigungsstatus (Langversion)",
+    "title" : "MII CS SDD Beschaeftigungsstatus (Langversion)",
+    "description" : "Code System für Beschäftigungsstatus (Langversion). Antwortkategorien gemäß den Demographischen Standards 2024 (GESIS), für dieses Modul angepasst.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.html" : "MII VS SDD Beschaeftigungsstatus (Langversion)"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_SDD_Beschaeftigungsstatus_Minimal",
     "title" : "MII CS SDD Beschaeftigungsstatus (Minimalversion)",
-    "description" : "Code System für Beschäftigungsstatus (Minimalversion)",
+    "description" : "Code System für Beschäftigungsstatus (Minimalversion). Vereinfachte Antwortkategorien, festgelegt von der AG KDS-Modul Soziodemographische Daten.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.html" : "MII VS SDD Beschaeftigungsstatus (Minimalversion)"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_SDD_Betreuungssituation",
     "title" : "MII CS SDD Betreuungssituation",
@@ -188,19 +188,8 @@
     "ValueSet-mii-vs-sdd-betreuungssituation.html" : "MII VS SDD Betreuungssituation"
   },
   {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-einkommen",
-    "version" : "2027.0.0-ballot",
-    "status" : "draft",
-    "name" : "MII_CS_SDD_Einkommen",
-    "title" : "MII CS SDD Einkommen",
-    "description" : "Code System für Einkommen",
-    "uses" : {
-    },
-    "ValueSet-mii-vs-sdd-einkommen.html" : "MII VS SDD Einkommen"
-  },
-  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_SDD_Erhebungsmethode",
     "title" : "MII CS SDD Erhebungsmethode",
@@ -210,30 +199,30 @@
     "ValueSet-mii-vs-sdd-erhebungsmethode.html" : "MII VS SDD Erhebungsmethode"
   },
   {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-laendercodes-sonder",
-    "version" : "2027.0.0-ballot",
-    "status" : "draft",
-    "name" : "MII_CS_SDD_Laendercodes_Sonder",
-    "title" : "MII CS SDD Laendercodes Sonder",
-    "description" : "Sonderkonzepte für Ländercodes, die nicht in ISO 3166-1 alpha-2 enthalten sind: staatenlos und ungeklärte Staatsangehörigkeit.",
-    "uses" : {
-    },
-    "ValueSet-mii-vs-sdd-laendercodes.html" : "MII VS SDD Laendercodes"
-  },
-  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_Merkzeichen",
     "title" : "MII CS SDD Merkzeichen (SGB IX / SchwbAwV)",
-    "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV)",
+    "description" : "Code System für Merkzeichen (SGB IX / SchwbAwV): die Merkzeichen nach § 3 SchwbAwV sowie VB und EB nach § 2 Abs. 2 SchwbAwV.",
     "uses" : {
     },
     "ValueSet-mii-vs-sdd-merkzeichen.html" : "MII VS SDD Merkzeichen"
   },
   {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen",
+    "version" : "2027.0.0",
+    "status" : "draft",
+    "name" : "MII_CS_SDD_Monatliches_Einkommen",
+    "title" : "MII CS SDD Monatliches Einkommen",
+    "description" : "Code System für monatliches Einkommen",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-sdd-monatliches-einkommen.html" : "MII VS SDD Monatliches Einkommen"
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "draft",
     "name" : "MII_CS_SDD_Schulabschluss",
     "title" : "MII CS SDD Schulabschluss",
@@ -252,5 +241,17 @@
     "uses" : {
     },
     "http://hl7.org/fhir/R4/valueset-languages.html" : "Common Languages"
+  },
+  {
+    "url" : "urn:iso:std:iso:3166",
+    "version" : "1.0.1",
+    "status" : "active",
+    "name" : "ISO3166Part1",
+    "title" : "ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code",
+    "description" : "ISO 3166-1 establishes codes that represent the current names of countries, dependencies, and other areas of particular geopolitical interest, on the basis of country names obtained from the United Nations.",
+    "oids" : ["1.0.3166.1"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-iso3166-1-2.html" : "Iso 3166 Part 1: 2 Letter Codes"
   }]
 }

@@ -1,8 +1,4 @@
-# MII EXA SDD Ausbildung - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA SDD Ausbildung**
+# MII EXA SDD Ausbildung - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Beispiel Observation: MII EXA SDD Ausbildung
 
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
+Language: de
+
+Profil: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
 
 **status**: Final
 
@@ -20,7 +18,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
 
 **code**: Höchster beruflicher Ausbildungsabschluss
 
-**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer (use: official, ))](Patient-mii-exa-sdd-patient.md)
+**subject**: [Max Mustermann (official) Male, DoB: 1965-04-12 ( Krankenaktennummer: 42 (use: official))](Patient-mii-exa-sdd-patient.md)
 
 **effective**: 2026-06-15
 
@@ -37,6 +35,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung"]
   },
+  "language" : "de",
   "status" : "final",
   "category" : [{
     "coding" : [{
@@ -64,7 +63,7 @@ Profile: [MII PR SDD Ausbildung](StructureDefinition-mii-pr-sdd-ausbildung.md)
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung",
-      "code" : "6",
+      "code" : "F",
       "display" : "Bachelor, Diplom (FH)"
     }]
   }

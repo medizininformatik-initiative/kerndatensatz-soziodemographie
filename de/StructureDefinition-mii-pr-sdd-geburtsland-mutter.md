@@ -1,23 +1,11 @@
-# MII PR SDD Geburtsland Mutter - MII Implementation Guide Soziodemographie v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SDD Geburtsland Mutter**
+# MII PR SDD Geburtsland Mutter - MII Implementation Guide Soziodemographische Daten v2027.0.0
 
 ## Ressourcenprofil: MII PR SDD Geburtsland Mutter 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_SDD_Geburtsland_Mutter |
-
- 
-Geburtsland der Mutter 
-
 **Usages:**
 
-* Refer to this Profile: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
-* Examples for this Profile: [Observation/mii-exa-sdd-geburtsland-mutter](Observation-mii-exa-sdd-geburtsland-mutter.md)
+* Refer to this Profil: [MII PR SDD Datenerhebung](StructureDefinition-mii-pr-sdd-datenerhebung.md)
+* Examples for this Profil: [Observation/mii-exa-sdd-geburtsland-mutter](Observation-mii-exa-sdd-geburtsland-mutter.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.soziodemographie|current/StructureDefinition/StructureDefinition-mii-pr-sdd-geburtsland-mutter.json)
 
@@ -35,26 +23,17 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
+Diese Struktur ist abgeleitet von [MII_PR_SDD_ErweiterteHerkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.md) 
 
 #### Terminology Bindings (Differential)
+
+#### Constraints
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 5 elements
- Must-Support: 7 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
+Diese Struktur ist abgeleitet von [MII_PR_SDD_ErweiterteHerkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.md) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -64,9 +43,11 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
+Diese Struktur ist abgeleitet von [MII_PR_SDD_ErweiterteHerkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.md) 
 
 #### Terminology Bindings (Differential)
+
+#### Constraints
 
  **Snapshot-AnsichtView** 
 
@@ -74,18 +55,7 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 5 elements
- Must-Support: 7 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
+Diese Struktur ist abgeleitet von [MII_PR_SDD_ErweiterteHerkunft](StructureDefinition-mii-pr-sdd-erweiterte-herkunft.md) 
 
  
 
@@ -100,12 +70,25 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-g
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-sdd-geburtsland-mutter",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_SDD_Geburtsland_Mutter",
   "title" : "MII PR SDD Geburtsland Mutter",
   "status" : "draft",
-  "date" : "2026-09-14T21:51:48+00:00",
+  "date" : "2026-12-16T16:15:40+00:00",
   "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "contact" : [{
     "name" : "NUM-DIZ",
     "telecom" : [{
@@ -155,61 +138,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-g
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
-  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Observation",
+  "baseDefinition" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-erweiterte-herkunft",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
-    },
-    {
-      "id" : "Observation.meta.profile",
-      "path" : "Observation.meta.profile",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.status",
-      "path" : "Observation.status",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category",
-      "path" : "Observation.category",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "pattern",
-          "path" : "$this"
-        }],
-        "rules" : "open"
-      },
-      "min" : 2,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category:social-history",
-      "path" : "Observation.category",
-      "sliceName" : "social-history",
-      "min" : 1,
-      "max" : "1",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code" : "social-history"
-        }]
-      }
-    },
-    {
-      "id" : "Observation.category:survey",
-      "path" : "Observation.category",
-      "sliceName" : "survey",
-      "min" : 1,
-      "max" : "1",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code" : "survey"
-        }]
-      }
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "dar-1",
+        "severity" : "error",
+        "human" : "Entweder ein Wert (value[x]) oder ein Grund für das Fehlen (dataAbsentReason) muss angegeben werden, nicht beides.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter"
+      }]
     },
     {
       "id" : "Observation.code",
@@ -227,33 +168,13 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-g
       "mustSupport" : true
     },
     {
-      "id" : "Observation.subject",
-      "path" : "Observation.subject",
-      "min" : 1,
-      "type" : [{
-        "code" : "Reference",
-        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Patient"]
-      }],
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.effective[x]",
-      "path" : "Observation.effective[x]",
-      "min" : 1,
-      "type" : [{
-        "code" : "dateTime"
-      }],
-      "mustSupport" : true
-    },
-    {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "type" : [{
-        "code" : "CodeableConcept"
-      }],
+      "comment" : "Das Geburtsland wird mit ISO 3166-1 alpha-2 kodiert, wie das Geburtsland der Person im Person-Modul. Ist das Geburtsland nicht bekannt oder wurde die Angabe verweigert, wird statt eines Werts dataAbsentReason angegeben. Für Staaten, die nicht mehr bestehen (z. B. Sowjetunion, Jugoslawien, DDR), können über die extensible-Bindung Codes aus ISO 3166-3 verwendet werden (System urn:iso:std:iso:3166:-3, z. B. SUHH, YUCS, DDDE). Die am LOINC-Code hinterlegte Antwortliste (LL1067-9, normativ) wird nicht verwendet.",
+      "mustSupport" : true,
       "binding" : {
         "strength" : "extensible",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-laendercodes"
+        "valueSet" : "http://hl7.org/fhir/ValueSet/iso3166-1-2"
       }
     }]
   }
