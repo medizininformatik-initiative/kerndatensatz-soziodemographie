@@ -74,7 +74,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-m
   "name" : "MII_PR_SDD_Monatliches_Einkommen",
   "title" : "MII PR SDD Monatliches Einkommen",
   "status" : "draft",
-  "date" : "2026-12-17T13:25:28+00:00",
+  "date" : "2026-12-17T15:29:55+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

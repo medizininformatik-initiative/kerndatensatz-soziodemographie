@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-sdd-erweit
   "name" : "MII_PR_SDD_ErweiterteHerkunft",
   "title" : "MII PR SDD Erweiterte Herkunft",
   "status" : "draft",
-  "date" : "2026-12-17T13:25:28+00:00",
+  "date" : "2026-12-17T15:29:55+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
