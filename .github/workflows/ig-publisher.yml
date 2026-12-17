@@ -258,7 +258,11 @@ jobs:
 
   deploy:
     name: Deploy GitHub Pages
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/') && vars.PAGES_ACTIONS_ENABLED == 'true'
+    # The github-pages environment only admits main, so a deploy from any other
+    # branch would only add a failed deployment. Other branches still write
+    # their preview to gh-pages/branches/<name>/ in the build job; it goes live
+    # with the next deploy from main.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.PAGES_ACTIONS_ENABLED == 'true'
     needs: build
     runs-on: ubuntu-latest
     environment:
