@@ -50,7 +50,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sdd.c
   "name" : "MII_LM_SDD",
   "title" : "MII LM Soziodemographische Daten",
   "status" : "active",
-  "date" : "2026-12-16T15:39:46+00:00",
+  "date" : "2026-12-17T12:32:55+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

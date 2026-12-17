@@ -70,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sdd-s
   "name" : "MII_PR_SDD_Schuljahre",
   "title" : "MII PR SDD Schuljahre",
   "status" : "draft",
-  "date" : "2026-12-16T15:39:46+00:00",
+  "date" : "2026-12-17T12:32:55+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
