@@ -73,7 +73,7 @@ jobs:
       # The download conditions are accepted organisation-wide
       # (vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS). Never upload ~/.fhir/packages.
       - name: Install ZTS packages
-        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@0b9d3e449fff140d23f2c1facc2540e799d4f507 # v1.0.0
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@44cdb1bf6b48ce7d4098f6077091411a55a24700 # v1.0.2
         with:
           accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
           packages: kbv.all.terminology.allergyintolerance#1.0.0 bfarm.terminologien.icdo3#2019.0.0
